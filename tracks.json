@@ -21909,5 +21909,92 @@
                 "image_id": "246.1"
             }
         ]
+    },
+    {
+        "id": 247,
+        "name": "Circuito San Juan Villicum",
+        "similarNames": null,
+        "categories": [
+            {
+                "id": 4,
+                "name": "Touring Car",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 41,
+                        "name": "TCR",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 43, "name": "TCR South America", "type": "SERIES", "years": [2022, 2024, 2025] }
+                        ]
+                    },
+                    { "id": 63, "name": "Turismo Carretera", "type": "SERIES", "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                ]
+            },
+            {
+                "id": 60,
+                "name": "Silhouette Racing Class",
+                "type": "CLASS",
+                "subcategories": [
+                    { "id": 63, "name": "Turismo Carretera", "type": "SERIES", "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                ]
+            }
+        ],
+        "country": "AR",
+        "region": "South America",
+        "latitude": "-31.398611000000000",
+        "longitude": "-68.567500000000000",
+        "isFictional": false,
+        "fictionalSource": null,
+        "layouts": [
+            {
+                "layout_id": 1,
+                "name": "Full Circuit",
+                "start_year": 2018,
+                "end_year": null,
+                "length": 4.276,
+                "image_id": "247.1"
+            },
+            {
+                "layout_id": 2,
+                "name": "Turismo Carretera Circuit",
+                "start_year": 2019,
+                "end_year": null,
+                "length": 4.254,
+                "image_id": "247.2"
+            },
+            {
+                "layout_id": 3,
+                "name": "Full Circuit + Carousel",
+                "start_year": 2018,
+                "end_year": null,
+                "length": 4.339,
+                "image_id": "247.3"
+            },
+            {
+                "layout_id": 4,
+                "name": "Turismo Carretera Circuit + Carousel",
+                "start_year": 2019,
+                "end_year": null,
+                "length": 4.319,
+                "image_id": "247.4"
+            },
+            {
+                "layout_id": 5,
+                "name": "Short Circuit",
+                "start_year": 2018,
+                "end_year": null,
+                "length": 3.479,
+                "image_id": "247.5"
+            },
+            {
+                "layout_id": 6,
+                "name": "Short Turismo Carretera Circuit",
+                "start_year": 2019,
+                "end_year": null,
+                "length": 3.466,
+                "image_id": "247.6"
+            }
+        ]
     }
 ]

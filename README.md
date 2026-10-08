@@ -2,7 +2,7 @@
 
 A free, open-source JSON API providing structured data and high-quality SVG maps for racing circuits around the world. This project includes both real-world and fictional tracks.
 
-> 🚧 **Work in Progress:** This API is actively under development! We are continuously working on implementing new maps and expanding our database. Our current roadmap prioritizes real-world tracks in the following order: **1. Turismo Carretera**, **2. A1GP/EuroBOSS**, **3. SMP F4 Championship**, and **4. GT World Challenge**. More real-world and fictional circuits will be added over time.
+> 🚧 **Work in Progress:** This API is actively under development! We are continuously working on implementing new maps and expanding our database. From track 247 on, the tracks will have an enhanced map, with gradually older tracks getting the updated improvements. Our current roadmap prioritizes real-world tracks in the following order: **1. Turismo Carretera**, **2. A1GP/EuroBOSS**, **3. SMP F4 Championship**, and **4. GT World Challenge**. More real-world and fictional circuits will be added over time.
 
 ## 📌 Features
 

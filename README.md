@@ -2,7 +2,7 @@
 
 A free, open-source JSON API providing structured data and high-quality SVG maps for racing circuits around the world. This project includes both real-world and fictional tracks.
 
-> 🚧 **Work in Progress:** This API is actively under development! We are continuously working on implementing new maps and expanding our database. From track 247 on, the tracks will have an enhanced map, with gradually older tracks getting the updated improvements. Our current roadmap prioritizes real-world tracks in the following order: **1. Turismo Carretera**, **2. A1GP/EuroBOSS**, **3. SMP F4 Championship**, and **4. GT World Challenge**. More real-world and fictional circuits will be added over time.
+> 🚧 **Work in Progress:** This API is actively under development! We are continuously working on implementing new maps and expanding our database. From track 247 on, the tracks will have an enhanced map, with gradually older tracks getting the updated improvements. Our current roadmap prioritizes real-world tracks in the following order: **1. Turismo Carretera**, **2. A1GP/EuroBOSS**, **3. SMP F4 Championship**, and **4. GT World Challenge**. More real-world and fictional circuits will be added over time. For a list of circuits from existing categories that are still missing from the database, see [MISSING_TRACKS.md](./MISSING_TRACKS.md).
 
 ## 📌 Features
 
@@ -244,4 +244,4 @@ If you are a copyright holder and believe your content is being infringed, pleas
 
 ## 🤝 Contributing
 
-Contributions are welcome! If you want to add a new track or fix a layout, feel free to submit a Pull Request. Please make sure new SVG files follow the same style guidelines as the existing ones.
+Contributions are welcome! If you want to add a new track or fix a layout, feel free to submit a Pull Request. Please make sure new SVG files follow the same style guidelines as the existing ones. Looking for circuits to help add? Check [MISSING_TRACKS.md](./MISSING_TRACKS.md) for our tracked list of missing venues by category (with detailed audit notes in [MISSING_TRACKS_VERIFICATION.md](./MISSING_TRACKS_VERIFICATION.md)).

@@ -2,14 +2,6 @@
 
 This document compiles all racing circuits that have hosted (or are officially scheduled to host) sanctioned championship rounds for categories currently represented in [tracks.json](./tracks.json), but are currently **missing** from the RaceTracksAPI database.
 
-For detailed web verification notes, historical race dates, audit caveats, and disambiguations against similarly named circuits already present in `tracks.json`, see [MISSING_TRACKS_VERIFICATION.md](./MISSING_TRACKS_VERIFICATION.md).
-
-> [!NOTE]
-> - **Historical Formula 1 tracks** have been intentionally **skipped** per specification.
-> - **Super Formula** and audited junior formula series (**Brazilian F4**, **British F4**, **Italian F4**, **F1 Academy**, and **W Series**) are verified **100% complete** for circuit presence in [tracks.json](./tracks.json).
-> - **Super GT** is **not** 100% complete (see Section 12 for **Sendai Hi-Land Raceway** from the JGTC era).
-> - For detailed verification notes, audit caveats, and existing-track disambiguations, see [MISSING_TRACKS_VERIFICATION.md](./MISSING_TRACKS_VERIFICATION.md).
-
 ---
 
 ## 1. Stock Car Pro Series

@@ -15785,7 +15785,7 @@
                 ]
             }
         ],
-        "country": "UK",
+        "country": "GB",
         "region": "Europe",
         "latitude": "51.508100000000000",
         "longitude": "0.028900000000000",
@@ -15840,7 +15840,7 @@
                 ]
             }
         ],
-        "country": "UK",
+        "country": "GB",
         "region": "Europe",
         "latitude": "51.479167000000000",
         "longitude": "-0.157222000000000",
@@ -21994,6 +21994,65 @@
                 "end_year": null,
                 "length": 3.466,
                 "image_id": "247.6"
+            }
+        ]
+    },
+    {
+        "id": 248,
+        "name": "Autódromo Termas de Río Hondo",
+        "similarNames": null,
+        "categories": [
+            {
+                "id": 4,
+                "name": "Touring Car",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 41,
+                        "name": "TCR",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 43, "name": "TCR South America", "type": "SERIES", "years": [2022, 2023, 2024, 2025] }
+                        ]
+                    },
+                    { "id": 63, "name": "Turismo Carretera", "type": "SERIES", "years": [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026] }
+                ]
+            },
+            {
+                "id": 6,
+                "name": "Motorcycle Racing",
+                "type": "CLASS",
+                "subcategories": []
+            },
+            {
+                "id": 40,
+                "name": "Spec Series",
+                "type": "CLASS",
+                "subcategories": []
+            },
+            {
+                "id": 60,
+                "name": "Silhouette Racing Class",
+                "type": "CLASS",
+                "subcategories": [
+                    { "id": 63, "name": "Turismo Carretera", "type": "SERIES", "years": [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026] }
+                ]
+            }
+        ],
+        "country": "AR",
+        "region": "South America",
+        "latitude": "-27.505861000000000",
+        "longitude": "-64.914472000000000",
+        "isFictional": false,
+        "fictionalSource": null,
+        "layouts": [
+            {
+                "layout_id": 1,
+                "name": "Full Circuit",
+                "start_year": 2013,
+                "end_year": null,
+                "length": 4.805,
+                "image_id": "248.1"
             }
         ]
     }

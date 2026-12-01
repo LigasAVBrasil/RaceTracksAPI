@@ -55,7 +55,6 @@ This document compiles all racing circuits that have hosted (or are officially s
 | **Autódromo Internacional de Mato Grosso (Parque Novo Mato Grosso)** | Brazil |
 | **Autódromo José Carlos Bassi (La Pedrera)** | Argentina |
 | **Autódromo Municipal Juan Manuel Fangio (Rosario)** | Argentina |
-| **Autódromo Termas de Río Hondo** | Argentina |
 | **Polideportivo Ciudad de Mercedes** | Uruguay |
 
 ---

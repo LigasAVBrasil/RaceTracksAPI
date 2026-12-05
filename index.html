@@ -3,21 +3,39 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>RaceTracksAPI - Circuit Maps & Data</title>
+		<meta
+			name="description"
+			content="RaceTracksAPI: A free, open-source JSON API providing structured data and high-quality SVG maps for real-world and fictional racing circuits."
+		/>
+		<title>RaceTracksAPI - Circuit Maps &amp; Data</title>
 		<link
 			rel="icon"
 			type="image/svg+xml"
 			href="https://raw.githubusercontent.com/LigasAVBrasil/assets/refs/heads/main/logo.svg"
 		/>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+		/>
 		<style>
-			@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap");
-
 			:root {
 				--bg-color: #121212;
+				--surface-bg: #181818;
 				--card-bg: #1e1e1e;
+				--border-color: #333;
+				--border-hover: #555;
 				--text-main: #f5f5f5;
 				--text-muted: #a0a0a0;
 				--accent-green: #1b8c0d;
+				--accent-blue: #6699ff;
+			}
+
+			*,
+			*::before,
+			*::after {
+				box-sizing: border-box;
 			}
 
 			body {
@@ -27,14 +45,33 @@
 				margin: 0;
 				padding: 0;
 				line-height: 1.6;
+				min-height: 100vh;
+				display: flex;
+				flex-direction: column;
 			}
 
-			header {
+			.sr-only {
+				position: absolute;
+				width: 1px;
+				height: 1px;
+				padding: 0;
+				margin: -1px;
+				overflow: hidden;
+				clip: rect(0, 0, 0, 0);
+				white-space: nowrap;
+				border: 0;
+			}
+
+			.site-header {
 				position: relative;
 				text-align: center;
 				padding: 4rem 2rem;
-				background: linear-gradient(180deg, #1a1a1a 0%, var(--bg-color) 100%);
-				border-bottom: 1px solid #333;
+				background: linear-gradient(
+					180deg,
+					#1a1a1a 0%,
+					var(--bg-color) 100%
+				);
+				border-bottom: 1px solid var(--border-color);
 			}
 
 			.top-left-logo {
@@ -42,6 +79,7 @@
 				top: 1.5rem;
 				left: 1.5rem;
 				display: inline-block;
+				border-radius: 4px;
 				transition:
 					transform 0.2s,
 					opacity 0.2s;
@@ -52,20 +90,30 @@
 				opacity: 0.9;
 			}
 
+			.top-left-logo:focus-visible,
+			.github-link:focus-visible,
+			.maps-link:focus-visible,
+			.site-footer a:focus-visible,
+			.reset-btn:focus-visible,
+			.filter-input:focus-visible {
+				outline: 2px solid var(--accent-green);
+				outline-offset: 2px;
+			}
+
 			.top-left-logo img {
 				height: 24px;
 				width: auto;
 				display: block;
 			}
 
-			header h1 {
+			.site-header h1 {
 				font-size: 3rem;
 				margin: 0;
 				font-weight: 800;
 				letter-spacing: -1px;
 			}
 
-			header p {
+			.site-header p {
 				color: var(--text-muted);
 				max-width: 600px;
 				margin: 1rem auto;
@@ -81,7 +129,7 @@
 				text-decoration: none;
 				font-weight: 600;
 				border-radius: 4px;
-				transition: background 0.2s;
+				transition: background-color 0.2s;
 			}
 
 			.github-link:hover {
@@ -89,18 +137,28 @@
 			}
 
 			main {
+				width: 100%;
 				max-width: 1200px;
 				margin: 3rem auto;
 				padding: 0 2rem;
+				flex-grow: 1;
 			}
 
 			.filter-card {
+				background-color: var(--surface-bg);
+				border: 1px solid #262626;
 				border-radius: 12px;
 				padding: 1.5rem;
 				margin-bottom: 2rem;
 				display: flex;
+				flex-direction: column;
+				gap: 1.25rem;
+			}
+
+			.filter-row {
+				display: flex;
 				flex-wrap: wrap;
-				gap: 1.5rem;
+				gap: 1.25rem;
 				align-items: flex-end;
 			}
 
@@ -108,14 +166,25 @@
 				display: flex;
 				flex-direction: column;
 				gap: 0.5rem;
+				margin: 0;
+				padding: 0;
+				border: 0;
+				min-width: 0;
 			}
 
-			.filter-group > label:not(.toggle-wrapper) {
+			.filter-group > label:not(.toggle-wrapper),
+			.filter-group > legend {
 				font-size: 0.8rem;
 				font-weight: 600;
 				color: var(--text-muted);
 				text-transform: uppercase;
 				letter-spacing: 0.5px;
+				padding: 0;
+				margin-bottom: 0;
+			}
+
+			.filter-group > legend {
+				margin-bottom: 0.5rem;
 			}
 
 			.filter-input {
@@ -123,45 +192,57 @@
 				border-radius: 6px;
 				background-color: var(--bg-color);
 				color: var(--text-main);
-				border: 1px solid #333;
+				border: 1px solid var(--border-color);
 				font-family: inherit;
 				font-size: 0.95rem;
 				transition: border-color 0.2s;
 				height: 42px;
-				box-sizing: border-box;
+			}
+
+			.filter-input:hover {
+				border-color: var(--border-hover);
 			}
 
 			.filter-input:focus {
-				outline: none;
-				border-color: #555;
+				border-color: var(--border-hover);
 			}
 
 			.search-group {
-				flex-grow: 1;
-				min-width: 250px;
+				flex: 1 1 260px;
 			}
 
 			.min-max-wrapper {
 				display: flex;
 				align-items: center;
-				gap: 0.5rem;
+				gap: 0.4rem;
 				background-color: var(--bg-color);
-				border: 1px solid #333;
+				border: 1px solid var(--border-color);
 				border-radius: 6px;
 				padding: 0 0.5rem;
 				height: 42px;
-				box-sizing: border-box;
+				transition: border-color 0.2s;
+			}
+
+			.min-max-wrapper:hover {
+				border-color: var(--border-hover);
+			}
+
+			.min-max-wrapper:focus-within {
+				border-color: var(--accent-green);
+				outline: 2px solid rgb(from var(--accent-green) r g b / 0.35);
+				outline-offset: 1px;
 			}
 
 			.min-max-wrapper input {
 				background: transparent;
 				border: none;
 				color: var(--text-main);
-				width: 60px;
-				padding: 0.5rem;
+				width: 64px;
+				padding: 0.5rem 0.25rem;
 				text-align: center;
 				font-family: inherit;
 				font-size: 0.95rem;
+				appearance: textfield;
 			}
 
 			.min-max-wrapper input:focus {
@@ -170,8 +251,144 @@
 
 			.min-max-wrapper input::-webkit-outer-spin-button,
 			.min-max-wrapper input::-webkit-inner-spin-button {
-				-webkit-appearance: none;
+				appearance: none;
 				margin: 0;
+			}
+
+			.range-separator {
+				color: var(--text-muted);
+				user-select: none;
+			}
+
+			/* Unified Custom Combobox (Region, Country, Category) */
+			.custom-select {
+				position: relative;
+			}
+
+			.region-select {
+				min-width: 170px;
+			}
+
+			.country-select {
+				min-width: 155px;
+			}
+
+			.category-select {
+				min-width: 220px;
+				max-width: 280px;
+			}
+
+			.select-trigger {
+				width: 100%;
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				gap: 0.75rem;
+				cursor: pointer;
+				text-align: left;
+			}
+
+			.select-value {
+				display: inline-flex;
+				align-items: center;
+				gap: 0.5rem;
+				white-space: nowrap;
+				overflow: hidden;
+				text-overflow: ellipsis;
+				min-width: 0;
+			}
+
+			.select-chevron {
+				color: var(--text-muted);
+				flex-shrink: 0;
+				transition: transform 0.15s ease;
+			}
+
+			.select-trigger[aria-expanded="true"] .select-chevron {
+				transform: rotate(180deg);
+			}
+
+			.select-listbox {
+				position: absolute;
+				top: calc(100% + 4px);
+				left: 0;
+				min-width: 100%;
+				width: max-content;
+				max-width: min(360px, 85vw);
+				max-height: 280px;
+				overflow-y: auto;
+				margin: 0;
+				padding: 0.25rem;
+				list-style: none;
+				background-color: var(--card-bg);
+				border: 1px solid var(--border-hover);
+				border-radius: 8px;
+				box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
+				z-index: 50;
+			}
+
+			.select-listbox[hidden] {
+				display: none;
+			}
+
+			.select-option {
+				display: flex;
+				align-items: center;
+				gap: 0.5rem;
+				padding: 0.45rem 0.75rem;
+				border-radius: 5px;
+				font-size: 0.92rem;
+				color: var(--text-main);
+				cursor: pointer;
+				white-space: nowrap;
+			}
+
+			.select-option.is-group-root {
+				font-weight: 600;
+			}
+
+			.select-option.depth-1 {
+				padding-left: 1.5rem;
+			}
+
+			.select-option.depth-2 {
+				padding-left: 2.25rem;
+			}
+
+			.select-option.depth-3 {
+				padding-left: 3rem;
+			}
+
+			.select-option.depth-4 {
+				padding-left: 3.75rem;
+			}
+
+			.option-branch {
+				color: var(--text-muted);
+				font-weight: 400;
+			}
+
+			.select-option:hover,
+			.select-option.is-active {
+				background-color: #2c2c2c;
+			}
+
+			.select-option[aria-selected="true"] {
+				background-color: rgb(from var(--accent-green) r g b / 0.18);
+				color: #fff;
+				font-weight: 600;
+			}
+
+			.select-option[aria-selected="true"].is-active {
+				background-color: rgb(from var(--accent-green) r g b / 0.3);
+			}
+
+			.flag-icon {
+				width: 22px;
+				height: 22px;
+				object-fit: contain;
+				flex-shrink: 0;
+				display: block;
 			}
 
 			/* Main Layouts Toggle Styles */
@@ -193,9 +410,12 @@
 			}
 
 			.switch input {
+				position: absolute;
 				opacity: 0;
-				width: 0;
-				height: 0;
+				width: 100%;
+				height: 100%;
+				margin: 0;
+				cursor: pointer;
 			}
 
 			.slider {
@@ -203,8 +423,10 @@
 				cursor: pointer;
 				inset: 0;
 				background-color: var(--bg-color);
-				border: 1px solid #333;
-				transition: all 0.2s ease;
+				border: 1px solid var(--border-color);
+				transition:
+					background-color 0.2s ease,
+					border-color 0.2s ease;
 				border-radius: 24px;
 			}
 
@@ -216,7 +438,9 @@
 				left: 3px;
 				bottom: 3px;
 				background-color: var(--text-muted);
-				transition: all 0.2s ease;
+				transition:
+					transform 0.2s ease,
+					background-color 0.2s ease;
 				border-radius: 50%;
 			}
 
@@ -230,20 +454,63 @@
 				background-color: var(--accent-green);
 			}
 
-			.toggle-text {
-				font-family: inherit;
-				font-size: 0.95rem;
-				font-weight: 400;
-				text-transform: none;
-				letter-spacing: normal;
-				color: var(--text-main);
+			.switch input:focus-visible + .slider {
+				outline: 2px solid var(--accent-green);
+				outline-offset: 2px;
 			}
 
-			.counter-wrapper {
+			.toggle-text {
+				font-size: 0.95rem;
+				font-weight: 400;
+				color: var(--text-main);
+				white-space: nowrap;
+			}
+
+			.filter-status {
 				margin-left: auto;
 				display: flex;
 				align-items: center;
-				height: 42px;
+				gap: 0.75rem;
+				min-height: 42px;
+			}
+
+			.reset-btn {
+				height: 36px;
+				padding: 0 0.9rem;
+				border-radius: 20px;
+				border: 1px solid var(--border-color);
+				background-color: transparent;
+				color: var(--text-muted);
+				font-family: inherit;
+				font-size: 0.85rem;
+				font-weight: 600;
+				cursor: pointer;
+				transition:
+					color 0.2s,
+					border-color 0.2s,
+					background-color 0.2s;
+			}
+
+			.reset-btn:hover {
+				color: var(--text-main);
+				border-color: var(--border-hover);
+				background-color: #242424;
+			}
+
+			.reset-btn[hidden] {
+				display: none;
+			}
+
+			.track-counter {
+				display: inline-block;
+				color: var(--accent-green);
+				font-size: 0.9rem;
+				font-weight: 600;
+				background-color: rgb(from var(--accent-green) r g b / 0.1);
+				padding: 0.4rem 1rem;
+				border-radius: 20px;
+				white-space: nowrap;
+				border: 1px solid rgb(from var(--accent-green) r g b / 0.3);
 			}
 
 			.track-grid {
@@ -254,7 +521,7 @@
 
 			.card {
 				background-color: var(--card-bg);
-				border: 1px solid #333;
+				border: 1px solid var(--border-color);
 				border-radius: 12px;
 				overflow: hidden;
 				transition:
@@ -266,10 +533,11 @@
 
 			.card:hover {
 				transform: translateY(-5px);
-				border-color: #555;
+				border-color: var(--border-hover);
 			}
 
 			.card-image {
+				margin: 0;
 				width: 100%;
 				height: 200px;
 				background-color: #111;
@@ -277,8 +545,7 @@
 				align-items: center;
 				justify-content: center;
 				padding: 1rem;
-				box-sizing: border-box;
-				border-bottom: 1px solid #333;
+				border-bottom: 1px solid var(--border-color);
 			}
 
 			.card-image img {
@@ -295,10 +562,13 @@
 			.card-content {
 				padding: 1.5rem;
 				flex-grow: 1;
+				display: flex;
+				flex-direction: column;
 			}
 
 			.badge {
 				display: inline-block;
+				align-self: flex-start;
 				padding: 0.2rem 0.6rem;
 				font-size: 0.75rem;
 				font-weight: 600;
@@ -315,36 +585,164 @@
 
 			.badge.fictional {
 				background-color: rgb(from #0055ff r g b / 0.1);
-				color: #6699ff;
+				color: var(--accent-blue);
 				border: 1px solid rgb(from #0055ff r g b / 0.3);
 			}
 
-			.card h2 {
-				margin: 0 0 0.5rem 0;
+			.card-title {
+				margin: 0 0 0.75rem 0;
 				font-size: 1.25rem;
+				line-height: 1.3;
 			}
 
-			.card h3 {
-				margin: 0 0 1rem 0;
-				font-size: 1rem;
+			.card-meta {
+				margin: 0 0 1.25rem 0;
+				display: flex;
+				flex-direction: column;
+				gap: 0.4rem;
+				font-size: 0.95rem;
 				color: var(--text-muted);
-				font-weight: 400;
+			}
+
+			.card-meta-row {
+				display: flex;
+				gap: 0.35rem;
+				flex-wrap: wrap;
+			}
+
+			.card-meta dt {
+				font-weight: 600;
+				color: var(--text-muted);
+			}
+
+			.card-meta dd {
+				margin: 0;
 			}
 
 			.card-footer {
 				display: flex;
 				justify-content: space-between;
 				align-items: center;
+				gap: 0.75rem;
 				margin-top: auto;
 				padding-top: 1rem;
-				border-top: 1px solid #333;
+				border-top: 1px solid var(--border-color);
 				font-size: 0.85rem;
 				color: var(--text-muted);
+			}
+
+			.card-location {
+				display: flex;
+				align-items: center;
+				gap: 0.9rem;
+			}
+
+			.card-country {
+				display: inline-flex;
+				align-items: center;
+				gap: 0.35rem;
+			}
+
+			.maps-link {
+				color: var(--text-muted);
+				text-decoration: none;
+				display: inline-flex;
+				align-items: center;
+				gap: 0.25rem;
+				border-radius: 4px;
+				transition: color 0.2s;
+			}
+
+			.maps-link:hover {
+				color: var(--text-main);
+			}
+
+			.empty-state,
+			.error-state {
+				text-align: center;
+				width: 100%;
+				grid-column: 1 / -1;
+				padding: 2rem 1rem;
+				margin: 0;
+			}
+
+			.empty-state {
+				color: var(--text-muted);
+			}
+
+			.error-state {
+				color: var(--accent-green);
+			}
+
+			.site-footer {
+				margin-top: 4rem;
+				padding: 2rem;
+				border-top: 1px solid var(--border-color);
+				text-align: center;
+				font-size: 0.9rem;
+				color: var(--text-muted);
+			}
+
+			.site-footer nav {
+				display: flex;
+				justify-content: center;
+				flex-wrap: wrap;
+				gap: 1.5rem;
+				margin-top: 0.5rem;
+			}
+
+			.site-footer a {
+				color: var(--text-muted);
+				text-decoration: none;
+				border-radius: 4px;
+				transition: color 0.2s;
+			}
+
+			.site-footer a:hover {
+				color: var(--text-main);
+			}
+
+			@media (max-width: 640px) {
+				.site-header {
+					padding: 4.5rem 1.25rem 3rem;
+				}
+
+				.site-header h1 {
+					font-size: 2.2rem;
+				}
+
+				main {
+					margin: 2rem auto;
+					padding: 0 1rem;
+				}
+
+				.filter-card {
+					padding: 1.15rem;
+				}
+
+				.filter-row {
+					flex-direction: column;
+					align-items: stretch;
+				}
+
+				.category-select {
+					max-width: none;
+				}
+
+				.filter-status {
+					margin-left: 0;
+					justify-content: space-between;
+				}
+
+				.track-grid {
+					grid-template-columns: 1fr;
+					gap: 1.25rem;
+				}
 			}
 		</style>
 	</head>
 	<body>
-		<header>
+		<header class="site-header">
 			<a
 				href="https://ligasavbrasil.com.br"
 				target="_blank"
@@ -360,265 +758,407 @@
 
 			<h1>RaceTracksAPI</h1>
 			<p>
-				A free, open-source JSON API providing structured data and high-quality
-				SVG maps for real-world and fictional racing circuits.
+				A free, open-source JSON API providing structured data and
+				high-quality SVG maps for real-world and fictional racing
+				circuits.
 			</p>
 			<a
 				href="https://github.com/LigasAVBrasil/RaceTracksAPI"
+				target="_blank"
+				rel="noopener noreferrer"
 				class="github-link"
 				>View on GitHub</a
 			>
 		</header>
 
 		<main>
-			<div class="filter-card">
-				<div class="filter-group search-group">
-					<label for="search-input">Search</label>
-					<input
-						type="text"
-						id="search-input"
-						class="filter-input"
-						placeholder="Track or layout (e.g., Oval)"
-					/>
-				</div>
+			<section class="filters-section" aria-labelledby="filters-heading">
+				<h2 id="filters-heading" class="sr-only">Filter Circuits</h2>
 
-				<div class="filter-group">
-					<label>Length (km)</label>
-					<div class="min-max-wrapper">
-						<input
-							type="number"
-							id="min-length"
-							placeholder="Min"
-							min="0"
-							step="0.1"
-						/>
-						<span style="color: var(--text-muted)">-</span>
-						<input
-							type="number"
-							id="max-length"
-							placeholder="Max"
-							min="0"
-							step="0.1"
-						/>
+				<form class="filter-card" id="filter-form" role="search">
+					<div class="filter-row">
+						<div class="filter-group search-group">
+							<label for="search-input">Search</label>
+							<input
+								type="search"
+								id="search-input"
+								class="filter-input"
+								placeholder="Track, layout, or country (press /)"
+								autocomplete="off"
+							/>
+						</div>
+
+						<fieldset class="filter-group filter-range">
+							<legend>Length (km)</legend>
+							<div class="min-max-wrapper">
+								<input
+									type="number"
+									id="min-length"
+									placeholder="Min"
+									min="0"
+									step="0.1"
+									aria-label="Minimum length in kilometers"
+								/>
+								<span class="range-separator" aria-hidden="true"
+									>–</span
+								>
+								<input
+									type="number"
+									id="max-length"
+									placeholder="Max"
+									min="0"
+									step="0.1"
+									aria-label="Maximum length in kilometers"
+								/>
+							</div>
+						</fieldset>
+
+						<fieldset class="filter-group filter-range">
+							<legend>Years</legend>
+							<div class="min-max-wrapper">
+								<input
+									type="number"
+									id="min-year"
+									placeholder="1909"
+									min="1900"
+									step="1"
+									aria-label="Minimum active year"
+								/>
+								<span class="range-separator" aria-hidden="true"
+									>–</span
+								>
+								<input
+									type="number"
+									id="max-year"
+									placeholder="2026"
+									min="1900"
+									step="1"
+									aria-label="Maximum active year"
+								/>
+							</div>
+						</fieldset>
 					</div>
-				</div>
 
-				<div class="filter-group">
-					<label>Years</label>
-					<div class="min-max-wrapper">
-						<input
-							type="number"
-							id="min-year"
-							placeholder="1909"
-							min="1900"
-							step="1"
-						/>
-						<span style="color: var(--text-muted)">-</span>
-						<input
-							type="number"
-							id="max-year"
-							placeholder="2026"
-							min="1900"
-							step="1"
-						/>
+					<div class="filter-row">
+						<div class="filter-group">
+							<label
+								id="region-filter-label"
+								for="region-filter-trigger"
+								>Region</label
+							>
+							<input
+								type="hidden"
+								id="region-filter"
+								name="region"
+								value="All"
+							/>
+							<div
+								class="custom-select region-select"
+								id="region-select"
+							>
+								<button
+									type="button"
+									id="region-filter-trigger"
+									class="filter-input select-trigger"
+									role="combobox"
+									aria-haspopup="listbox"
+									aria-expanded="false"
+									aria-controls="region-filter-listbox"
+									aria-labelledby="region-filter-label region-filter-value"
+								>
+									<span
+										id="region-filter-value"
+										class="select-value"
+										>All Regions</span
+									>
+									<svg
+										class="select-chevron"
+										viewBox="0 0 12 12"
+										width="12"
+										height="12"
+										aria-hidden="true"
+									>
+										<path
+											d="M2.5 4.5 6 8l3.5-3.5"
+											fill="none"
+											stroke="currentColor"
+											stroke-width="1.6"
+											stroke-linecap="round"
+											stroke-linejoin="round"
+										/>
+									</svg>
+								</button>
+								<ul
+									id="region-filter-listbox"
+									class="select-listbox"
+									role="listbox"
+									aria-labelledby="region-filter-label"
+									tabindex="-1"
+									hidden
+								></ul>
+							</div>
+						</div>
+
+						<div class="filter-group">
+							<label
+								id="country-filter-label"
+								for="country-filter-trigger"
+								>Country</label
+							>
+							<input
+								type="hidden"
+								id="country-filter"
+								name="country"
+								value="All"
+							/>
+							<div
+								class="custom-select country-select"
+								id="country-select"
+							>
+								<button
+									type="button"
+									id="country-filter-trigger"
+									class="filter-input select-trigger"
+									role="combobox"
+									aria-haspopup="listbox"
+									aria-expanded="false"
+									aria-controls="country-filter-listbox"
+									aria-labelledby="country-filter-label country-filter-value"
+								>
+									<span
+										id="country-filter-value"
+										class="select-value"
+										>All Countries</span
+									>
+									<svg
+										class="select-chevron"
+										viewBox="0 0 12 12"
+										width="12"
+										height="12"
+										aria-hidden="true"
+									>
+										<path
+											d="M2.5 4.5 6 8l3.5-3.5"
+											fill="none"
+											stroke="currentColor"
+											stroke-width="1.6"
+											stroke-linecap="round"
+											stroke-linejoin="round"
+										/>
+									</svg>
+								</button>
+								<ul
+									id="country-filter-listbox"
+									class="select-listbox"
+									role="listbox"
+									aria-labelledby="country-filter-label"
+									tabindex="-1"
+									hidden
+								></ul>
+							</div>
+						</div>
+
+						<div class="filter-group">
+							<label
+								id="category-filter-label"
+								for="category-filter-trigger"
+								>Category</label
+							>
+							<input
+								type="hidden"
+								id="category-filter"
+								name="category"
+								value="All"
+							/>
+							<div
+								class="custom-select category-select"
+								id="category-select"
+							>
+								<button
+									type="button"
+									id="category-filter-trigger"
+									class="filter-input select-trigger"
+									role="combobox"
+									aria-haspopup="listbox"
+									aria-expanded="false"
+									aria-controls="category-filter-listbox"
+									aria-labelledby="category-filter-label category-filter-value"
+								>
+									<span
+										id="category-filter-value"
+										class="select-value"
+										>All Categories</span
+									>
+									<svg
+										class="select-chevron"
+										viewBox="0 0 12 12"
+										width="12"
+										height="12"
+										aria-hidden="true"
+									>
+										<path
+											d="M2.5 4.5 6 8l3.5-3.5"
+											fill="none"
+											stroke="currentColor"
+											stroke-width="1.6"
+											stroke-linecap="round"
+											stroke-linejoin="round"
+										/>
+									</svg>
+								</button>
+								<ul
+									id="category-filter-listbox"
+									class="select-listbox"
+									role="listbox"
+									aria-labelledby="category-filter-label"
+									tabindex="-1"
+									hidden
+								></ul>
+							</div>
+						</div>
+
+						<fieldset class="filter-group filter-toggle">
+							<legend>Layout Type</legend>
+							<label
+								class="toggle-wrapper"
+								for="main-layout-toggle"
+							>
+								<span class="switch">
+									<input
+										type="checkbox"
+										id="main-layout-toggle"
+										role="switch"
+									/>
+									<span
+										class="slider"
+										aria-hidden="true"
+									></span>
+								</span>
+								<span class="toggle-text"
+									>Main Layouts Only</span
+								>
+							</label>
+						</fieldset>
+
+						<div class="filter-status">
+							<button
+								type="reset"
+								id="reset-filters"
+								class="reset-btn"
+								hidden
+							>
+								Reset
+							</button>
+							<output
+								id="track-counter"
+								class="track-counter"
+								for="search-input min-length max-length min-year max-year region-filter country-filter category-filter main-layout-toggle"
+								aria-live="polite"
+								aria-atomic="true"
+								>Loading...</output
+							>
+						</div>
 					</div>
-				</div>
+				</form>
+			</section>
 
-				<div style="flex-basis: 100%; height: 0; margin: 0"></div>
-
-				<div class="filter-group">
-					<label for="region-filter">Region</label>
-					<select
-						id="region-filter"
-						class="filter-input"
-						style="cursor: pointer"
-					>
-						<option value="All">All Regions</option>
-						<option value="Africa">Africa</option>
-						<option value="Asia">Asia</option>
-						<option value="Europe">Europe</option>
-						<option value="Middle East">Middle East</option>
-						<option value="North America">North America</option>
-						<option value="Oceania">Oceania</option>
-						<option value="South America">South America</option>
-					</select>
-				</div>
-
-				<div class="filter-group">
-					<label for="category-filter">Category</label>
-					<select
-						id="category-filter"
-						class="filter-input"
-						style="cursor: pointer"
-					>
-						<option value="All">All Categories</option>
-					</select>
-				</div>
-
-				<div class="filter-group">
-					<label>Layout Type</label>
-					<label class="toggle-wrapper" for="main-layout-toggle">
-						<span class="switch">
-							<input type="checkbox" id="main-layout-toggle" />
-							<span class="slider"></span>
-						</span>
-						<span class="toggle-text">Main Layouts Only</span>
-					</label>
-				</div>
-
-				<div class="counter-wrapper">
-					<span
-						id="track-counter"
-						style="
-							color: var(--accent-green);
-							font-size: 0.9rem;
-							font-weight: 600;
-							background-color: rgb(from var(--accent-green) r g b / 0.1);
-							padding: 0.4rem 1rem;
-							border-radius: 20px;
-							white-space: nowrap;
-							border: 1px solid rgb(from var(--accent-green) r g b / 0.3);
-						"
-					>
-						Loading...
-					</span>
-				</div>
-			</div>
-			<div class="track-grid" id="track-grid"></div>
+			<section class="results-section" aria-labelledby="results-heading">
+				<h2 id="results-heading" class="sr-only">Circuit Layouts</h2>
+				<div class="track-grid" id="track-grid"></div>
+			</section>
 		</main>
+
+		<footer class="site-footer">
+			<p>RaceTracksAPI — Open-source racing circuit maps and metadata.</p>
+			<nav aria-label="Project resources">
+				<a href="./tracks.json">tracks.json</a>
+				<a href="./MISSING_TRACKS.md">Missing Tracks</a>
+				<a
+					href="https://github.com/LigasAVBrasil/RaceTracksAPI"
+					target="_blank"
+					rel="noopener noreferrer"
+					>GitHub</a
+				>
+			</nav>
+		</footer>
 
 		<script>
 			let allTracksData = [];
+			const customSelects = [];
+			let regionSelect = null;
+			let countrySelect = null;
+			let categorySelect = null;
 
-			function renderTracks(tracksToRender) {
-				const grid = document.getElementById("track-grid");
-				grid.innerHTML = "";
-				let layoutCount = 0;
+			const regionDisplayNames =
+				typeof Intl !== "undefined" &&
+				typeof Intl.DisplayNames === "function"
+					? new Intl.DisplayNames(["en"], { type: "region" })
+					: null;
 
-				tracksToRender.forEach((track) => {
-					if (!track.layouts || track.layouts.length === 0) return;
-
-					track.layouts.forEach((layout) => {
-						layoutCount++;
-						const card = document.createElement("div");
-						card.className = "card";
-
-						const isFictional = track.isFictional === true;
-						const badgeClass = isFictional ? "badge fictional" : "badge real";
-						const badgeText = isFictional
-							? `Fictional (${track.fictionalSource})`
-							: "Real World Circuit";
-
-						let yearString = "";
-						if (layout.start_year) {
-							const endYear = layout.end_year ? layout.end_year : "Present";
-							yearString = ` (${layout.start_year} - ${endYear})`;
-						}
-						const lengthMiles = (parseFloat(layout.length) * 0.621371).toFixed(
-							3,
-						);
-
-						let mapsLinkHtml = "";
-						if (track.latitude && track.longitude) {
-							const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${track.latitude},${track.longitude}`;
-							mapsLinkHtml = `
-								<a href="${mapsUrl}" target="_blank" style="color: var(--text-muted); text-decoration: none; display: flex; align-items: center; gap: 4px; transition: color 0.2s;" onmouseover="this.style.color='var(--text-main)'" onmouseout="this.style.color='var(--text-muted)'" title="View on Google Maps">
-									📍 Maps
-								</a>
-							`;
-						}
-
-						card.innerHTML = `
-							<div class="card-image">
-								<img src="./images/track_${layout.image_id}.svg" alt="Map of ${track.name} - ${layout.name}" onerror="this.style.display='none'">
-							</div>
-							<div class="card-content">
-								<span class="${badgeClass}">${badgeText}</span>
-								<h2>${track.name}</h2>
-								<h3><strong>Layout:</strong> ${layout.name}${yearString}</h3>
-								
-								<p style="margin: 0 0 1rem 0; font-size: 0.95rem; color: var(--text-muted);">
-									<strong>Length:</strong> ${layout.length}km / ${lengthMiles} miles
-								</p>
-
-								<div class="card-footer">
-									<div style="display: flex; align-items: center; gap: 15px;">
-										<span style="display: flex; align-items: center; gap: 5px;">
-											<img src="https://flagsapi.com/${track.country}/flat/64.png" style="width: 24px; height: auto;" alt="${track.country} flag">
-											${track.country}
-										</span>
-										${mapsLinkHtml}
-									</div>
-									
-									<span>ID: ${layout.image_id}</span>
-								</div>
-							</div>
-						`;
-						grid.appendChild(card);
-					});
-				});
-
-				const counterElement = document.getElementById("track-counter");
-				if (counterElement) {
-					counterElement.textContent = `${layoutCount} Layout(s)`;
-				}
-				if (layoutCount === 0) {
-					grid.innerHTML = `<p style="color: var(--text-muted); text-align: center; width: 100%; grid-column: 1 / -1;">No tracks found matching your filters.</p>`;
-				}
+			function normalizeText(value) {
+				if (!value) return "";
+				return String(value)
+					.normalize("NFD")
+					.replace(/[\u0300-\u036f]/g, "")
+					.toLowerCase();
 			}
 
-			function populateCategories(tracks) {
-				const categoryFilter = document.getElementById("category-filter");
-
-				categoryFilter.innerHTML =
-					'<option value="All">All Categories</option>';
-
-				const categoryTree = {};
-
-				function mergeIntoTree(treeNode, category) {
-					if (!treeNode[category.name]) {
-						treeNode[category.name] = { subcategories: {} };
-					}
-					if (category.subcategories && category.subcategories.length > 0) {
-						category.subcategories.forEach((sub) => {
-							mergeIntoTree(treeNode[category.name].subcategories, sub);
-						});
+			function getCountryName(code) {
+				if (!code) return "";
+				if (regionDisplayNames) {
+					try {
+						return regionDisplayNames.of(code) || code;
+					} catch {
+						return code;
 					}
 				}
+				return code;
+			}
 
+			function getFlagUrl(code) {
+				return `https://flagsapi.com/${encodeURIComponent(code)}/flat/64.png`;
+			}
+
+			function createFlagImg(code) {
+				const img = document.createElement("img");
+				img.src = getFlagUrl(code);
+				img.alt = "";
+				img.width = 22;
+				img.height = 22;
+				img.loading = "lazy";
+				img.decoding = "async";
+				img.className = "flag-icon";
+				img.addEventListener("error", () => {
+					img.hidden = true;
+				});
+				return img;
+			}
+
+			function getAvailableRegions(tracks) {
+				const regions = new Set();
 				tracks.forEach((track) => {
-					if (track.categories) {
-						track.categories.forEach((cat) => mergeIntoTree(categoryTree, cat));
+					if (track.region) regions.add(track.region);
+				});
+				return Array.from(regions).sort((a, b) => a.localeCompare(b));
+			}
+
+			function getAvailableCountries(tracks, regionValue = "All") {
+				const countries = new Set();
+				tracks.forEach((track) => {
+					if (!track.country) return;
+					if (regionValue === "All" || track.region === regionValue) {
+						countries.add(track.country);
 					}
 				});
-
-				function renderTreeOptions(treeNode, level = 0) {
-					const sortedKeys = Object.keys(treeNode).sort();
-
-					sortedKeys.forEach((categoryName) => {
-						const option = document.createElement("option");
-						option.value = categoryName;
-
-						const indent = "\u00A0\u00A0\u00A0\u00A0".repeat(level);
-						const prefix = level > 0 ? indent + "↳ " : "";
-
-						option.textContent = prefix + categoryName;
-
-						if (level === 0) {
-							option.style.fontWeight = "bold";
-						}
-
-						categoryFilter.appendChild(option);
-
-						renderTreeOptions(treeNode[categoryName].subcategories, level + 1);
-					});
-				}
-				renderTreeOptions(categoryTree);
+				return Array.from(countries).sort((a, b) => a.localeCompare(b));
 			}
 
 			function hasCategory(category, targetName) {
 				if (category.name === targetName) return true;
-				if (category.subcategories && category.subcategories.length > 0) {
+				if (
+					category.subcategories &&
+					category.subcategories.length > 0
+				) {
 					return category.subcategories.some((sub) =>
 						hasCategory(sub, targetName),
 					);
@@ -626,126 +1166,861 @@
 				return false;
 			}
 
-			function applyFilters() {
-				const regionValue = document.getElementById("region-filter").value;
-				const categoryValue = document.getElementById("category-filter").value;
-				const searchValue = document
-					.getElementById("search-input")
-					.value.toLowerCase()
-					.trim();
-				const mainOnly = document.getElementById("main-layout-toggle").checked;
+			function filterTracks(tracks, criteria) {
+				const normalizedSearch = normalizeText(criteria.search).trim();
+				const hasMinLength =
+					criteria.minLength !== "" &&
+					Number.isFinite(Number(criteria.minLength));
+				const hasMaxLength =
+					criteria.maxLength !== "" &&
+					Number.isFinite(Number(criteria.maxLength));
+				const minLength = hasMinLength
+					? Number(criteria.minLength)
+					: -Infinity;
+				const maxLength = hasMaxLength
+					? Number(criteria.maxLength)
+					: Infinity;
 
-				const minLength =
-					parseFloat(document.getElementById("min-length").value) || 0;
-				const maxLength =
-					parseFloat(document.getElementById("max-length").value) || Infinity;
+				const hasMinYear =
+					criteria.minYear !== "" &&
+					Number.isFinite(Number(criteria.minYear));
+				const hasMaxYear =
+					criteria.maxYear !== "" &&
+					Number.isFinite(Number(criteria.maxYear));
+				const filterMinYear = hasMinYear
+					? parseInt(criteria.minYear, 10)
+					: -Infinity;
+				const filterMaxYear = hasMaxYear
+					? parseInt(criteria.maxYear, 10)
+					: Infinity;
 
-				const minYearStr = document.getElementById("min-year").value;
-				const maxYearStr = document.getElementById("max-year").value;
-				const filterMinYear = parseInt(minYearStr) || 0;
-				const filterMaxYear = parseInt(maxYearStr) || Infinity;
-
-				const filteredTracks = allTracksData
+				return tracks
 					.map((track) => {
 						const matchesRegion =
-							regionValue === "All" || track.region === regionValue;
+							criteria.region === "All" ||
+							track.region === criteria.region;
+						const matchesCountry =
+							criteria.country === "All" ||
+							track.country === criteria.country;
 
-						let matchesCategory = categoryValue === "All";
+						let matchesCategory = criteria.category === "All";
 						if (!matchesCategory && track.categories) {
-							matchesCategory = track.categories.some((category) =>
-								hasCategory(category, categoryValue),
+							matchesCategory = track.categories.some(
+								(category) =>
+									hasCategory(category, criteria.category),
 							);
 						}
 
-						if (!matchesRegion || !matchesCategory) {
+						if (
+							!matchesRegion ||
+							!matchesCountry ||
+							!matchesCategory
+						) {
 							return { ...track, layouts: [] };
 						}
 
-						const trackName = track.name.toLowerCase();
-						let trackSearchMatch = trackName.includes(searchValue);
-						if (!trackSearchMatch && track.similarNames) {
-							trackSearchMatch = track.similarNames.some((alias) =>
-								alias.toLowerCase().includes(searchValue),
+						let trackSearchMatch = normalizedSearch === "";
+						if (!trackSearchMatch) {
+							const trackName = normalizeText(track.name);
+							const countryCode = normalizeText(track.country);
+							const countryName = normalizeText(
+								getCountryName(track.country),
 							);
+
+							trackSearchMatch =
+								trackName.includes(normalizedSearch) ||
+								countryCode === normalizedSearch ||
+								countryName.includes(normalizedSearch);
+
+							if (!trackSearchMatch && track.similarNames) {
+								trackSearchMatch = track.similarNames.some(
+									(alias) =>
+										normalizeText(alias).includes(
+											normalizedSearch,
+										),
+								);
+							}
 						}
 
-						const filteredLayouts = track.layouts.filter((layout) => {
-							if (mainOnly && !/\.1$/.test(String(layout.image_id))) {
-								return false;
-							}
-
-							const layoutNameMatch = layout.name
-								.toLowerCase()
-								.includes(searchValue);
-
-							const matchesSearch = trackSearchMatch || layoutNameMatch;
-
-							const length = parseFloat(layout.length);
-							const matchesLength = length >= minLength && length <= maxLength;
-
-							let matchesYear = true;
-							if (minYearStr || maxYearStr) {
-								if (layout.start_year) {
-									const lStart = parseInt(layout.start_year);
-									const lEnd = layout.end_year
-										? parseInt(layout.end_year)
-										: new Date().getFullYear();
-
-									matchesYear =
-										lStart <= filterMaxYear && lEnd >= filterMinYear;
-								} else {
-									matchesYear = false;
+						const filteredLayouts = (track.layouts || []).filter(
+							(layout) => {
+								if (
+									criteria.mainOnly &&
+									!/\.1$/.test(String(layout.image_id))
+								) {
+									return false;
 								}
-							}
 
-							return matchesSearch && matchesLength && matchesYear;
-						});
+								const layoutNameMatch =
+									normalizedSearch !== "" &&
+									normalizeText(layout.name).includes(
+										normalizedSearch,
+									);
+								const matchesSearch =
+									trackSearchMatch || layoutNameMatch;
+
+								const length = parseFloat(layout.length);
+								const matchesLength =
+									!Number.isNaN(length) &&
+									length >= minLength &&
+									length <= maxLength;
+
+								let matchesYear = true;
+								if (hasMinYear || hasMaxYear) {
+									if (layout.start_year) {
+										const lStart = parseInt(
+											layout.start_year,
+											10,
+										);
+										const lEnd = layout.end_year
+											? parseInt(layout.end_year, 10)
+											: Infinity;
+										matchesYear =
+											lStart <= filterMaxYear &&
+											lEnd >= filterMinYear;
+									} else {
+										matchesYear = false;
+									}
+								}
+
+								return (
+									matchesSearch &&
+									matchesLength &&
+									matchesYear
+								);
+							},
+						);
 
 						return { ...track, layouts: filteredLayouts };
 					})
 					.filter((track) => track.layouts.length > 0);
+			}
 
+			function createTrackCard(track, layout) {
+				const card = document.createElement("article");
+				card.className = "card";
+
+				const figure = document.createElement("figure");
+				figure.className = "card-image";
+
+				const mapImg = document.createElement("img");
+				mapImg.src = `./images/track_${encodeURIComponent(layout.image_id)}.svg`;
+				mapImg.alt = `Map of ${track.name} - ${layout.name}`;
+				mapImg.loading = "lazy";
+				mapImg.decoding = "async";
+				mapImg.addEventListener("error", () => {
+					mapImg.hidden = true;
+				});
+				figure.appendChild(mapImg);
+
+				const content = document.createElement("div");
+				content.className = "card-content";
+
+				const isFictional = track.isFictional === true;
+				const badge = document.createElement("span");
+				badge.className = isFictional
+					? "badge fictional"
+					: "badge real";
+				badge.textContent = isFictional
+					? `Fictional (${track.fictionalSource})`
+					: "Real World Circuit";
+
+				const title = document.createElement("h3");
+				title.className = "card-title";
+				title.textContent = track.name;
+
+				const meta = document.createElement("dl");
+				meta.className = "card-meta";
+
+				let yearString = "";
+				if (layout.start_year) {
+					const endYear = layout.end_year
+						? layout.end_year
+						: "Present";
+					yearString = ` (${layout.start_year} – ${endYear})`;
+				}
+
+				const layoutRow = document.createElement("div");
+				layoutRow.className = "card-meta-row";
+				const layoutDt = document.createElement("dt");
+				layoutDt.textContent = "Layout:";
+				const layoutDd = document.createElement("dd");
+				layoutDd.textContent = `${layout.name}${yearString}`;
+				layoutRow.append(layoutDt, layoutDd);
+
+				const lengthMiles = (
+					parseFloat(layout.length) * 0.621371
+				).toFixed(3);
+				const lengthRow = document.createElement("div");
+				lengthRow.className = "card-meta-row";
+				const lengthDt = document.createElement("dt");
+				lengthDt.textContent = "Length:";
+				const lengthDd = document.createElement("dd");
+				lengthDd.textContent = `${layout.length} km / ${lengthMiles} miles`;
+				lengthRow.append(lengthDt, lengthDd);
+
+				meta.append(layoutRow, lengthRow);
+
+				const footer = document.createElement("footer");
+				footer.className = "card-footer";
+
+				const location = document.createElement("div");
+				location.className = "card-location";
+
+				const countrySpan = document.createElement("span");
+				countrySpan.className = "card-country";
+				const fullCountryName = getCountryName(track.country);
+				countrySpan.title = fullCountryName;
+				countrySpan.setAttribute(
+					"aria-label",
+					`${fullCountryName} (${track.country})`,
+				);
+				countrySpan.append(createFlagImg(track.country), track.country);
+				location.appendChild(countrySpan);
+
+				if (track.latitude && track.longitude) {
+					const mapsLink = document.createElement("a");
+					mapsLink.className = "maps-link";
+					mapsLink.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(track.latitude)},${encodeURIComponent(track.longitude)}`;
+					mapsLink.target = "_blank";
+					mapsLink.rel = "noopener noreferrer";
+					mapsLink.title = "View on Google Maps";
+					mapsLink.textContent = "📍 Maps";
+					location.appendChild(mapsLink);
+				}
+
+				const idSpan = document.createElement("span");
+				idSpan.textContent = `ID: ${layout.image_id}`;
+
+				footer.append(location, idSpan);
+				content.append(badge, title, meta, footer);
+				card.append(figure, content);
+
+				return card;
+			}
+
+			function renderTracks(tracksToRender) {
+				const grid = document.getElementById("track-grid");
+				const fragment = document.createDocumentFragment();
+				let layoutCount = 0;
+
+				tracksToRender.forEach((track) => {
+					if (!track.layouts || track.layouts.length === 0) return;
+
+					track.layouts.forEach((layout) => {
+						layoutCount++;
+						fragment.appendChild(createTrackCard(track, layout));
+					});
+				});
+
+				grid.replaceChildren();
+				if (layoutCount === 0) {
+					const emptyMessage = document.createElement("p");
+					emptyMessage.className = "empty-state";
+					emptyMessage.textContent =
+						"No tracks found matching your filters.";
+					grid.appendChild(emptyMessage);
+				} else {
+					grid.appendChild(fragment);
+				}
+
+				const counterElement = document.getElementById("track-counter");
+				if (counterElement) {
+					const trackCount = tracksToRender.length;
+					const layoutLabel =
+						layoutCount === 1 ? "Layout" : "Layouts";
+					const trackLabel = trackCount === 1 ? "Track" : "Tracks";
+					counterElement.textContent =
+						layoutCount > 0
+							? `${layoutCount} ${layoutLabel} (${trackCount} ${trackLabel})`
+							: "0 Layouts";
+				}
+			}
+
+			function closeAllSelects(except = null) {
+				customSelects.forEach((select) => {
+					if (select !== except && select.isOpen()) {
+						select.close();
+					}
+				});
+			}
+
+			function createCustomSelect({
+				idPrefix,
+				containerId,
+				inputId,
+				triggerId,
+				valueId,
+				listboxId,
+				defaultLabel,
+				onChange,
+			}) {
+				const container = document.getElementById(containerId);
+				const hiddenInput = document.getElementById(inputId);
+				const trigger = document.getElementById(triggerId);
+				const valueContainer = document.getElementById(valueId);
+				const listbox = document.getElementById(listboxId);
+
+				let items = [];
+				let activeIndex = -1;
+				let typeaheadBuffer = "";
+				let typeaheadTimer = null;
+
+				function getOptionElements() {
+					return Array.from(
+						listbox.querySelectorAll('[role="option"]'),
+					);
+				}
+
+				function renderTriggerValue(code) {
+					valueContainer.replaceChildren();
+					const item = items.find((it) => it.value === code);
+
+					if (!item || code === "All") {
+						valueContainer.textContent = defaultLabel;
+						valueContainer.removeAttribute("title");
+						return;
+					}
+
+					if (item.title) {
+						valueContainer.title = item.title;
+					} else {
+						valueContainer.removeAttribute("title");
+					}
+
+					if (typeof item.renderTrigger === "function") {
+						item.renderTrigger(valueContainer);
+					} else {
+						valueContainer.textContent = item.label;
+					}
+				}
+
+				function setActiveOption(index) {
+					const options = getOptionElements();
+					options.forEach((opt) => opt.classList.remove("is-active"));
+
+					if (index < 0 || index >= options.length) {
+						activeIndex = -1;
+						trigger.removeAttribute("aria-activedescendant");
+						return;
+					}
+
+					activeIndex = index;
+					const activeOption = options[index];
+					activeOption.classList.add("is-active");
+					trigger.setAttribute(
+						"aria-activedescendant",
+						activeOption.id,
+					);
+					activeOption.scrollIntoView({ block: "nearest" });
+				}
+
+				function isOpen() {
+					return !listbox.hidden;
+				}
+
+				function open() {
+					closeAllSelects(controller);
+					const currentVal = hiddenInput.value || "All";
+					listbox.hidden = false;
+					trigger.setAttribute("aria-expanded", "true");
+
+					const options = getOptionElements();
+					const selectedIdx = options.findIndex(
+						(opt) => opt.dataset.value === currentVal,
+					);
+					setActiveOption(selectedIdx >= 0 ? selectedIdx : 0);
+				}
+
+				function close({ restoreFocus = false } = {}) {
+					listbox.hidden = true;
+					trigger.setAttribute("aria-expanded", "false");
+					setActiveOption(-1);
+					clearTimeout(typeaheadTimer);
+					typeaheadBuffer = "";
+
+					if (restoreFocus) {
+						trigger.focus();
+					}
+				}
+
+				function setValue(value, { triggerChange = true } = {}) {
+					hiddenInput.value = value;
+					renderTriggerValue(value);
+
+					getOptionElements().forEach((opt) => {
+						opt.setAttribute(
+							"aria-selected",
+							opt.dataset.value === value ? "true" : "false",
+						);
+					});
+
+					if (triggerChange && typeof onChange === "function") {
+						onChange(value);
+					}
+				}
+
+				function setOptions(nextItems, { preserveValue = true } = {}) {
+					const previousValue = hiddenInput.value || "All";
+					items = nextItems;
+
+					const validValues = new Set(items.map((it) => it.value));
+					const nextValue =
+						preserveValue && validValues.has(previousValue)
+							? previousValue
+							: "All";
+
+					const fragment = document.createDocumentFragment();
+					items.forEach((item, index) => {
+						const li = document.createElement("li");
+						li.id = `${idPrefix}-opt-${index}`;
+						li.className = "select-option";
+						if (item.isRoot) {
+							li.classList.add("is-group-root");
+						}
+						if (item.depth) {
+							li.classList.add(
+								`depth-${Math.min(item.depth, 4)}`,
+							);
+						}
+						li.setAttribute("role", "option");
+						li.dataset.value = item.value;
+						li.dataset.search = normalizeText(
+							item.search || item.label,
+						);
+						li.setAttribute(
+							"aria-selected",
+							item.value === nextValue ? "true" : "false",
+						);
+
+						if (item.title) {
+							li.title = item.title;
+						}
+						if (item.ariaLabel) {
+							li.setAttribute("aria-label", item.ariaLabel);
+						}
+
+						if (typeof item.renderOption === "function") {
+							item.renderOption(li);
+						} else {
+							li.textContent = item.label;
+						}
+
+						fragment.appendChild(li);
+					});
+
+					listbox.replaceChildren(fragment);
+					setValue(nextValue, { triggerChange: false });
+				}
+
+				trigger.addEventListener("click", () => {
+					if (isOpen()) {
+						close();
+					} else {
+						open();
+					}
+				});
+
+				listbox.addEventListener("click", (event) => {
+					const option = event.target.closest('[role="option"]');
+					if (!option) return;
+					setValue(option.dataset.value, { triggerChange: true });
+					close({ restoreFocus: true });
+				});
+
+				trigger.addEventListener("keydown", (event) => {
+					const options = getOptionElements();
+					const opened = isOpen();
+
+					if (event.key === "ArrowDown") {
+						event.preventDefault();
+						if (!opened) {
+							open();
+						} else if (options.length > 0) {
+							setActiveOption((activeIndex + 1) % options.length);
+						}
+						return;
+					}
+
+					if (event.key === "ArrowUp") {
+						event.preventDefault();
+						if (!opened) {
+							open();
+						} else if (options.length > 0) {
+							setActiveOption(
+								(activeIndex - 1 + options.length) %
+									options.length,
+							);
+						}
+						return;
+					}
+
+					if (event.key === "Home" && opened) {
+						event.preventDefault();
+						setActiveOption(0);
+						return;
+					}
+
+					if (event.key === "End" && opened) {
+						event.preventDefault();
+						setActiveOption(options.length - 1);
+						return;
+					}
+
+					if (event.key === "Enter" || event.key === " ") {
+						event.preventDefault();
+						if (!opened) {
+							open();
+						} else if (activeIndex >= 0 && options[activeIndex]) {
+							setValue(options[activeIndex].dataset.value, {
+								triggerChange: true,
+							});
+							close({ restoreFocus: true });
+						}
+						return;
+					}
+
+					if (event.key === "Escape" && opened) {
+						event.preventDefault();
+						close({ restoreFocus: true });
+						return;
+					}
+
+					if (event.key === "Tab" && opened) {
+						close();
+						return;
+					}
+
+					if (
+						event.key.length === 1 &&
+						!event.ctrlKey &&
+						!event.metaKey &&
+						!event.altKey
+					) {
+						const char = normalizeText(event.key);
+						if (!char.trim()) return;
+						event.preventDefault();
+
+						if (!opened) open();
+
+						typeaheadBuffer += char;
+						clearTimeout(typeaheadTimer);
+						typeaheadTimer = setTimeout(() => {
+							typeaheadBuffer = "";
+						}, 600);
+
+						const matchIndex = options.findIndex((opt) => {
+							const val = normalizeText(opt.dataset.value);
+							const search = opt.dataset.search || "";
+							return (
+								val.startsWith(typeaheadBuffer) ||
+								search
+									.split(" ")
+									.some((word) =>
+										word.startsWith(typeaheadBuffer),
+									)
+							);
+						});
+						if (matchIndex >= 0) {
+							setActiveOption(matchIndex);
+						}
+					}
+				});
+
+				const controller = {
+					container,
+					isOpen,
+					open,
+					close,
+					setOptions,
+					setValue,
+					getValue: () => hiddenInput.value || "All",
+					clearTimers: () => clearTimeout(typeaheadTimer),
+				};
+
+				customSelects.push(controller);
+				return controller;
+			}
+
+			function populateRegions(tracks) {
+				const items = [
+					{ value: "All", label: "All Regions" },
+					...getAvailableRegions(tracks).map((region) => ({
+						value: region,
+						label: region,
+					})),
+				];
+				regionSelect.setOptions(items);
+			}
+
+			function populateCountries(tracks, regionValue = "All") {
+				const availableCodes = getAvailableCountries(
+					tracks,
+					regionValue,
+				);
+				const items = [
+					{
+						value: "All",
+						label: "All Countries",
+						search: "all countries",
+					},
+					...availableCodes.map((code) => {
+						const fullName = getCountryName(code);
+						return {
+							value: code,
+							label: code,
+							title: fullName,
+							ariaLabel: `${fullName} (${code})`,
+							search: `${code} ${fullName}`,
+							renderTrigger(target) {
+								const codeSpan = document.createElement("span");
+								codeSpan.textContent = code;
+								target.append(createFlagImg(code), codeSpan);
+							},
+							renderOption(li) {
+								const codeSpan = document.createElement("span");
+								codeSpan.textContent = code;
+								li.append(createFlagImg(code), codeSpan);
+							},
+						};
+					}),
+				];
+				countrySelect.setOptions(items);
+			}
+
+			function populateCategories(tracks) {
+				const categoryTree = {};
+
+				function mergeIntoTree(treeNode, category) {
+					if (!treeNode[category.name]) {
+						treeNode[category.name] = { subcategories: {} };
+					}
+					if (
+						category.subcategories &&
+						category.subcategories.length > 0
+					) {
+						category.subcategories.forEach((sub) => {
+							mergeIntoTree(
+								treeNode[category.name].subcategories,
+								sub,
+							);
+						});
+					}
+				}
+
+				tracks.forEach((track) => {
+					if (track.categories) {
+						track.categories.forEach((cat) =>
+							mergeIntoTree(categoryTree, cat),
+						);
+					}
+				});
+
+				const items = [{ value: "All", label: "All Categories" }];
+
+				function collectTreeItems(treeNode, level = 0) {
+					const sortedKeys = Object.keys(treeNode).sort((a, b) =>
+						a.localeCompare(b),
+					);
+
+					sortedKeys.forEach((categoryName) => {
+						items.push({
+							value: categoryName,
+							label: categoryName,
+							depth: level,
+							isRoot: level === 0,
+							renderOption(li) {
+								if (level > 0) {
+									const branch =
+										document.createElement("span");
+									branch.className = "option-branch";
+									branch.setAttribute("aria-hidden", "true");
+									branch.textContent = "↳";
+									li.appendChild(branch);
+								}
+								const labelSpan =
+									document.createElement("span");
+								labelSpan.textContent = categoryName;
+								li.appendChild(labelSpan);
+							},
+						});
+						collectTreeItems(
+							treeNode[categoryName].subcategories,
+							level + 1,
+						);
+					});
+				}
+
+				collectTreeItems(categoryTree);
+				categorySelect.setOptions(items);
+			}
+
+			function getCurrentFilterCriteria() {
+				return {
+					region: document.getElementById("region-filter").value,
+					country: document.getElementById("country-filter").value,
+					category: document.getElementById("category-filter").value,
+					search: document.getElementById("search-input").value,
+					mainOnly:
+						document.getElementById("main-layout-toggle").checked,
+					minLength: document
+						.getElementById("min-length")
+						.value.trim(),
+					maxLength: document
+						.getElementById("max-length")
+						.value.trim(),
+					minYear: document.getElementById("min-year").value.trim(),
+					maxYear: document.getElementById("max-year").value.trim(),
+				};
+			}
+
+			function updateResetButtonVisibility(criteria) {
+				const resetBtn = document.getElementById("reset-filters");
+				const hasActiveFilter =
+					criteria.region !== "All" ||
+					criteria.country !== "All" ||
+					criteria.category !== "All" ||
+					criteria.search.trim() !== "" ||
+					criteria.mainOnly ||
+					criteria.minLength !== "" ||
+					criteria.maxLength !== "" ||
+					criteria.minYear !== "" ||
+					criteria.maxYear !== "";
+				resetBtn.hidden = !hasActiveFilter;
+			}
+
+			function applyFilters() {
+				const criteria = getCurrentFilterCriteria();
+				updateResetButtonVisibility(criteria);
+				const filteredTracks = filterTracks(allTracksData, criteria);
 				renderTracks(filteredTracks);
+			}
+
+			function setupDropdowns() {
+				regionSelect = createCustomSelect({
+					idPrefix: "region",
+					containerId: "region-select",
+					inputId: "region-filter",
+					triggerId: "region-filter-trigger",
+					valueId: "region-filter-value",
+					listboxId: "region-filter-listbox",
+					defaultLabel: "All Regions",
+					onChange(regionValue) {
+						populateCountries(allTracksData, regionValue);
+						applyFilters();
+					},
+				});
+
+				countrySelect = createCustomSelect({
+					idPrefix: "country",
+					containerId: "country-select",
+					inputId: "country-filter",
+					triggerId: "country-filter-trigger",
+					valueId: "country-filter-value",
+					listboxId: "country-filter-listbox",
+					defaultLabel: "All Countries",
+					onChange() {
+						applyFilters();
+					},
+				});
+
+				categorySelect = createCustomSelect({
+					idPrefix: "category",
+					containerId: "category-select",
+					inputId: "category-filter",
+					triggerId: "category-filter-trigger",
+					valueId: "category-filter-value",
+					listboxId: "category-filter-listbox",
+					defaultLabel: "All Categories",
+					onChange() {
+						applyFilters();
+					},
+				});
+
+				document.addEventListener("click", (event) => {
+					customSelects.forEach((select) => {
+						if (
+							select.isOpen() &&
+							!select.container.contains(event.target)
+						) {
+							select.close();
+						}
+					});
+				});
 			}
 
 			async function loadTracks() {
 				const grid = document.getElementById("track-grid");
 				try {
 					const response = await fetch("./tracks.json");
+					if (!response.ok) {
+						throw new Error(`HTTP ${response.status}`);
+					}
 					allTracksData = await response.json();
+					populateRegions(allTracksData);
+					populateCountries(allTracksData, "All");
 					populateCategories(allTracksData);
-					renderTracks(allTracksData);
+					applyFilters();
 				} catch (error) {
 					console.error("Error loading tracks:", error);
-					grid.innerHTML = `<p style="color: var(--accent-green); text-align: center; width: 100%;">Failed to load track data. Make sure tracks.json exists.</p>`;
-					const counterElement = document.getElementById("track-counter");
-					if (counterElement) counterElement.textContent = "Erro ao carregar";
+					const errorMessage = document.createElement("p");
+					errorMessage.className = "error-state";
+					errorMessage.textContent =
+						"Failed to load track data. Make sure tracks.json exists.";
+					grid.replaceChildren(errorMessage);
+					const counterElement =
+						document.getElementById("track-counter");
+					if (counterElement)
+						counterElement.textContent = "Error loading";
 				}
 			}
 
-			document.addEventListener("keydown", function (e) {
-				if (e.key === "/") {
-					const activeTag = document.activeElement.tagName.toLowerCase();
+			document.addEventListener("keydown", (event) => {
+				if (event.key === "/") {
+					const activeEl = document.activeElement;
+					const activeTag = activeEl
+						? activeEl.tagName.toLowerCase()
+						: "";
+					const activeRole = activeEl
+						? activeEl.getAttribute("role")
+						: "";
 
 					if (
 						activeTag === "input" ||
 						activeTag === "textarea" ||
-						activeTag === "select"
+						activeTag === "select" ||
+						activeRole === "combobox" ||
+						activeRole === "listbox"
 					) {
 						return;
 					}
 
-					e.preventDefault();
+					event.preventDefault();
 					document.getElementById("search-input").focus();
 				}
 			});
 
 			document
-				.getElementById("region-filter")
-				.addEventListener("change", applyFilters);
+				.getElementById("filter-form")
+				.addEventListener("submit", (e) => {
+					e.preventDefault();
+				});
+
 			document
-				.getElementById("category-filter")
-				.addEventListener("change", applyFilters);
+				.getElementById("filter-form")
+				.addEventListener("reset", () => {
+					closeAllSelects();
+					setTimeout(() => {
+						regionSelect.setValue("All", { triggerChange: false });
+						populateCountries(allTracksData, "All");
+						countrySelect.setValue("All", { triggerChange: false });
+						categorySelect.setValue("All", {
+							triggerChange: false,
+						});
+						applyFilters();
+					}, 0);
+				});
+
 			document
 				.getElementById("main-layout-toggle")
 				.addEventListener("change", applyFilters);
@@ -765,6 +2040,7 @@
 				.getElementById("max-year")
 				.addEventListener("input", applyFilters);
 
+			setupDropdowns();
 			document.addEventListener("DOMContentLoaded", loadTracks);
 		</script>
 	</body>

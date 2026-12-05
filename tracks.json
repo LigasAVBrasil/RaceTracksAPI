@@ -22055,5 +22055,43 @@
                 "image_id": "248.1"
             }
         ]
+    },
+    {
+        "id": 249,
+        "name": "Autódromo Ciudad de Oberá",
+        "similarNames": null,
+        "categories": [
+            {
+                "id": 4,
+                "name": "Touring Car",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 41,
+                        "name": "TCR",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 43, "name": "TCR South America", "type": "SERIES", "years": [2025] }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "country": "AR",
+        "region": "South America",
+        "latitude": "-27.494167000000000",
+        "longitude": "-55.177778000000000",
+        "isFictional": false,
+        "fictionalSource": null,
+        "layouts": [
+            {
+                "layout_id": 1,
+                "name": "Full Circuit",
+                "start_year": 2007,
+                "end_year": null,
+                "length": 4.38,
+                "image_id": "249.1"
+            }
+        ]
     }
 ]

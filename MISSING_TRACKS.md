@@ -1,143 +1,154 @@
-# Missing Tracks by Category
+# Missing Tracks
 
-This document compiles all racing circuits that have hosted (or are officially scheduled to host) sanctioned championship rounds for categories currently represented in [tracks.json](./tracks.json), but are currently **missing** from the RaceTracksAPI database.
+This document lists racing circuits that have hosted (or are officially scheduled to host) sanctioned championship rounds for categories represented in [tracks.json](./tracks.json), but are currently **missing** from the RaceTracksAPI database.
 
----
+Tracks are grouped by **country** (alphabetically) and listed **once** alongside all applicable categories so contributors can add a circuit and fill in every relevant series without hunting for duplicates.
 
-## 1. Stock Car Pro Series
+## Argentina
 
-| Track Name | Country |
-| :--- | :---: |
-| **Autódromo Internacional de Chapecó (Márcio Vaccaro)** | Brazil |
-| **Autódromo Internacional de Mato Grosso (Parque Novo Mato Grosso)** | Brazil |
-| **Circuito de Rua de Salvador (Circuito Ayrton Senna no CAB)** | Brazil |
-| **Circuito do Galeão (Circuito Cacá Bueno)** | Brazil |
+| Track Name | Categories |
+| :--- | :--- |
+| **Autódromo Ciudad de Concordia** | Turismo Carretera |
+| **Autódromo Ciudad de Nueve de Julio** | Turismo Carretera |
+| **Autódromo Eusebio Marcilla** | Turismo Carretera |
+| **Autódromo Hermanos Emiliozzi** | Turismo Carretera |
+| **Autódromo Jorge Ángel Pena** | Turismo Carretera |
+| **Autódromo José Carlos Bassi (La Pedrera)** | Turismo Carretera, TCR South America, TCR World Tour |
+| **Autódromo Mar y Valle** | Turismo Carretera |
+| **Autódromo Martín Miguel de Güemes** | Turismo Carretera |
+| **Autódromo Municipal Juan Manuel Fangio (Rosario)** | Turismo Carretera, TCR South America |
+| **Autódromo Provincia de La Pampa** | Turismo Carretera |
+| **Autódromo Rosamonte** | Turismo Carretera |
+| **Autódromo San Nicolás Ciudad** | Turismo Carretera |
+| **Puerto Madero Street Circuit** | Formula E |
 
----
+## Australia
 
-## 2. NASCAR Brasil Series
+| Track Name | Categories |
+| :--- | :--- |
+| **Lowood Airfield Circuit** | Australian Supercars |
 
-| Track Name | Country |
-| :--- | :---: |
-| **Autódromo Internacional de Chapecó (Márcio Vaccaro)** | Brazil |
-| **Autódromo Internacional de Mato Grosso (Parque Novo Mato Grosso)** | Brazil |
-| **Circuito Panamericano Pirelli** | Brazil |
+## Brazil
 
----
+| Track Name | Categories |
+| :--- | :--- |
+| **Autódromo Internacional de Chapecó (Márcio Vaccaro)** | Stock Car Pro Series, NASCAR Brasil Series |
+| **Autódromo Internacional de Mato Grosso (Parque Novo Mato Grosso)** | Stock Car Pro Series, NASCAR Brasil Series, TCR South America, TCR Brazil |
+| **Circuito de Rua de Salvador (Circuito Ayrton Senna no CAB)** | Stock Car Pro Series |
+| **Circuito do Galeão (Circuito Cacá Bueno)** | Stock Car Pro Series |
+| **Circuito Panamericano Pirelli** | NASCAR Brasil Series |
 
-## 3. IndyCar Series (IRL / NTT IndyCar Series)
+## Canada
 
-| Track Name | Country |
-| :--- | :---: |
-| **Markham Street Circuit** | Canada |
-| **The Thermal Club** | United States |
-| **Washington Street Circuit** | United States |
+| Track Name | Categories |
+| :--- | :--- |
+| **Circuit Mont-Tremblant** | CART |
+| **Markham Street Circuit** | IndyCar Series |
+| **Montreal Street Circuit** | Formula E |
+| **Sanair Super Speedway** | CART |
 
----
+## Chile
 
-## 4. CART / Champ Car World Series
+| Track Name | Categories |
+| :--- | :--- |
+| **Santiago Street Circuit (Parque Forestal)** | Formula E |
 
-| Track Name | Country |
-| :--- | :---: |
-| **Circuit Mont-Tremblant** | Canada |
-| **Miami Street Circuit (Bayfront Park)** | United States |
-| **Miami Street Circuit (Bicentennial Park)** | United States |
-| **Sanair Super Speedway** | Canada |
-| **Trenton International Speedway** | United States |
+## China
 
----
+| Track Name | Categories |
+| :--- | :--- |
+| **Beijing International Street Circuit (Yizhuang / Jingkai)** | A1 Grand Prix |
+| **Beijing Olympic Green Circuit** | Formula E |
+| **Chengdu Goldenport Circuit** | A1 Grand Prix |
+| **Zhuhai International Circuit** | A1 Grand Prix |
 
-## 5. TCR South America & TCR Brazil
+## Croatia
 
-| Track Name | Country |
-| :--- | :---: |
-| **Autódromo Ciudad de Oberá** | Argentina |
-| **Autódromo Internacional de Mato Grosso (Parque Novo Mato Grosso)** | Brazil |
-| **Autódromo José Carlos Bassi (La Pedrera)** | Argentina |
-| **Autódromo Municipal Juan Manuel Fangio (Rosario)** | Argentina |
-| **Polideportivo Ciudad de Mercedes** | Uruguay |
+| Track Name | Categories |
+| :--- | :--- |
+| **Automotodrom Grobnik** | Formula 4, TCR, GT, Motorcycle Racing, NASCAR |
 
----
+## Finland
 
-## 6. Turismo Carretera (TC)
+| Track Name | Categories |
+| :--- | :--- |
+| **Helsinki Thunder** | DTM |
 
-*Note: `tracks.json` currently tags 14 Turismo Carretera circuits (IDs `229–230`, `232–239`, `244–247`), plus `#54 Autódromo Oscar y Juan Gálvez` exists in `tracks.json` without a TC tag. The following established permanent/modern TC circuits are currently missing:*
+## France
 
-| Track Name | Country |
-| :--- | :---: |
-| **Autódromo Ciudad de Concordia** | Argentina |
-| **Autódromo Ciudad de Nueve de Julio** | Argentina |
-| **Autódromo Eusebio Marcilla** | Argentina |
-| **Autódromo Hermanos Emiliozzi** | Argentina |
-| **Autódromo Jorge Ángel Pena** | Argentina |
-| **Autódromo José Carlos Bassi (La Pedrera)** | Argentina |
-| **Autódromo Mar y Valle** | Argentina |
-| **Autódromo Martín Miguel de Güemes** | Argentina |
-| **Autódromo Municipal Juan Manuel Fangio (Rosario)** | Argentina |
-| **Autódromo Provincia de La Pampa** | Argentina |
-| **Autódromo Rosamonte** | Argentina |
-| **Autódromo San Nicolás Ciudad** | Argentina |
-| **Autódromo Termas de Río Hondo** | Argentina |
+| Track Name | Categories |
+| :--- | :--- |
+| **Circuit de Pau-Ville** | Formula 4, Formula 3, Formula 2, Touring Car, TCR |
 
----
+## Germany
 
-## 7. Formula E
+| Track Name | Categories |
+| :--- | :--- |
+| **Fliegerhorst Erding** | DTM |
+| **Karl-Marx-Allee Circuit (Berlin Street Circuit)** | Formula E |
+| **Siegerlandring** | DTM |
 
-*Note: Formula E currently has 33 venues cataloged in [tracks.json](./tracks.json). The following historical ePrix street circuits are uncataloged:*
+## Hungary
 
-| Track Name | Country |
-| :--- | :---: |
-| **Beijing Olympic Green Circuit** | China |
-| **Karl-Marx-Allee Circuit (Berlin Street Circuit)** | Germany |
-| **Montreal Street Circuit** | Canada |
-| **Moscow Street Circuit** | Russia |
-| **Puerto Madero Street Circuit** | Argentina |
-| **Putrajaya Street Circuit** | Malaysia |
-| **Santiago Street Circuit (Parque Forestal)** | Chile |
+| Track Name | Categories |
+| :--- | :--- |
+| **Balaton Park Circuit** | Formula 4, TCR, GT, Motorcycle Racing |
 
----
+## Indonesia
 
-## 8. British Touring Car Championship (BTCC)
+| Track Name | Categories |
+| :--- | :--- |
+| **Sentul International Circuit** | A1 Grand Prix |
 
-| Track Name | Country |
-| :--- | :---: |
-| **Ingliston Racing Circuit** | United Kingdom |
+## Japan
 
----
+| Track Name | Categories |
+| :--- | :--- |
+| **Sendai Hi-Land Raceway** | Super GT |
 
-## 9. Australian Supercars (ATCC / Supercars Championship)
+## Malaysia
 
-| Track Name | Country |
-| :--- | :---: |
-| **Lowood Airfield Circuit** | Australia |
+| Track Name | Categories |
+| :--- | :--- |
+| **Johor Circuit** | Motorcycle Racing, Open Wheel, GT, Touring Car |
+| **Putrajaya Street Circuit** | Formula E |
 
----
+## Russia
 
-## 10. Deutsche Tourenwagen Masters (DTM) / Classic DTM & ITC
+| Track Name | Categories |
+| :--- | :--- |
+| **Moscow Street Circuit** | Formula E |
 
-| Track Name | Country |
-| :--- | :---: |
-| **Fliegerhorst Erding** | Germany |
-| **Helsinki Thunder** | Finland |
-| **Siegerlandring** | Germany |
+## South Africa
 
----
+| Track Name | Categories |
+| :--- | :--- |
+| **Durban Street Circuit** | A1 Grand Prix |
 
-## 11. A1 Grand Prix
+## United Arab Emirates
 
-| Track Name | Country |
-| :--- | :---: |
-| **Beijing International Street Circuit (Yizhuang / Jingkai)** | China |
-| **Chengdu Goldenport Circuit** | China |
-| **Dubai Autodrome** | United Arab Emirates |
-| **Durban Street Circuit** | South Africa |
-| **Sentul International Circuit** | Indonesia |
-| **Zhuhai International Circuit** | China |
+| Track Name | Categories |
+| :--- | :--- |
+| **Dubai Autodrome** | A1 Grand Prix |
 
----
+## United Kingdom
 
-## 12. Super GT (JGTC Era)
+| Track Name | Categories |
+| :--- | :--- |
+| **Ingliston Racing Circuit** | British Touring Car Championship |
 
-| Track Name | Country |
-| :--- | :---: |
-| **Sendai Hi-Land Raceway** | Japan |
+## United States
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Miami Street Circuit (Bayfront Park)** | CART |
+| **Miami Street Circuit (Bicentennial Park)** | CART |
+| **The Thermal Club** | IndyCar Series |
+| **Trenton International Speedway** | CART |
+| **Washington Street Circuit** | IndyCar Series |
+
+## Uruguay
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Polideportivo Ciudad de Mercedes** | TCR South America |

@@ -1,8 +1,8 @@
 # Missing Tracks
 
-This document lists racing circuits that have hosted (or are officially scheduled to host) sanctioned championship rounds for categories represented in [tracks.json](./tracks.json), but are currently **missing** from the RaceTracksAPI database.
+This document lists racing circuits that have hosted (or are officially scheduled to host) sanctioned championship rounds for categories represented in [tracks.json](./tracks.json), but are not yet in the RaceTracksAPI database. For missing configurations of tracks already in the database, see [MISSING_LAYOUTS.md](./MISSING_LAYOUTS.md).
 
-Tracks are grouped by **country** (alphabetically) and listed **once** alongside all applicable categories so contributors can add a circuit and fill in every relevant series without hunting for duplicates.
+Tracks are grouped alphabetically by country and listed once with all applicable categories, so contributors can add a circuit and fill in every relevant series without checking for duplicates.
 
 ## Argentina
 

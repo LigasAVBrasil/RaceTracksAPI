@@ -1,0 +1,24 @@
+RaceTracksAPI Dual License
+
+Copyright (c) 2025-2026 Pedro Oliveira / Ligas AV Brasil
+
+This repository uses two licenses depending on the type of file:
+
+1. Data, SVG Maps, and Documentation — CC BY-NC 4.0
+   Applies to: tracks.json, images/*.svg, api_showcase.svg, *.md, llms.txt,
+   robots.txt, and sitemap.xml.
+   Licensed under the Creative Commons Attribution-NonCommercial 4.0
+   International License (SPDX-License-Identifier: CC-BY-NC-4.0).
+   See LICENSE-DATA and https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+2. Source Code — MIT License
+   Applies to: index.html and code examples in the documentation.
+   Licensed under the MIT License (SPDX-License-Identifier: MIT).
+   See LICENSE-CODE.
+
+Third-Party Trademarks and Intellectual Property
+These licenses apply only to the original data compilation, vector artwork,
+documentation, and code created for RaceTracksAPI. Real-world circuit names,
+championship names, and fictional track names or concepts from video games
+remain the trademarks and intellectual property of their respective owners
+and are not granted under either license.

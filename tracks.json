@@ -9070,7 +9070,7 @@
             {
                 "layout_id": 1,
                 "name": "Full Circuit",
-                "start_year": null,
+                "start_year": 2003,
                 "end_year": null,
                 "length": 3.7,
                 "image_id": "70.1"

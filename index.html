@@ -5,7 +5,7 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta
 			name="description"
-			content="RaceTracksAPI: A free, open-source JSON API providing structured data and high-quality SVG maps for real-world and fictional racing circuits."
+			content="RaceTracksAPI: A free, non-commercial JSON API providing structured data and SVG maps for real-world and fictional racing circuits."
 		/>
 		<title>RaceTracksAPI - Circuit Maps &amp; Data</title>
 		<link
@@ -13,6 +13,83 @@
 			type="image/svg+xml"
 			href="https://raw.githubusercontent.com/LigasAVBrasil/assets/refs/heads/main/logo.svg"
 		/>
+		<link
+			rel="canonical"
+			href="https://ligasavbrasil.github.io/RaceTracksAPI/"
+		/>
+		<link
+			rel="alternate"
+			type="text/plain"
+			title="LLMs Context"
+			href="https://ligasavbrasil.github.io/RaceTracksAPI/llms.txt"
+		/>
+		<link
+			rel="alternate"
+			type="application/json"
+			title="RaceTracksAPI Dataset (JSON)"
+			href="https://ligasavbrasil.github.io/RaceTracksAPI/tracks.json"
+		/>
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="RaceTracksAPI" />
+		<meta
+			property="og:title"
+			content="RaceTracksAPI - Circuit Maps &amp; Data"
+		/>
+		<meta
+			property="og:description"
+			content="A free, non-commercial JSON API providing structured data and SVG maps for real-world and fictional racing circuits."
+		/>
+		<meta
+			property="og:url"
+			content="https://ligasavbrasil.github.io/RaceTracksAPI/"
+		/>
+		<meta name="twitter:card" content="summary" />
+		<meta
+			name="twitter:title"
+			content="RaceTracksAPI - Circuit Maps &amp; Data"
+		/>
+		<meta
+			name="twitter:description"
+			content="A free, non-commercial JSON API providing structured data and SVG maps for real-world and fictional racing circuits."
+		/>
+		<script type="application/ld+json">
+			{
+				"@context": "https://schema.org",
+				"@type": "Dataset",
+				"name": "RaceTracksAPI",
+				"alternateName": "Race Tracks API",
+				"description": "A free, non-commercial static JSON API and SVG map collection for real-world motorsports circuits and fictional racing game tracks, including historical layouts, coordinates, lengths, and championship hierarchies.",
+				"url": "https://ligasavbrasil.github.io/RaceTracksAPI/",
+				"sameAs": "https://github.com/LigasAVBrasil/RaceTracksAPI",
+				"license": "https://creativecommons.org/licenses/by-nc/4.0/",
+				"isAccessibleForFree": true,
+				"creator": {
+					"@type": "Organization",
+					"name": "Ligas AV Brasil",
+					"url": "https://ligasavbrasil.com.br"
+				},
+				"keywords": [
+					"racing circuits",
+					"motorsport tracks",
+					"track maps",
+					"SVG",
+					"JSON API",
+					"Formula 1",
+					"WEC",
+					"IndyCar",
+					"NASCAR",
+					"sim racing",
+					"historical layouts"
+				],
+				"distribution": [
+					{
+						"@type": "DataDownload",
+						"encodingFormat": "application/json",
+						"contentUrl": "https://ligasavbrasil.github.io/RaceTracksAPI/tracks.json"
+					}
+				]
+			}
+		</script>
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
@@ -758,9 +835,8 @@
 
 			<h1>RaceTracksAPI</h1>
 			<p>
-				A free, open-source JSON API providing structured data and
-				high-quality SVG maps for real-world and fictional racing
-				circuits.
+				A free, non-commercial JSON API providing structured data and
+				SVG maps for real-world and fictional racing circuits.
 			</p>
 			<a
 				href="https://github.com/LigasAVBrasil/RaceTracksAPI"
@@ -1065,14 +1141,25 @@
 			<section class="results-section" aria-labelledby="results-heading">
 				<h2 id="results-heading" class="sr-only">Circuit Layouts</h2>
 				<div class="track-grid" id="track-grid"></div>
+				<noscript>
+					<p class="empty-state">
+						JavaScript is required for the interactive explorer. Access
+						the raw dataset at
+						<a href="./tracks.json">tracks.json</a> or read the
+						documentation in <a href="./llms.txt">llms.txt</a>.
+					</p>
+				</noscript>
 			</section>
 		</main>
 
 		<footer class="site-footer">
-			<p>RaceTracksAPI — Open-source racing circuit maps and metadata.</p>
+			<p>RaceTracksAPI — Non-commercial racing circuit maps and metadata (CC BY-NC 4.0 / MIT).</p>
 			<nav aria-label="Project resources">
 				<a href="./tracks.json">tracks.json</a>
+				<a href="./llms.txt">llms.txt</a>
 				<a href="./MISSING_TRACKS.md">Missing Tracks</a>
+				<a href="./MISSING_LAYOUTS.md">Missing Layouts</a>
+				<a href="./LICENSE">License</a>
 				<a
 					href="https://github.com/LigasAVBrasil/RaceTracksAPI"
 					target="_blank"

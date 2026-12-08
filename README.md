@@ -1,22 +1,22 @@
 # RaceTracksAPI
 
-A free, open-source JSON API providing structured data and high-quality SVG maps for racing circuits around the world. This project includes both real-world and fictional tracks.
+A free, non-commercial JSON API providing structured data and SVG maps for racing circuits around the world. This project includes both real-world and fictional tracks.
 
-> 🚧 **Work in Progress:** This API is actively under development! We are continuously working on implementing new maps and expanding our database. From track 247 on, the tracks will have an enhanced map, with gradually older tracks getting the updated improvements. Our current roadmap prioritizes real-world tracks in the following order: **1. Turismo Carretera**, **2. A1GP/EuroBOSS**, **3. SMP F4 Championship**, and **4. GT World Challenge**. More real-world and fictional circuits will be added over time. For a list of circuits from existing categories that are still missing from the database, see [MISSING_TRACKS.md](./MISSING_TRACKS.md).
+> 🚧 **Work in Progress:** This API is under active development. Tracks from ID 247 onward use an updated map style, and older tracks are gradually being regenerated to match. Our current roadmap prioritizes real-world circuits in this order: **1. Turismo Carretera**, **2. A1GP/EuroBOSS**, **3. SMP F4 Championship**, and **4. GT World Challenge**. See [MISSING_TRACKS.md](./MISSING_TRACKS.md) for missing circuits from existing categories, and [MISSING_LAYOUTS.md](./MISSING_LAYOUTS.md) for missing layouts and skipped layout regenerations.
 
 ## 📌 Features
 
 - **Accurate Data:** Coordinates (latitude/longitude), country codes, and alternative names for real-world circuits.
-- **Fictional Tracks Included:** Metadata for fictional tracks from popular racing games, clearly separated from real-world data.
-- **Custom SVG Maps:** Hand-drawn, high-quality SVG layouts for each track variation.
-- **Predictable Structure:** A standardized data model ensuring all keys are present across all entries, making it highly friendly for typed languages.
+- **Fictional Tracks:** Entries for circuits from racing games, clearly separated from real-world data.
+- **Custom SVG Maps:** Vector layout maps for each track variation.
+- **Predictable Structure:** Every entry includes all schema keys for clean use in typed languages.
 - **Lightweight:** Completely static, serverless JSON hosted directly on GitHub Pages.
 
 ---
 
 ## 🚀 How to Use
 
-### Fetching the JSON Data
+### 📥 Fetching the JSON Data
 
 You can fetch the main `tracks.json` file directly from our GitHub Pages environment. This is the recommended URL for production use:
 
@@ -34,15 +34,15 @@ If the layout for _Autódromo José Carlos Pace (Interlagos)_ has `"image_id": "
 
 ### 🕰️ Handling Historical Layouts
 
-Some circuits have undergone physical modifications over the years without changing their layout designation. For example, the dataset might contain multiple layouts named `"Full Circuit"` for the same track.
+Some circuits have changed physically over the years without changing their layout name. For example, a track can have multiple layouts named `"Full Circuit"`.
 
 To properly differentiate between classic and modern configurations, you must evaluate the `start_year` and `end_year` properties within the layout objects. An `end_year` of `null` indicates that the layout is the current, active version.
 
 ### 🏎️ Matching Categories to Historical Layouts
 
-One of the most powerful features of this API is the ability to cross-reference the `years` a specific racing category visited a track with the historical `layouts`. 
+You can cross-reference the `years` a racing category visited a track against that track's historical `layouts`.
 
-When doing this, it's important to keep in mind that **a circuit can have multiple active layouts at the same time** (e.g., a "Full Circuit", a "Short Circuit", or alternative configurations with the exact same active years). Therefore, a simple `find` operation might not be enough if you need a specific configuration.
+**A circuit can have multiple active layouts at the same time** (for example, a "Full Circuit", a "Short Circuit", or alternative configurations sharing the same active years), so a single `find` call might not return the configuration you need.
 
 If you want to find the layouts that were active during **1991** at Interlagos, you should use `filter` to get all available options for that year, and then you can filter by the specific layout name:
 
@@ -72,7 +72,7 @@ if (activeLayouts.length > 0) {
 
 ---
 
-### Category Taxonomy Hierarchy
+### 🗂️ Category Taxonomy Hierarchy
 
 To help visualize how racing categories and subcategories are structured in our schema (separating regulatory `CLASS` nodes from active championship `SERIES` organizers), refer to the dependency mapping below:
 
@@ -200,7 +200,7 @@ export interface Subcategory {
 export interface TrackCategory {
 	id: number;
 	name: string;
-	type: 'CLASS' | 'SERIES'; // Roots explicitly follow the self-documenting taxonomy typing
+	type: 'CLASS' | 'SERIES'; // Root categories use the same CLASS | SERIES taxonomy type
 	subcategories: Subcategory[];
 }
 
@@ -230,9 +230,20 @@ export interface Track {
 
 ---
 
+## 📜 License
+
+This repository is dual-licensed (see [LICENSE](./LICENSE)):
+
+- **Data, SVG Maps & Documentation** (`tracks.json`, `images/*.svg`, `api_showcase.svg`, `*.md`, `llms.txt`): [CC BY-NC 4.0](./LICENSE-DATA) (Creative Commons Attribution-NonCommercial 4.0 International — free to share and adapt for non-commercial use with attribution).
+- **Source Code** (`index.html` and documentation code examples): [MIT License](./LICENSE-CODE).
+
+These licenses apply only to original work in this repository and do not grant any rights to third-party trademarks, circuit names, or game IP.
+
+---
+
 ## ⚖️ Legal & Copyright Notice
 
-**RaceTracksAPI is a non-commercial, fan-made open-source project.**
+**RaceTracksAPI is a non-commercial, fan-made project.**
 
 - **Fictional Tracks:** All fictional track layouts, names, and concepts are the intellectual property and trademarks of their respective owners.
 - **Original Assets:** This project **does not** distribute any ripped, extracted, or original 3D assets/textures from any commercial game. All SVG maps provided in this repository are 100% original vector representations created from scratch solely for informational, educational, and fan-use purposes.
@@ -244,4 +255,4 @@ If you are a copyright holder and believe your content is being infringed, pleas
 
 ## 🤝 Contributing
 
-Contributions are welcome! If you want to add a new track or fix a layout, feel free to submit a Pull Request. Please make sure new SVG files follow the same style guidelines as the existing ones. Looking for circuits to help add? Check [MISSING_TRACKS.md](./MISSING_TRACKS.md) for our tracked list of missing venues by category (with detailed audit notes in [MISSING_TRACKS_VERIFICATION.md](./MISSING_TRACKS_VERIFICATION.md)).
+Contributions are welcome! Open a Pull Request to add a track or fix a layout, and match the style guidelines of existing SVG files. Check [MISSING_TRACKS.md](./MISSING_TRACKS.md) for missing venues by category and [MISSING_LAYOUTS.md](./MISSING_LAYOUTS.md) for missing layouts and skipped layout regenerations.

@@ -42,7 +42,6 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 
 | Track Name | Categories |
 | :--- | :--- |
-| **Circuit Mont-Tremblant** | CART |
 | **Markham Street Circuit** | IndyCar Series |
 | **Montreal Street Circuit** | Formula E |
 | **Sanair Super Speedway** | CART |

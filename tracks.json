@@ -22093,5 +22093,88 @@
                 "image_id": "249.1"
             }
         ]
+    },
+    {
+        "id": 250,
+        "name": "Circuit Mont-Tremblant",
+        "similarNames": ["St. Jovite"],
+        "categories": [
+            {
+                "id": 1,
+                "name": "Open Wheel",
+                "type": "CLASS",
+                "subcategories": [
+                    { "id": 8, "name": "Formula 1", "type": "SERIES", "years": [1968, 1970] },
+                    {
+                        "id": 61,
+                        "name": "North American Open Wheel",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 48, "name": "CART", "type": "SERIES", "years": [2007] }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": 4,
+                "name": "Touring Car",
+                "type": "CLASS",
+                "subcategories": []
+            },
+            {
+                "id": 6,
+                "name": "Motorcycle Racing",
+                "type": "CLASS",
+                "subcategories": []
+            }
+        ],
+        "country": "CN",
+        "region": "North America",
+        "latitude": "46.187706000000000",
+        "longitude": "-74.609936000000000",
+        "isFictional": false,
+        "fictionalSource": null,
+        "layouts": [
+            {
+                "layout_id": 1,
+                "name": "Full Circuit",
+                "start_year": 2004,
+                "end_year": null,
+                "length": 4.26,
+                "image_id": "250.1"
+            },
+            {
+                "layout_id": 2,
+                "name": "Full Circuit No Chicane",
+                "start_year": 1965,
+                "end_year": null,
+                "length": 4.26,
+                "image_id": "250.2"
+            },
+            {
+                "layout_id": 3,
+                "name": "Full Circuit Variant",
+                "start_year": 2004,
+                "end_year": null,
+                "length": 4.262,
+                "image_id": "250.3"
+            },
+            {
+                "layout_id": 4,
+                "name": "North Circuit",
+                "start_year": 2004,
+                "end_year": null,
+                "length": 2.46,
+                "image_id": "250.4"
+            },
+            {
+                "layout_id": 5,
+                "name": "South Circuit",
+                "start_year": 2004,
+                "end_year": null,
+                "length": 1.91,
+                "image_id": "250.5"
+            }
+        ]
     }
 ]

@@ -145,9 +145,3 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | **The Thermal Club** | IndyCar Series |
 | **Trenton International Speedway** | CART |
 | **Washington Street Circuit** | IndyCar Series |
-
-## Uruguay
-
-| Track Name | Categories |
-| :--- | :--- |
-| **Polideportivo Ciudad de Mercedes** | TCR South America |

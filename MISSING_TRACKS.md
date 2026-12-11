@@ -19,7 +19,6 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | **Autódromo Municipal Juan Manuel Fangio (Rosario)** | Turismo Carretera, TCR South America |
 | **Autódromo Provincia de La Pampa** | Turismo Carretera |
 | **Autódromo Rosamonte** | Turismo Carretera |
-| **Autódromo San Nicolás Ciudad** | Turismo Carretera |
 | **Puerto Madero Street Circuit** | Formula E |
 
 ## Australia
@@ -98,12 +97,6 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | Track Name | Categories |
 | :--- | :--- |
 | **Sentul International Circuit** | A1 Grand Prix |
-
-## Japan
-
-| Track Name | Categories |
-| :--- | :--- |
-| **Sendai Hi-Land Raceway** | Super GT |
 
 ## Malaysia
 

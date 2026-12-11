@@ -22220,5 +22220,95 @@
                 "image_id": "251.1"
             }
         ]
+    },
+    {
+        "id": 252,
+        "name": "Autódromo Juan María Traverso",
+        "similarNames": ["Autódromo San Nicolás"],
+        "categories": [
+            {
+                "id": 4,
+                "name": "Touring Car",
+                "type": "CLASS",
+                "subcategories": [
+                    { "id": 63, "name": "Turismo Carretera", "type": "SERIES", "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                ]
+            },
+            {
+                "id": 60,
+                "name": "Silhouette Racing Class",
+                "type": "CLASS",
+                "subcategories": [
+                    { "id": 63, "name": "Turismo Carretera", "type": "SERIES", "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                ]
+            }
+        ],
+        "country": "AR",
+        "region": "South America",
+        "latitude": "-33.400000000000000",
+        "longitude": "-60.203611000000000",
+        "isFictional": false,
+        "fictionalSource": null,
+        "layouts": [
+            {
+                "layout_id": 1,
+                "name": "Full Circuit",
+                "start_year": 2018,
+                "end_year": null,
+                "length": 4.0,
+                "image_id": "252.1"
+            }
+        ]
+    },
+    {
+        "id": 253,
+        "name": "Sendai Hi-Land Raceway",
+        "similarNames": null,
+        "categories": [
+            {
+                "id": 1,
+                "name": "Open Wheel",
+                "type": "CLASS",
+                "subcategories": [
+                    { "id": 46, "name": "Formula 3", "type": "CLASS", "years": null }
+                ]
+            },
+            {
+                "id": 2,
+                "name": "GT",
+                "type": "CLASS",
+                "subcategories": []
+            },
+            {
+                "id": 4,
+                "name": "Touring Car",
+                "type": "CLASS",
+                "subcategories": []
+            },
+            {
+                "id": 40,
+                "name": "Spec Series",
+                "type": "CLASS",
+                "subcategories": [
+                    { "id": 46, "name": "Formula 3", "type": "CLASS", "years": null }
+                ]
+            }
+        ],
+        "country": "JP",
+        "region": "Asia",
+        "latitude": "38.287222000000000",
+        "longitude": "140.624167000000000",
+        "isFictional": false,
+        "fictionalSource": null,
+        "layouts": [
+            {
+                "layout_id": 1,
+                "name": "Full Circuit",
+                "start_year": 1996,
+                "end_year": 2014,
+                "length": 4.03,
+                "image_id": "253.1"
+            }
+        ]
     }
 ]

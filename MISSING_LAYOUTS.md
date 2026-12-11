@@ -148,6 +148,7 @@ Verified historical configurations that leave timeline gaps between existing lay
 | `228` | **Vancouver Pacific Place** | Full Circuit | 1994–1997 | 2.741 km |
 | `228` | **Vancouver Pacific Place** | Full Circuit | 1999–2004 | 2.866 km |
 | `248` | **Autódromo Termas de Río Hondo** | Full Circuit | 2008–2012 | 4.351 km |
+| `253` | **Sendai Hi-Land Raceway** | Full Circuit | 1986–1995 | 3.956 km |
 
 ## Missing Active / Alternate Layouts
 

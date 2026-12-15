@@ -22310,5 +22310,58 @@
                 "image_id": "253.1"
             }
         ]
+    },
+    {
+        "id": 254,
+        "name": "Autódromo Ciudad de Concordia",
+        "similarNames": null,
+        "categories": [
+            {
+                "id": 1,
+                "name": "Open Wheel",
+                "type": "CLASS",
+                "subcategories": []
+            },
+            {
+                "id": 4,
+                "name": "Touring Car",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 41,
+                        "name": "TCR",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 43, "name": "TCR South America", "type": "SERIES", "years": [2026] }
+                        ]
+                    },
+                    { "id": 63, "name": "Turismo Carretera", "type": "SERIES", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022] }
+                ]
+            },
+            {
+                "id": 60,
+                "name": "Silhouette Racing Class",
+                "type": "CLASS",
+                "subcategories": [
+                    { "id": 63, "name": "Turismo Carretera", "type": "SERIES", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022] }
+                ]
+            }
+        ],
+        "country": "AR",
+        "region": "South America",
+        "latitude": "-31.308061000000000",
+        "longitude": "-58.005019000000000",
+        "isFictional": false,
+        "fictionalSource": null,
+        "layouts": [
+            {
+                "layout_id": 1,
+                "name": "Full Circuit",
+                "start_year": 2014,
+                "end_year": null,
+                "length": 4.7,
+                "image_id": "254.1"
+            }
+        ]
     }
 ]

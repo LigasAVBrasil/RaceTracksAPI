@@ -149,6 +149,10 @@ Verified historical configurations that leave timeline gaps between existing lay
 | `228` | **Vancouver Pacific Place** | Full Circuit | 1999–2004 | 2.866 km |
 | `248` | **Autódromo Termas de Río Hondo** | Full Circuit | 2008–2012 | 4.351 km |
 | `253` | **Sendai Hi-Land Raceway** | Full Circuit | 1986–1995 | 3.956 km |
+| `253` | **Sendai Hi-Land Raceway** | Full Circuit | 1986–1995 | 3.956 km |
+| `254` | **Autódromo Ciudad de Concordia** | Original Circuit | 1969–1980 | 2.550 km |
+| `254` | **Autódromo Ciudad de Concordia** | Short Circuit | 1981–1991 | 3.120 km |
+| `254` | **Autódromo Ciudad de Concordia** | Full Circuit | 1992–2011 | 3.150 km |
 
 ## Missing Active / Alternate Layouts
 
@@ -160,6 +164,7 @@ Active alternate configurations missing from circuits in [tracks.json](./tracks.
 | `192` | **The Bend Motorsport Park** | GT Circuit / East Circuit / West Circuit | 2018–present | 7.770 km / 3.930 km / 3.410 km |
 | `200` | **Snetterton Circuit** | 100 Circuit | 2011–present | 1.577 km |
 | `234` | **Autódromo Parque Ciudad de Río Cuarto** | Long Circuit (Full Circuit) | 2003–present | 4.047 km |
+| `254` | **Autódromo Ciudad de Concordia** | Short Circuit | 2012–present | 3.120 km |
 
 ## Year-Range & Venue Mismatches
 

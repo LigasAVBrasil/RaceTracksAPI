@@ -1,14 +1,23 @@
 # Missing Layouts
 
-This document tracks layouts not yet in [tracks.json](./tracks.json) for circuits already in the database. It also lists existing layouts skipped while regenerating older maps to the newer style (from track 247 onward) and metadata or asset issues found during database audits. For entire circuits not yet in the database, see [MISSING_TRACKS.md](./MISSING_TRACKS.md).
+This document tracks layouts not yet in [tracks.json](./tracks.json) for circuits already in the database. All existing track maps now use the adaptive SVG style; this document also lists circuits with overpasses that still need 3D bridge updates. Main layouts (plus exceptions like Daytona, which has two main layouts) will still get pit lane updates. For entire circuits not yet in the database, see [MISSING_TRACKS.md](./MISSING_TRACKS.md).
 
-## Skipped Layout Regenerations
+## Layouts Pending Overpass Updates
 
-Existing layouts skipped while regenerating older maps to the newer style, listed here for tracking:
+Existing layouts now on the adaptive SVG style in flat 2D mode that still need 3D bridge masking from spline elevation data:
 
 | Image ID | Track ID | Track Name | Layout Name | Years | Length | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `3.2` | `3` | **Autodromo Nazionale Monza** | Junior Circuit | 1959–present | 2.405 km | Skipped during regeneration |
+| `3.5` | `3` | **Autodromo Nazionale Monza** | Full Circuit | 1922–1933 | 10.000 km | Combined road + banking overpass |
+| `3.9` | `3` | **Autodromo Nazionale Monza** | Full Circuit | 1955–1965 | 10.000 km | Combined road + Sopraelevata banking overpass |
+| `3.12` | `3` | **Autodromo Nazionale Monza** | Full Circuit | 1966–1969 | 10.100 km | Combined road + Sopraelevata banking overpass |
+| `8.1` | `8` | **Suzuka International Racing Course** | Full Circuit | 2003–present | 5.807 km | Figure-8 crossover bridge |
+| `8.3` | `8` | **Suzuka International Racing Course** | West Circuit | 1987–present | 3.466 km | Figure-8 crossover bridge |
+| `8.4` | `8` | **Suzuka International Racing Course** | Full Circuit | 1962–1982 | 6.004 km | Figure-8 crossover bridge |
+| `8.5` | `8` | **Suzuka International Racing Course** | Full Circuit | 1987–2002 | 5.859 km | Figure-8 crossover bridge |
+| `81.2` | `81` | **Norisring** | Full Circuit | 1949–1951 | 4.000 km | Two crossings; verify overpass elevation |
+| `181.1` | `181` | **Oran Park Raceway** | Full Circuit | 1985–2010 | 2.620 km | Figure-8 crossover bridge |
+| `237.1` | `237` | **Autódromo Juan Manuel Fangio** | Full Circuit | 1972–present | 4.522 km | Balcarce bridge crossover |
 
 ## Missing Historical Layouts
 
@@ -133,6 +142,7 @@ Verified historical configurations that leave timeline gaps between existing lay
 | `183` | **Pukekohe Park Raceway** | Original Circuit | 1963–1966 | 3.540 km |
 | `183` | **Pukekohe Park Raceway** | Grand Prix Circuit | 1967–2012 | 2.820 km |
 | `187` | **Sandown International Raceway** | Original Circuit | 1962–1983 | 3.100 km |
+| `189` | **Sydney Motorsport Park** | Grand Prix Circuit (Original Eastern Creek) | 1990–2011 | 3.930 km |
 | `196` | **Wellington Street Circuit** | Full Circuit (Original) | 1985–1986 | 2.410 km |
 | `196` | **Wellington Street Circuit** | Full Circuit (Revised) | 1993–1996 | 3.230 km |
 | `198` | **Oulton Park** | International Circuit | 1992–2002 | 4.467 km |
@@ -148,7 +158,7 @@ Verified historical configurations that leave timeline gaps between existing lay
 | `228` | **Vancouver Pacific Place** | Full Circuit | 1994–1997 | 2.741 km |
 | `228` | **Vancouver Pacific Place** | Full Circuit | 1999–2004 | 2.866 km |
 | `248` | **Autódromo Termas de Río Hondo** | Full Circuit | 2008–2012 | 4.351 km |
-| `253` | **Sendai Hi-Land Raceway** | Full Circuit | 1986–1995 | 3.956 km |
+| `250` | **Circuit Mont-Tremblant** | Original North Course | 1964–1965 | 2.414 km |
 | `253` | **Sendai Hi-Land Raceway** | Full Circuit | 1986–1995 | 3.956 km |
 | `254` | **Autódromo Ciudad de Concordia** | Original Circuit | 1969–1980 | 2.550 km |
 | `254` | **Autódromo Ciudad de Concordia** | Short Circuit | 1981–1991 | 3.120 km |
@@ -164,17 +174,5 @@ Active alternate configurations missing from circuits in [tracks.json](./tracks.
 | `192` | **The Bend Motorsport Park** | GT Circuit / East Circuit / West Circuit | 2018–present | 7.770 km / 3.930 km / 3.410 km |
 | `200` | **Snetterton Circuit** | 100 Circuit | 2011–present | 1.577 km |
 | `234` | **Autódromo Parque Ciudad de Río Cuarto** | Long Circuit (Full Circuit) | 2003–present | 4.047 km |
+| `252` | **Autódromo Juan María Traverso** | Perimeter Oval Course | 2018–present | 2.414 km |
 | `254` | **Autódromo Ciudad de Concordia** | Short Circuit | 2012–present | 3.120 km |
-
-## Year-Range & Venue Mismatches
-
-Uncovered championship years in [tracks.json](./tracks.json) that correspond to a separate venue or a layout `start_year` / `end_year` metadata mismatch rather than a distinct missing layout:
-
-| Track ID | Track Name | Uncovered Years | Cause |
-| :--- | :--- | :--- | :--- |
-| `18` | **Baku City Circuit** | 2014 | Baku World Challenge used the separate Flag Square street circuit rather than Baku City Circuit (opened 2016). |
-| `107` | **Shanghai Street Circuit** | 2006–2009 | DTM only raced Pudong in 2004 (listed above) and 2010; 2006–2009 are erroneous series years. |
-| `112` | **Diepholz Airfield Circuit** | 1991 | Used the same 2.690 km layout as `112.2` (`1989–1990`); `end_year` metadata mismatch. |
-| `146` | **Brooklyn Street Circuit** | 2018 | Already used the extended 2.374 km layout (`146.1` starts at `2019` instead of `2018`); 2017 is listed above. |
-| `189` | **Sydney Motorsport Park** | 1992–1997, 1999–2011 | Pre-2012 Eastern Creek GP circuit (3.930 km) became `189.1` Gardner Circuit (3.910 km) when the venue expanded in 2012. |
-| `229` | **Autódromo Oscar Cabalén** | 1967 | Circuit opened in March 1968 (`229.5`); 1967 is a pre-opening series year mismatch. |

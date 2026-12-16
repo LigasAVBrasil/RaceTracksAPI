@@ -21,7 +21,7 @@ RaceTracksAPI is actively expanding. Real-world circuit additions are prioritize
 3. SMP F4 Championship
 4. GT World Challenge
 
-Tracks from ID 247 onward use an updated map style, and older tracks are gradually being regenerated to match.
+All track maps now use the adaptive SVG style. Circuits with overpasses still need 3D bridge updates, and main layouts (plus exceptions like Daytona, which has two main layouts) will still get pit lane updates.
 
 ## Data Schema Contract
 

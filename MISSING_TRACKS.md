@@ -8,8 +8,6 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 
 | Track Name | Categories |
 | :--- | :--- |
-| **Autódromo Ciudad de Concordia** | Turismo Carretera |
-| **Autódromo Ciudad de Nueve de Julio** | Turismo Carretera |
 | **Autódromo Eusebio Marcilla** | Turismo Carretera |
 | **Autódromo Hermanos Emiliozzi** | Turismo Carretera |
 | **Autódromo Jorge Ángel Pena** | Turismo Carretera |
@@ -26,6 +24,12 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | Track Name | Categories |
 | :--- | :--- |
 | **Lowood Airfield Circuit** | Australian Supercars |
+
+## Azerbaijan
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Baku World Challenge Street Circuit (National Flag Square)** | GT World Challenge Europe |
 
 ## Brazil
 

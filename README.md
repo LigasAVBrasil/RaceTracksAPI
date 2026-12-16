@@ -2,7 +2,7 @@
 
 A free, non-commercial JSON API providing structured data and SVG maps for racing circuits around the world. This project includes both real-world and fictional tracks.
 
-> 🚧 **Work in Progress:** This API is under active development. Tracks from ID 247 onward use an updated map style, and older tracks are gradually being regenerated to match. Our current roadmap prioritizes real-world circuits in this order: **1. Turismo Carretera**, **2. A1GP/EuroBOSS**, **3. SMP F4 Championship**, and **4. GT World Challenge**. See [MISSING_TRACKS.md](./MISSING_TRACKS.md) for missing circuits from existing categories, and [MISSING_LAYOUTS.md](./MISSING_LAYOUTS.md) for missing layouts and skipped layout regenerations.
+> 🚧 **Work in Progress:** This API is under active development. All track maps now use the adaptive SVG style; circuits with overpasses still need 3D bridge updates, and main layouts (plus exceptions like Daytona, which has two main layouts) will still get pit lane updates. Our current roadmap prioritizes real-world circuits in this order: **1. Turismo Carretera**, **2. A1GP/EuroBOSS**, **3. SMP F4 Championship**, and **4. GT World Challenge**. See [MISSING_TRACKS.md](./MISSING_TRACKS.md) for missing circuits from existing categories, and [MISSING_LAYOUTS.md](./MISSING_LAYOUTS.md) for missing layouts and pending overpass updates.
 
 ## 📌 Features
 
@@ -255,4 +255,4 @@ If you are a copyright holder and believe your content is being infringed, pleas
 
 ## 🤝 Contributing
 
-Contributions are welcome! Open a Pull Request to add a track or fix a layout, and match the style guidelines of existing SVG files. Check [MISSING_TRACKS.md](./MISSING_TRACKS.md) for missing venues by category and [MISSING_LAYOUTS.md](./MISSING_LAYOUTS.md) for missing layouts and skipped layout regenerations.
+Contributions are welcome! Open a Pull Request to add a track or fix a layout, and match the style guidelines of existing SVG files. Check [MISSING_TRACKS.md](./MISSING_TRACKS.md) for missing venues by category and [MISSING_LAYOUTS.md](./MISSING_LAYOUTS.md) for missing layouts and pending overpass updates.

@@ -25,11 +25,23 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | :--- | :--- |
 | **Lowood Airfield Circuit** | Australian Supercars |
 
+## Austria
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Zeltweg Airfield** | Formula 1 |
+
 ## Azerbaijan
 
 | Track Name | Categories |
 | :--- | :--- |
 | **Baku World Challenge Street Circuit (National Flag Square)** | GT World Challenge Europe |
+
+## Belgium
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Nivelles-Baulers** | Formula 1 |
 
 ## Brazil
 
@@ -68,19 +80,24 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 
 | Track Name | Categories |
 | :--- | :--- |
-| **Automotodrom Grobnik** | Formula 4, TCR, GT, Motorcycle Racing, NASCAR |
+| **Opatija Circuit (Preluk)** | MotoGP |
 
 ## Finland
 
 | Track Name | Categories |
 | :--- | :--- |
 | **Helsinki Thunder** | DTM |
+| **Imatra Circuit** | MotoGP |
+| **Pyynikki Circuit (Tampere)** | MotoGP |
 
 ## France
 
 | Track Name | Categories |
 | :--- | :--- |
-| **Circuit de Pau-Ville** | Formula 4, Formula 3, Formula 2, Touring Car, TCR |
+| **Circuit d'Albi (Les Planques)** | MotoGP |
+| **Circuit de Charade (Clermont-Ferrand)** | Formula 1, MotoGP |
+| **Circuit de Reims-Gueux** | Formula 1, MotoGP |
+| **Rouen-Les-Essarts** | Formula 1, MotoGP |
 
 ## Germany
 
@@ -89,25 +106,52 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | **Fliegerhorst Erding** | DTM |
 | **Karl-Marx-Allee Circuit (Berlin Street Circuit)** | Formula E |
 | **Siegerlandring** | DTM |
+| **Solitudering** | MotoGP |
 
 ## Hungary
 
 | Track Name | Categories |
 | :--- | :--- |
-| **Balaton Park Circuit** | Formula 4, TCR, GT, Motorcycle Racing |
+| **Balaton Park Circuit** | Formula 4, TCR, GT, MotoGP |
+
+## India
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Buddh International Circuit** | Formula 1, MotoGP |
 
 ## Indonesia
 
 | Track Name | Categories |
 | :--- | :--- |
-| **Sentul International Circuit** | A1 Grand Prix |
+| **Sentul International Circuit** | A1 Grand Prix, MotoGP |
+
+## Italy
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Pescara Circuit** | Formula 1 |
 
 ## Malaysia
 
 | Track Name | Categories |
 | :--- | :--- |
-| **Johor Circuit** | Motorcycle Racing, Open Wheel, GT, Touring Car |
+| **Johor Circuit** | MotoGP, Open Wheel, GT, Touring Car |
 | **Putrajaya Street Circuit** | Formula E |
+| **Shah Alam Circuit** | MotoGP |
+
+## Morocco
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Ain-Diab Circuit** | Formula 1 |
+
+## Portugal
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Circuito da Boavista** | Formula 1 |
+| **Monsanto Park Circuit** | Formula 1 |
 
 ## Russia
 
@@ -120,6 +164,30 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | Track Name | Categories |
 | :--- | :--- |
 | **Durban Street Circuit** | A1 Grand Prix |
+| **Phakisa Freeway** | MotoGP |
+| **Prince George Circuit** | Formula 1 |
+
+## Spain
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Circuit de Pedralbes** | Formula 1 |
+| **Montjuïc Circuit** | Formula 1, MotoGP |
+
+## Sweden
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Hedemora Circuit** | MotoGP |
+| **Karlskoga Motorstadion (Gelleråsen)** | MotoGP |
+| **Råbelövsbanan (Kristianstad)** | MotoGP |
+
+## Switzerland
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Circuit Bremgarten** | Formula 1, MotoGP |
+| **Circuit des Nations (Geneva)** | MotoGP |
 
 ## United Arab Emirates
 
@@ -131,14 +199,25 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 
 | Track Name | Categories |
 | :--- | :--- |
+| **Clady Circuit** | MotoGP |
+| **Dundrod Circuit** | MotoGP |
 | **Ingliston Racing Circuit** | British Touring Car Championship |
+| **Snaefell Mountain Course (Isle of Man TT)** | MotoGP |
 
 ## United States
 
 | Track Name | Categories |
 | :--- | :--- |
+| **Fair Park Street Circuit (Dallas)** | Formula 1 |
 | **Miami Street Circuit (Bayfront Park)** | CART |
 | **Miami Street Circuit (Bicentennial Park)** | CART |
+| **Phoenix Street Circuit** | Formula 1 |
 | **The Thermal Club** | IndyCar Series |
 | **Trenton International Speedway** | CART |
 | **Washington Street Circuit** | IndyCar Series |
+
+## Venezuela
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Autódromo Internacional de San Carlos** | MotoGP |

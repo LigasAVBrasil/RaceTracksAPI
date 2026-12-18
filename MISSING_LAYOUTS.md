@@ -43,6 +43,7 @@ Verified historical configurations that leave timeline gaps between existing lay
 | `13` | **Circuit de Monaco** | Full Circuit | 1986–1996 | 3.328 km |
 | `13` | **Circuit de Monaco** | Full Circuit | 1997–2002 | 3.367 km |
 | `13` | **Circuit de Monaco** | Full Circuit | 2003–2014 | 3.340 km |
+| `13` | **Circuit de Monaco** | ePrix Circuit (Short) | 2015–2019 | 1.765 km |
 | `15` | **Silverstone Circuit** | Full Circuit | 1948 | 5.907 km |
 | `15` | **Silverstone Circuit** | Full Circuit | 1949–1951 | 4.649–4.710 km |
 | `15` | **Silverstone Circuit** | Full Circuit | 1994–1996 | 5.057–5.072 km |
@@ -63,8 +64,10 @@ Verified historical configurations that leave timeline gaps between existing lay
 | `29` | **Long Beach Street Circuit** | Full Circuit | 1982 | 3.428 km |
 | `29` | **Long Beach Street Circuit** | Full Circuit | 1984–1991 | 2.687 km |
 | `29` | **Long Beach Street Circuit** | Full Circuit | 1999 | 2.935 km |
+| `29` | **Long Beach Street Circuit** | ePrix Circuit | 2015–2016 | 2.131 km |
 | `30` | **Laguna Seca** | Full Circuit | 1988–1995 | 3.563 km |
 | `32` | **Watkins Glen International** | Full Circuit + Scheckter Chicane | 1975–1984 | 5.435 km |
+| `36` | **Indianapolis Motor Speedway** | Motorcycle Circuit (Original MotoGP) | 2008–2013 | 4.216 km |
 | `37` | **Road Atlanta** | Full Circuit (Original / The Dip) | 1970–1997 | 4.056 km |
 | `40` | **Autódromo Internacional Zilmar Beux de Cascavel** | Full Circuit (Original) | 1970–2011 | 3.058 km |
 | `44` | **Autódromo Internacional de Brasília** | Full Circuit / Outer Ring | 1974–2014 | 5.476 km / 2.919 km |
@@ -75,7 +78,7 @@ Verified historical configurations that leave timeline gaps between existing lay
 | `54` | **Autódromo Oscar y Juan Gálvez** | Circuit No. 2 | 1952–1967 | 3.912 km |
 | `57` | **Ribeirão Preto Street Circuit** | Full Circuit | 2011–2012 | 2.395 km |
 | `57` | **Ribeirão Preto Street Circuit** | Full Circuit | 2013–2015 | 2.500 km |
-| `58` | **Circuito do Estoril** | Full Circuit | 2000–2005 | 4.182 km |
+| `58` | **Circuito do Estoril** | Full Circuit | 2000–2006 | 4.182 km |
 | `64` | **Sportsland Sugo** | Original Circuit | 1975–1986 | 2.600 km |
 | `65` | **Mine Circuit** | Atsu Circuit | 1972–1975 | 1.300 km |
 | `65` | **Mine Circuit** | Nishi-Nihon Circuit | 1976–1990 | 2.830 km |
@@ -101,12 +104,16 @@ Verified historical configurations that leave timeline gaps between existing lay
 | `90` | **Brands Hatch** | Full Circuit | 1960–1975 | 4.265 km |
 | `90` | **Brands Hatch** | Full Circuit / Indy Circuit | 1988–1998 | 4.182 km / 1.938 km |
 | `90` | **Brands Hatch** | Full Circuit / Indy Circuit | 1999–2002 | 4.221 km / 1.973 km |
+| `91` | **TT Circuit Assen** | Original Road Circuit | 1926–1954 | 16.536 km |
 | `91` | **TT Circuit Assen** | Full Circuit | 1955–1983 | 7.705 km |
 | `91` | **TT Circuit Assen** | Full Circuit | 2002–2005 | 6.027 km |
 | `93` | **Atlanta Motor Speedway** | Oval Circuit (Original) | 1960–1996 | 2.449 km |
 | `95` | **Misano World Circuit** | Full Circuit (Counter-Clockwise) | 1972–1992 | 3.488 km |
 | `95` | **Misano World Circuit** | Full Circuit (Counter-Clockwise) | 1993–2006 | 4.060 km |
+| `95` | **Misano World Circuit** | Full Circuit (First Clockwise) | 2007 | 4.180 km |
+| `95` | **Misano World Circuit** | ePrix Circuit | 2024 | 3.381 km |
 | `96` | **Circuit Paul Ricard** | 1A-V2 / 1C-V2 Circuit | 2002–2018 | 5.791 / 5.842 km |
+| `97` | **Circuit Ricardo Tormo** | ePrix Circuit | 2021 | 3.376 km |
 | `98` | **Circuito de Jerez** | Full Circuit | 1992–1993 | 4.423 km |
 | `101` | **Circuit de Nevers Magny-Cours** | Full Circuit (Jean Behra) | 1971–1988 | 3.850 km |
 | `102` | **Circuit Paul Armagnac** | Original Circuit | 1960–1972 | 1.752 km |
@@ -163,6 +170,7 @@ Verified historical configurations that leave timeline gaps between existing lay
 | `254` | **Autódromo Ciudad de Concordia** | Original Circuit | 1969–1980 | 2.550 km |
 | `254` | **Autódromo Ciudad de Concordia** | Short Circuit | 1981–1991 | 3.120 km |
 | `254` | **Autódromo Ciudad de Concordia** | Full Circuit | 1992–2011 | 3.150 km |
+| `257` | **Circuit de Pau-Ville** | Full Circuit (Original / Parc Beaumont) | 1933 | 2.649 km |
 
 ## Missing Active / Alternate Layouts
 
@@ -170,6 +178,7 @@ Active alternate configurations missing from circuits in [tracks.json](./tracks.
 
 | Track ID | Track Name | Missing Layout(s) | Years | Approx. Length |
 | :--- | :--- | :--- | :--- | :--- |
+| `11` | **Miami International Autodrome** | ePrix Circuit | 2026–present | 2.320 km |
 | `14` | **Red Bull Ring** | Motorcycle Circuit (MotoGP Chicane) | 2022–present | 4.348 km |
 | `192` | **The Bend Motorsport Park** | GT Circuit / East Circuit / West Circuit | 2018–present | 7.770 km / 3.930 km / 3.410 km |
 | `200` | **Snetterton Circuit** | 100 Circuit | 2011–present | 1.577 km |

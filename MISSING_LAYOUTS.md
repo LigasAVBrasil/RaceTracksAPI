@@ -36,6 +36,7 @@ Verified historical configurations that leave timeline gaps between existing lay
 | `5` | **Circuit de Barcelona-Catalunya** | Full Circuit | 2004–2006 | 4.627 km |
 | `5` | **Circuit de Barcelona-Catalunya** | Full Circuit / Full Circuit + Chicane | 2007–2020 | 4.655 km |
 | `8` | **Suzuka International Racing Course** | Full Circuit | 1983–1986 | 6.033 km |
+| `10` | **Jeddah Corniche Circuit** | Short Circuit (WTCR) | 2022 | 3.450 km |
 | `12` | **Circuit Gilles Villeneuve** | Full Circuit | 1978–1986 | 4.410 km |
 | `13` | **Circuit de Monaco** | Full Circuit | 1929–1972 | 3.145 km |
 | `13` | **Circuit de Monaco** | Full Circuit | 1973–1975 | 3.278 km |
@@ -135,6 +136,7 @@ Verified historical configurations that leave timeline gaps between existing lay
 | `145` | **Tempelhof Airport Street Circuit** | ePrix Circuit | 2015 | 2.469 km |
 | `145` | **Tempelhof Airport Street Circuit** | ePrix Circuit | 2024–present | 2.343 km |
 | `146` | **Brooklyn Street Circuit** | ePrix Circuit | 2017 | 1.953 km |
+| `155` | **Circuit International Automobile Moulay El Hassan** | Short Circuit (TCR World Tour) | 2024 | 1.701 km |
 | `158` | **Parque O'Higgins Circuit** | ePrix Circuit | 2020 | 2.287 km |
 | `159` | **Punta del Este Street Circuit** | ePrix Circuit | 2014 | 2.808 km |
 | `161` | **Circuito del Jarama** | Full Circuit | 1967–1979 | 3.404 km |

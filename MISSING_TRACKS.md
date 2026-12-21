@@ -57,6 +57,7 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 
 | Track Name | Categories |
 | :--- | :--- |
+| **Circuit Trois-Rivières** | Indy NXT |
 | **Markham Street Circuit** | IndyCar Series |
 | **Montreal Street Circuit** | Formula E |
 | **Sanair Super Speedway** | CART |
@@ -74,13 +75,23 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | **Beijing International Street Circuit (Yizhuang / Jingkai)** | A1 Grand Prix |
 | **Beijing Olympic Green Circuit** | Formula E |
 | **Chengdu Goldenport Circuit** | A1 Grand Prix |
+| **Chengdu Tianfu International Circuit** | TCR World Tour |
+| **Wuhan Street Circuit** | WTCR |
+| **Zhejiang International Circuit** | TCR International Series |
 | **Zhuhai International Circuit** | A1 Grand Prix |
+| **Zhuzhou International Circuit** | TCR World Tour |
 
 ## Croatia
 
 | Track Name | Categories |
 | :--- | :--- |
 | **Opatija Circuit (Preluk)** | MotoGP |
+
+## Czech Republic
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Autodrom Most** | WTCR |
 
 ## Finland
 
@@ -94,10 +105,18 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 
 | Track Name | Categories |
 | :--- | :--- |
+| **Anneau du Rhin** | WTCR |
 | **Circuit d'Albi (Les Planques)** | MotoGP |
 | **Circuit de Charade (Clermont-Ferrand)** | Formula 1, MotoGP |
 | **Circuit de Reims-Gueux** | Formula 1, MotoGP |
+| **Circuit Pau-Arnos** | WTCR |
 | **Rouen-Les-Essarts** | Formula 1, MotoGP |
+
+## Georgia
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Rustavi International Motorpark** | TCR International Series |
 
 ## Germany
 
@@ -130,7 +149,14 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 
 | Track Name | Categories |
 | :--- | :--- |
+| **Autodromo di Pergusa** | TCR Italy |
 | **Pescara Circuit** | Formula 1 |
+
+## Macau
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Guia Circuit** | TCR World Tour, WTCR, TCR International Series, TCR Australia |
 
 ## Malaysia
 
@@ -151,6 +177,7 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | Track Name | Categories |
 | :--- | :--- |
 | **Circuito da Boavista** | Formula 1 |
+| **Circuito Internacional de Vila Real** | TCR World Tour, WTCR |
 | **Monsanto Park Circuit** | Formula 1 |
 
 ## Russia
@@ -166,6 +193,12 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | **Durban Street Circuit** | A1 Grand Prix |
 | **Phakisa Freeway** | MotoGP |
 | **Prince George Circuit** | Formula 1 |
+
+## South Korea
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Inje Speedium** | TCR World Tour |
 
 ## Spain
 
@@ -193,12 +226,14 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 
 | Track Name | Categories |
 | :--- | :--- |
-| **Dubai Autodrome** | A1 Grand Prix |
+| **Dubai Autodrome** | A1 Grand Prix, TCR International Series |
 
 ## United Kingdom
 
 | Track Name | Categories |
 | :--- | :--- |
+| **Anglesey Circuit** | TCR UK |
+| **Castle Combe Circuit** | TCR UK |
 | **Clady Circuit** | MotoGP |
 | **Dundrod Circuit** | MotoGP |
 | **Ingliston Racing Circuit** | British Touring Car Championship |

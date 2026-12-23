@@ -77,6 +77,8 @@ Verified historical configurations that leave timeline gaps between existing lay
 | `52` | **Autódromo Internacional de Curitiba** | Full Circuit / Outer Circuit (Original) | 1967–1987 | 4.200 km / 2.700 km |
 | `52` | **Autódromo Internacional de Curitiba** | Outer Circuit | 1988–2021 | 2.600 km |
 | `54` | **Autódromo Oscar y Juan Gálvez** | Circuit No. 2 | 1952–1967 | 3.912 km |
+| `54` | **Autódromo Oscar y Juan Gálvez** | Autódromo–Avenida General Paz Circuit (1000 km Buenos Aires) | 1954, 1956, 1958, 1960 | 9.476 km |
+| `54` | **Autódromo Oscar y Juan Gálvez** | Autódromo–Autopista Riccheri Extended Circuit (1000 km Buenos Aires) | 1955 | 17.136 km |
 | `57` | **Ribeirão Preto Street Circuit** | Full Circuit | 2011–2012 | 2.395 km |
 | `57` | **Ribeirão Preto Street Circuit** | Full Circuit | 2013–2015 | 2.500 km |
 | `58` | **Circuito do Estoril** | Full Circuit | 2000–2006 | 4.182 km |
@@ -129,10 +131,12 @@ Verified historical configurations that leave timeline gaps between existing lay
 | `111` | **Mainz-Finthen Circuit** | Full Circuit | 1990 | 2.300 km |
 | `114` | **Salzburgring** | Full Circuit | 1969–1975 | 4.238 km |
 | `114` | **Salzburgring** | Full Circuit | 1976–1997 | 4.240 km |
+| `118` | **Charlotte Motor Speedway** | Road Circuit (ALMS Roval) | 1999–2000 | 3.621 km |
 | `118` | **Charlotte Motor Speedway** | Road Circuit (Roval) | 2024–present | 3.73 km (2.32 mi) |
 | `122` | **Edmonton City Centre Airport** | Full Circuit (West Runway) | 2005–2010 | 3.175 km |
 | `123` | **Houston Reliant Park** | Full Circuit | 2006 | 2.720 km |
 | `124` | **Toronto Exhibition Place** | Full Circuit | 1986–1995 | 2.871 km |
+| `136` | **Las Vegas Motor Speedway** | Road Circuit (ALMS Roval) | 1999–2000 | 3.621 km |
 | `145` | **Tempelhof Airport Street Circuit** | ePrix Circuit | 2015 | 2.469 km |
 | `145` | **Tempelhof Airport Street Circuit** | ePrix Circuit | 2024–present | 2.343 km |
 | `146` | **Brooklyn Street Circuit** | ePrix Circuit | 2017 | 1.953 km |

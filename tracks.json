@@ -804,9 +804,9 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 16, "name": "Hypercar", "type": "CLASS", "years": [2021, 2022, 2023, 2024, 2025, 2026] },
-                    { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025] },
+                    { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
                     { "id": 27, "name": "LMP1", "type": "CLASS", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020] },
-                    { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025] },
+                    { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
                     { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2010, 2011] },
                     { "id": 62, "name": "LMGT1", "type": "CLASS", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010] }
                 ]
@@ -848,14 +848,14 @@
                         "type": "SERIES",
                         "subcategories": [
                             { "id": 17, "name": "LMGT3", "type": "CLASS", "years": [2024, 2025, 2026] },
-                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025] },
+                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
                             { "id": 27, "name": "LMP1", "type": "CLASS", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020] },
                             { "id": 28, "name": "LMGTE", "type": "CLASS", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023] },
-                            { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025] },
+                            { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
                             { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2010, 2011] },
                             { "id": 62, "name": "LMGT1", "type": "CLASS", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010] }
                         ],
-                        "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+                        "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
                     },
                     {
                         "id": 30,
@@ -864,7 +864,7 @@
                         "subcategories": [
                             { "id": 16, "name": "Hypercar", "type": "CLASS", "years": [2021, 2022, 2023, 2024, 2025, 2026] },
                             { "id": 17, "name": "LMGT3", "type": "CLASS", "years": [2024, 2025, 2026] },
-                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025] },
+                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
                             { "id": 27, "name": "LMP1", "type": "CLASS", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020] },
                             { "id": 28, "name": "LMGTE", "type": "CLASS", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023] }
                         ],
@@ -875,8 +875,8 @@
                         "name": "IMSA",
                         "type": "SERIES",
                         "subcategories": [
-                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025] },
-                            { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025] },
+                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
                             { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2010, 2011] }
                         ]
                     }
@@ -887,7 +887,7 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025] },
+                    { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
                     {
                         "id": 33,
                         "name": "Formula 4",
@@ -1283,6 +1283,21 @@
                 "type": "CLASS",
                 "subcategories": [
                     {
+                        "id": 58,
+                        "name": "GT3",
+                        "type": "CLASS",
+                        "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 37, "name": "GT World Challenge Australia", "type": "SERIES", "years": [2008, 2009, 2010, 2016, 2017, 2018, 2019] }
+                                ]
+                            }
+                        ]
+                    },
+                    {
                         "id": 65,
                         "name": "Porsche Cup",
                         "type": "CLASS",
@@ -1385,7 +1400,8 @@
                         "subcategories": [
                             { "id": 35, "name": "F1 Academy", "type": "SERIES", "years": [2025, 2026] }
                         ]
-                    }
+                    },
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2006, 2007, 2008] }
                 ]
             },
             {
@@ -1502,7 +1518,8 @@
                         "subcategories": [
                             { "id": 35, "name": "F1 Academy", "type": "SERIES", "years": [2025, 2026] }
                         ]
-                    }
+                    },
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2006, 2007, 2008] }
                 ]
             },
             {
@@ -2650,7 +2667,7 @@
                                     { "id": 39, "name": "GT World Challenge Europe", "type": "SERIES", "years": [2014, 2015, 2016, 2017, 2018, 2019] }
                                 ]
                             },
-                            { "id": 17, "name": "LMGT3", "type": "CLASS", "years": [2013, 2014, 2015, 2025] },
+                            { "id": 17, "name": "LMGT3", "type": "CLASS", "years": [2013, 2014, 2015, 2025, 2026] },
                             { "id": 21, "name": "DTM", "type": "SERIES", "years": [] }
                         ]
                     },
@@ -2678,9 +2695,9 @@
                 "name": "Prototype",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2025] },
+                    { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2025, 2026] },
                     { "id": 27, "name": "LMP1", "type": "CLASS", "years": [2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019] },
-                    { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2015, 2016, 2017, 2018, 2019, 2025] },
+                    { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2015, 2016, 2017, 2018, 2019, 2025, 2026] },
                     { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2010, 2011, 2013] },
                     { "id": 62, "name": "LMGT1", "type": "CLASS", "years": [2004, 2005, 2007, 2008, 2009, 2010] }
                 ]
@@ -2720,23 +2737,23 @@
                         "name": "ELMS",
                         "type": "SERIES",
                         "subcategories": [
-                            { "id": 17, "name": "LMGT3", "type": "CLASS", "years": [2013, 2014, 2015, 2025] },
-                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2025] },
+                            { "id": 17, "name": "LMGT3", "type": "CLASS", "years": [2013, 2014, 2015, 2025, 2026] },
+                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2025, 2026] },
                             { "id": 27, "name": "LMP1", "type": "CLASS", "years": [2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019] },
                             { "id": 28, "name": "LMGTE", "type": "CLASS", "years": [2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019] },
-                            { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2015, 2016, 2017, 2018, 2019, 2025] },
+                            { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2015, 2016, 2017, 2018, 2019, 2025, 2026] },
                             { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2010, 2011, 2013] },
                             { "id": 62, "name": "LMGT1", "type": "CLASS", "years": [2004, 2005, 2007, 2008, 2009, 2010] }
                         ],
-                        "years": [2004, 2005, 2007, 2008, 2009, 2010, 2011, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2025]
+                        "years": [2004, 2005, 2007, 2008, 2009, 2010, 2011, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2025, 2026]
                     },
                     {
                         "id": 30,
                         "name": "FIA WEC",
                         "type": "SERIES",
                         "subcategories": [
-                            { "id": 17, "name": "LMGT3", "type": "CLASS", "years": [2013, 2014, 2015, 2025] },
-                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2025] },
+                            { "id": 17, "name": "LMGT3", "type": "CLASS", "years": [2013, 2014, 2015, 2025, 2026] },
+                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2025, 2026] },
                             { "id": 27, "name": "LMP1", "type": "CLASS", "years": [2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019] },
                             { "id": 28, "name": "LMGTE", "type": "CLASS", "years": [2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019] }
                         ],
@@ -2747,8 +2764,8 @@
                         "name": "IMSA",
                         "type": "SERIES",
                         "subcategories": [
-                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2025] },
-                            { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2015, 2016, 2017, 2018, 2019, 2025] },
+                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2025, 2026] },
+                            { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2015, 2016, 2017, 2018, 2019, 2025, 2026] },
                             { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2010, 2011, 2013] }
                         ]
                     }
@@ -2759,7 +2776,7 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2025] },
+                    { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2025, 2026] },
                     {
                         "id": 33,
                         "name": "Formula 4",
@@ -3145,7 +3162,8 @@
                             { "id": 10, "name": "FIA Formula 3", "type": "SERIES", "years": [2021, 2022] },
                             { "id": 34, "name": "W Series", "type": "SERIES", "years": [2021] }
                         ]
-                    }
+                    },
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2006, 2007, 2008] }
                 ]
             },
             {
@@ -3227,6 +3245,7 @@
                             { "id": 34, "name": "W Series", "type": "SERIES", "years": [2021] }
                         ]
                     },
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2006, 2007, 2008] },
                     {
                         "id": 65,
                         "name": "Porsche Cup",
@@ -3530,6 +3549,14 @@
                         "name": "GT3",
                         "type": "CLASS",
                         "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [2013, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024, 2025, 2026] }
+                                ]
+                            },
                             { "id": 17, "name": "LMGT3", "type": "CLASS", "years": [2024, 2025, 2026] },
                             { "id": 20, "name": "GTD", "type": "CLASS", "years": [2014, 2015, 2016, 2017] }
                         ]
@@ -3725,6 +3752,7 @@
                 "subcategories": [
                     { "id": 8, "name": "Formula 1", "type": "SERIES", "years": [1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
                     { "id": 12, "name": "Formula E", "type": "SERIES", "years": [2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024, 2025, 2026] },
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2007, 2008] },
                     {
                         "id": 61,
                         "name": "North American Open Wheel",
@@ -3825,6 +3853,7 @@
                 "subcategories": [
                     { "id": 12, "name": "Formula E", "type": "SERIES", "years": [2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024, 2025, 2026] },
                     { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2016, 2017] },
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2007, 2008] },
                     {
                         "id": 65,
                         "name": "Porsche Cup",
@@ -4369,9 +4398,9 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 16, "name": "Hypercar", "type": "CLASS", "years": [2024, 2025, 2026] },
-                    { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2011, 2013, 2014, 2015, 2016, 2022, 2024, 2025] },
+                    { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2011, 2013, 2014, 2015, 2016, 2022, 2024, 2025, 2026] },
                     { "id": 27, "name": "LMP1", "type": "CLASS", "years": [2011] },
-                    { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2015, 2016, 2022, 2024, 2025] },
+                    { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2015, 2016, 2022, 2024, 2025, 2026] },
                     { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2011, 2013] }
                 ]
             },
@@ -4410,13 +4439,13 @@
                         "type": "SERIES",
                         "subcategories": [
                             { "id": 17, "name": "LMGT3", "type": "CLASS", "years": [2013, 2014, 2015, 2024, 2025, 2026] },
-                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2011, 2013, 2014, 2015, 2016, 2022, 2024, 2025] },
+                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2011, 2013, 2014, 2015, 2016, 2022, 2024, 2025, 2026] },
                             { "id": 27, "name": "LMP1", "type": "CLASS", "years": [2011] },
                             { "id": 28, "name": "LMGTE", "type": "CLASS", "years": [2011, 2013, 2014, 2015, 2016, 2022] },
-                            { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2015, 2016, 2022, 2024, 2025] },
+                            { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2015, 2016, 2022, 2024, 2025, 2026] },
                             { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2011, 2013] }
                         ],
-                        "years": [2011, 2013, 2014, 2015, 2016, 2022, 2024, 2025]
+                        "years": [2011, 2013, 2014, 2015, 2016, 2022, 2024, 2025, 2026]
                     },
                     {
                         "id": 30,
@@ -4425,7 +4454,7 @@
                         "subcategories": [
                             { "id": 16, "name": "Hypercar", "type": "CLASS", "years": [2024, 2025, 2026] },
                             { "id": 17, "name": "LMGT3", "type": "CLASS", "years": [2013, 2014, 2015, 2024, 2025, 2026] },
-                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2011, 2013, 2014, 2015, 2016, 2022, 2024, 2025] },
+                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2011, 2013, 2014, 2015, 2016, 2022, 2024, 2025, 2026] },
                             { "id": 27, "name": "LMP1", "type": "CLASS", "years": [2011] },
                             { "id": 28, "name": "LMGTE", "type": "CLASS", "years": [2011, 2013, 2014, 2015, 2016, 2022] }
                         ],
@@ -4436,8 +4465,8 @@
                         "name": "IMSA",
                         "type": "SERIES",
                         "subcategories": [
-                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2011, 2013, 2014, 2015, 2016, 2022, 2024, 2025] },
-                            { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2015, 2016, 2022, 2024, 2025] },
+                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2011, 2013, 2014, 2015, 2016, 2022, 2024, 2025, 2026] },
+                            { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2015, 2016, 2022, 2024, 2025, 2026] },
                             { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2011, 2013] }
                         ]
                     }
@@ -4448,7 +4477,7 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2011, 2013, 2014, 2015, 2016, 2022, 2024, 2025] },
+                    { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2011, 2013, 2014, 2015, 2016, 2022, 2024, 2025, 2026] },
                     {
                         "id": 33,
                         "name": "Formula 4",
@@ -4895,6 +4924,14 @@
                         "name": "GT3",
                         "type": "CLASS",
                         "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2021, 2022, 2023, 2024, 2025, 2026] }
+                                ]
+                            },
                             { "id": 20, "name": "GTD", "type": "CLASS", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
@@ -5102,6 +5139,14 @@
                         "name": "GT3",
                         "type": "CLASS",
                         "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2024, 2025] }
+                                ]
+                            },
                             { "id": 20, "name": "GTD", "type": "CLASS", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
@@ -5207,6 +5252,7 @@
                 "name": "Open Wheel",
                 "type": "CLASS",
                 "subcategories": [
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2006] },
                     {
                         "id": 61,
                         "name": "North American Open Wheel",
@@ -5229,6 +5275,14 @@
                         "name": "GT3",
                         "type": "CLASS",
                         "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [1990, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2009, 2011, 2012, 2015, 2016, 2017, 2018, 2019] }
+                                ]
+                            },
                             { "id": 20, "name": "GTD", "type": "CLASS", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
                             { "id": 53, "name": "Intercontinental GT Challenge", "type": "SERIES", "years": [2017, 2018, 2019] }
                         ]
@@ -5318,6 +5372,7 @@
                 "subcategories": [
                     { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
                     { "id": 22, "name": "IndyCar Series", "type": "SERIES", "years": [2019, 2021, 2022, 2023, 2024, 2025, 2026] },
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2006] },
                     { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2014, 2015, 2016, 2017] },
                     { "id": 68, "name": "Indy NXT", "type": "SERIES", "years": [2015, 2016, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
                 ]
@@ -5495,6 +5550,14 @@
                         "name": "GT3",
                         "type": "CLASS",
                         "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [1992, 1996, 1997, 1998, 2007, 2008, 2009, 2010, 2018, 2019, 2021, 2022] }
+                                ]
+                            },
                             { "id": 20, "name": "GTD", "type": "CLASS", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
@@ -5671,6 +5734,14 @@
                         "name": "GT3",
                         "type": "CLASS",
                         "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2014, 2015, 2016, 2017, 2018, 2019] }
+                                ]
+                            },
                             { "id": 20, "name": "GTD", "type": "CLASS", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     }
@@ -5802,6 +5873,14 @@
                         "name": "GT3",
                         "type": "CLASS",
                         "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [1991, 1992, 1993, 1994, 1995, 1996, 1998, 2002, 2003, 2004, 2006, 2008, 2009, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                                ]
+                            },
                             { "id": 20, "name": "GTD", "type": "CLASS", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
@@ -5921,6 +6000,14 @@
                         "name": "GT3",
                         "type": "CLASS",
                         "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [2002, 2008, 2010, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025] }
+                                ]
+                            },
                             { "id": 20, "name": "GTD", "type": "CLASS", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
@@ -6073,6 +6160,14 @@
                         "name": "GT3",
                         "type": "CLASS",
                         "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                                ]
+                            },
                             { "id": 20, "name": "GTD", "type": "CLASS", "years": [2014, 2023, 2024, 2025, 2026] },
                             { "id": 53, "name": "Intercontinental GT Challenge", "type": "SERIES", "years": [2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
@@ -6245,6 +6340,14 @@
                         "name": "GT3",
                         "type": "CLASS",
                         "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [1990, 1993, 1994, 1995, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2011, 2026] }
+                                ]
+                            },
                             { "id": 20, "name": "GTD", "type": "CLASS", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
@@ -7978,9 +8081,11 @@
                         "name": "TCR",
                         "type": "CLASS",
                         "subcategories": [
+                            { "id": 43, "name": "TCR South America", "type": "SERIES", "years": [2021, 2022, 2024] },
                             { "id": 44, "name": "TCR Brazil", "type": "SERIES", "years": [2024] }
                         ]
-                    }
+                    },
+                    { "id": 63, "name": "Turismo Carretera", "type": "SERIES", "years": [1952, 1953, 1954, 1955, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1974, 1975, 1976, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2017, 2018, 2020, 2021, 2023, 2024, 2025] }
                 ]
             },
             {
@@ -8026,7 +8131,8 @@
                 "name": "Silhouette Racing Class",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 23, "name": "Stock Car Pro Series", "type": "SERIES", "years": [2005, 2006, 2007, 2017, 2023, 2024] }
+                    { "id": 23, "name": "Stock Car Pro Series", "type": "SERIES", "years": [2005, 2006, 2007, 2017, 2023, 2024] },
+                    { "id": 63, "name": "Turismo Carretera", "type": "SERIES", "years": [1952, 1953, 1954, 1955, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1974, 1975, 1976, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2017, 2018, 2020, 2021, 2023, 2024, 2025] }
                 ]
             }
         ],
@@ -8317,7 +8423,8 @@
                 "name": "Open Wheel",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 8, "name": "Formula 1", "type": "SERIES", "years": [1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996] }
+                    { "id": 8, "name": "Formula 1", "type": "SERIES", "years": [1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996] },
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2005] }
                 ]
             },
             {
@@ -8439,6 +8546,7 @@
                 "subcategories": [
                     { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2011, 2014, 2015, 2016] },
                     { "id": 23, "name": "Stock Car Pro Series", "type": "SERIES", "years": [1982] },
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2005] },
                     { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2011] },
                     {
                         "id": 65,
@@ -8791,7 +8899,8 @@
                 "name": "Open Wheel",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 8, "name": "Formula 1", "type": "SERIES", "years": [2020, 2021, 2027, 2028] }
+                    { "id": 8, "name": "Formula 1", "type": "SERIES", "years": [2020, 2021, 2027, 2028] },
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2009] }
                 ]
             },
             {
@@ -8812,7 +8921,7 @@
                                     { "id": 39, "name": "GT World Challenge Europe", "type": "SERIES", "years": [2014, 2015, 2026] }
                                 ]
                             },
-                            { "id": 17, "name": "LMGT3", "type": "CLASS", "years": [2024, 2025] }
+                            { "id": 17, "name": "LMGT3", "type": "CLASS", "years": [2024, 2025, 2026] }
                         ]
                     },
                     {
@@ -8840,9 +8949,9 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 16, "name": "Hypercar", "type": "CLASS", "years": [2021, 2023] },
-                    { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2021, 2023] },
+                    { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2009, 2010, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
                     { "id": 27, "name": "LMP1", "type": "CLASS", "years": [2009, 2010] },
-                    { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025] },
+                    { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
                     { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2010] },
                     { "id": 62, "name": "LMGT1", "type": "CLASS", "years": [2009, 2010] }
                 ]
@@ -8882,15 +8991,15 @@
                         "name": "ELMS",
                         "type": "SERIES",
                         "subcategories": [
-                            { "id": 17, "name": "LMGT3", "type": "CLASS", "years": [2024, 2025] },
-                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2021, 2023] },
+                            { "id": 17, "name": "LMGT3", "type": "CLASS", "years": [2024, 2025, 2026] },
+                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2009, 2010, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
                             { "id": 27, "name": "LMP1", "type": "CLASS", "years": [2009, 2010] },
                             { "id": 28, "name": "LMGTE", "type": "CLASS", "years": [2009, 2010, 2017, 2018, 2019, 2020, 2021, 2022, 2023] },
-                            { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025] },
+                            { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
                             { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2010] },
                             { "id": 62, "name": "LMGT1", "type": "CLASS", "years": [2009, 2010] }
                         ],
-                        "years": [2009, 2010, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+                        "years": [2009, 2010, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
                     },
                     {
                         "id": 30,
@@ -8898,8 +9007,8 @@
                         "type": "SERIES",
                         "subcategories": [
                             { "id": 16, "name": "Hypercar", "type": "CLASS", "years": [2021, 2023] },
-                            { "id": 17, "name": "LMGT3", "type": "CLASS", "years": [2024, 2025] },
-                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2021, 2023] },
+                            { "id": 17, "name": "LMGT3", "type": "CLASS", "years": [2024, 2025, 2026] },
+                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2009, 2010, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
                             { "id": 27, "name": "LMP1", "type": "CLASS", "years": [2009, 2010] },
                             { "id": 28, "name": "LMGTE", "type": "CLASS", "years": [2009, 2010, 2017, 2018, 2019, 2020, 2021, 2022, 2023] }
                         ],
@@ -8910,8 +9019,8 @@
                         "name": "IMSA",
                         "type": "SERIES",
                         "subcategories": [
-                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2021, 2023] },
-                            { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025] },
+                            { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2009, 2010, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 32, "name": "LMP3", "type": "CLASS", "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
                             { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2010] }
                         ]
                     }
@@ -8922,7 +9031,8 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2021, 2023] },
+                    { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2009, 2010, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2009] },
                     { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2010] },
                     {
                         "id": 65,
@@ -8998,6 +9108,15 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 24, "name": "NASCAR Brasil Series", "type": "SERIES", "years": [2018, 2019] }
+                        ]
+                    },
+                    {
+                        "id": 41,
+                        "name": "TCR",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 43, "name": "TCR South America", "type": "SERIES", "years": [2021, 2022, 2023] },
+                            { "id": 44, "name": "TCR Brazil", "type": "SERIES", "years": [2023] }
                         ]
                     }
                 ]
@@ -9803,6 +9922,28 @@
                 ]
             },
             {
+                "id": 2,
+                "name": "GT",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 58,
+                        "name": "GT3",
+                        "type": "CLASS",
+                        "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [1990, 1996, 1997, 2005, 2006, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023] }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
                 "id": 4,
                 "name": "Touring Car",
                 "type": "CLASS",
@@ -9871,7 +10012,23 @@
                 "id": 2,
                 "name": "GT",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 58,
+                        "name": "GT3",
+                        "type": "CLASS",
+                        "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [2014, 2015, 2016, 2024, 2025, 2026] }
+                                ]
+                            }
+                        ]
+                    }
+                ]
             },
             {
                 "id": 4,
@@ -9944,6 +10101,14 @@
                         "name": "GT3",
                         "type": "CLASS",
                         "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [1994, 1997, 1998, 1999, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017] }
+                                ]
+                            },
                             { "id": 20, "name": "GTD", "type": "CLASS", "years": [2018, 2019, 2020, 2021, 2022] }
                         ]
                     },
@@ -10233,6 +10398,28 @@
                 ]
             },
             {
+                "id": 2,
+                "name": "GT",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 58,
+                        "name": "GT3",
+                        "type": "CLASS",
+                        "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [1995, 1996] }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
                 "id": 4,
                 "name": "Touring Car",
                 "type": "CLASS",
@@ -10295,6 +10482,28 @@
                             { "id": 22, "name": "IndyCar Series", "type": "SERIES", "years": [2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
                             { "id": 48, "name": "CART", "type": "SERIES", "years": [1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007] },
                             { "id": 68, "name": "Indy NXT", "type": "SERIES", "years": [2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": 2,
+                "name": "GT",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 58,
+                        "name": "GT3",
+                        "type": "CLASS",
+                        "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [2001, 2004, 2005, 2018, 2019] }
+                                ]
+                            }
                         ]
                     }
                 ]
@@ -10517,7 +10726,23 @@
                 "id": 2,
                 "name": "GT",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 58,
+                        "name": "GT3",
+                        "type": "CLASS",
+                        "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [1990, 1991, 1992, 1993, 1995, 1996, 2000, 2001, 2003, 2004, 2005, 2006, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                                ]
+                            }
+                        ]
+                    }
+                ]
             },
             {
                 "id": 4,
@@ -10997,6 +11222,7 @@
                 "name": "Open Wheel",
                 "type": "CLASS",
                 "subcategories": [
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2005] },
                     {
                         "id": 61,
                         "name": "North American Open Wheel",
@@ -11035,6 +11261,14 @@
                 "name": "Truck Racing",
                 "type": "CLASS",
                 "subcategories": []
+            },
+            {
+                "id": 40,
+                "name": "Spec Series",
+                "type": "CLASS",
+                "subcategories": [
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2005] }
+                ]
             },
             {
                 "id": 60,
@@ -11651,7 +11885,9 @@
                 "id": 1,
                 "name": "Open Wheel",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2006, 2007] }
+                ]
             },
             {
                 "id": 2,
@@ -11690,6 +11926,14 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 64, "name": "MotoGP", "type": "SERIES", "years": [1965, 1966, 1967, 1968, 1969, 1972, 1973, 1974, 1975, 1976, 1977, 1987, 1988, 1989, 1990, 1991, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2025, 2026] }
+                ]
+            },
+            {
+                "id": 40,
+                "name": "Spec Series",
+                "type": "CLASS",
+                "subcategories": [
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2006, 2007] }
                 ]
             },
             {
@@ -12001,6 +12245,7 @@
                             { "id": 34, "name": "W Series", "type": "SERIES", "years": [2019] }
                         ]
                     },
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2005, 2007, 2008, 2009] },
                     {
                         "id": 61,
                         "name": "North American Open Wheel",
@@ -12073,7 +12318,8 @@
                         "subcategories": [
                             { "id": 34, "name": "W Series", "type": "SERIES", "years": [2019] }
                         ]
-                    }
+                    },
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2005, 2007, 2008, 2009] }
                 ]
             },
             {
@@ -14734,6 +14980,14 @@
                         "name": "GT3",
                         "type": "CLASS",
                         "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [2000, 2007] }
+                                ]
+                            },
                             { "id": 20, "name": "GTD", "type": "CLASS", "years": [2020] }
                         ]
                     },
@@ -14917,7 +15171,7 @@
                                 "name": "GT World Challenge",
                                 "type": "CLASS",
                                 "subcategories": [
-                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [] }
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [2001, 2008, 2012, 2013, 2014, 2015] }
                                 ]
                             },
                             { "id": 20, "name": "GTD", "type": "CLASS", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022] }
@@ -15168,7 +15422,23 @@
                 "id": 2,
                 "name": "GT",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 58,
+                        "name": "GT3",
+                        "type": "CLASS",
+                        "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [2013] }
+                                ]
+                            }
+                        ]
+                    }
+                ]
             },
             {
                 "id": 3,
@@ -15226,6 +15496,28 @@
                 ]
             },
             {
+                "id": 2,
+                "name": "GT",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 58,
+                        "name": "GT3",
+                        "type": "CLASS",
+                        "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [2007, 2010, 2013, 2014] }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
                 "id": 4,
                 "name": "Touring Car",
                 "type": "CLASS",
@@ -15274,6 +15566,28 @@
         "name": "Texas World Speedway",
         "similarNames": null,
         "categories": [
+            {
+                "id": 2,
+                "name": "GT",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 58,
+                        "name": "GT3",
+                        "type": "CLASS",
+                        "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [1991] }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
             {
                 "id": 4,
                 "name": "Touring Car",
@@ -15334,6 +15648,28 @@
                             { "id": 22, "name": "IndyCar Series", "type": "SERIES", "years": [1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023] },
                             { "id": 48, "name": "CART", "type": "SERIES", "years": [2001] },
                             { "id": 68, "name": "Indy NXT", "type": "SERIES", "years": [2002, 2003, 2004, 2005, 2007, 2008] }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": 2,
+                "name": "GT",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 58,
+                        "name": "GT3",
+                        "type": "CLASS",
+                        "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [2000, 2001] }
+                                ]
+                            }
                         ]
                     }
                 ]
@@ -15647,6 +15983,28 @@
                 ]
             },
             {
+                "id": 2,
+                "name": "GT",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 58,
+                        "name": "GT3",
+                        "type": "CLASS",
+                        "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [1997, 1998, 1999] }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
                 "id": 4,
                 "name": "Touring Car",
                 "type": "CLASS",
@@ -15943,7 +16301,23 @@
                 "id": 2,
                 "name": "GT",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 58,
+                        "name": "GT3",
+                        "type": "CLASS",
+                        "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [2021, 2022, 2023] }
+                                ]
+                            }
+                        ]
+                    }
+                ]
             },
             {
                 "id": 40,
@@ -16377,7 +16751,8 @@
                 "name": "Open Wheel",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 8, "name": "Formula 1", "type": "SERIES", "years": [1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017] }
+                    { "id": 8, "name": "Formula 1", "type": "SERIES", "years": [1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2026] },
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2005, 2006, 2007, 2008] }
                 ]
             },
             {
@@ -16443,6 +16818,14 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 15, "name": "Super GT", "type": "SERIES", "years": [2002, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2025, 2027] }
+                ]
+            },
+            {
+                "id": 40,
+                "name": "Spec Series",
+                "type": "CLASS",
+                "subcategories": [
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2005, 2006, 2007, 2008] }
                 ]
             },
             {
@@ -18121,7 +18504,23 @@
                 "id": 2,
                 "name": "GT",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 58,
+                        "name": "GT3",
+                        "type": "CLASS",
+                        "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 37, "name": "GT World Challenge Australia", "type": "SERIES", "years": [1963, 1982, 1983, 1984, 1985] }
+                                ]
+                            }
+                        ]
+                    }
+                ]
             },
             {
                 "id": 4,
@@ -18513,7 +18912,23 @@
                 "id": 2,
                 "name": "GT",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 58,
+                        "name": "GT3",
+                        "type": "CLASS",
+                        "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 37, "name": "GT World Challenge Australia", "type": "SERIES", "years": [1962, 1982, 1983, 1984, 1985] }
+                                ]
+                            }
+                        ]
+                    }
+                ]
             },
             {
                 "id": 4,
@@ -18725,6 +19140,14 @@
                         "name": "GT3",
                         "type": "CLASS",
                         "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 37, "name": "GT World Challenge Australia", "type": "SERIES", "years": [1960, 2006, 2007, 2009, 2010, 2011, 2013, 2019, 2020, 2021, 2022, 2023, 2024, 2027] }
+                                ]
+                            },
                             { "id": 53, "name": "Intercontinental GT Challenge", "type": "SERIES", "years": [2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     }
@@ -18936,6 +19359,28 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 8, "name": "Formula 1", "type": "SERIES", "years": [1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935] }
+                ]
+            },
+            {
+                "id": 2,
+                "name": "GT",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 58,
+                        "name": "GT3",
+                        "type": "CLASS",
+                        "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 37, "name": "GT World Challenge Australia", "type": "SERIES", "years": [2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
+                                ]
+                            }
+                        ]
+                    }
                 ]
             },
             {
@@ -19483,6 +19928,14 @@
         "similarNames": null,
         "categories": [
             {
+                "id": 1,
+                "name": "Open Wheel",
+                "type": "CLASS",
+                "subcategories": [
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2005, 2007, 2008] }
+                ]
+            },
+            {
                 "id": 2,
                 "name": "GT",
                 "type": "CLASS",
@@ -19534,7 +19987,8 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1992, 1993, 1994, 1995, 1996, 1997, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2007, 2008, 2012, 2014, 2015, 2016, 2017, 2018, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1992, 1993, 1994, 1995, 1996, 1997, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2007, 2008, 2012, 2014, 2015, 2016, 2017, 2018, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2005, 2007, 2008] }
                 ]
             },
             {
@@ -19679,7 +20133,9 @@
                 "id": 1,
                 "name": "Open Wheel",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2007, 2008, 2009] }
+                ]
             },
             {
                 "id": 4,
@@ -19694,7 +20150,8 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [2024, 2025, 2026] }
+                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [2024, 2025, 2026] },
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2007, 2008, 2009] }
                 ]
             },
             {
@@ -21380,6 +21837,14 @@
                         "name": "GT3",
                         "type": "CLASS",
                         "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [1992, 1993, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2007, 2008, 2013, 2017, 2018] }
+                                ]
+                            },
                             { "id": 20, "name": "GTD", "type": "CLASS", "years": [2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023] }
                         ]
                     },
@@ -21732,6 +22197,28 @@
                         ]
                     }
                 ]
+            },
+            {
+                "id": 2,
+                "name": "GT",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 58,
+                        "name": "GT3",
+                        "type": "CLASS",
+                        "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [1992, 2005] }
+                                ]
+                            }
+                        ]
+                    }
+                ]
             }
         ],
         "country": "US",
@@ -21778,6 +22265,28 @@
                         ]
                     }
                 ]
+            },
+            {
+                "id": 2,
+                "name": "GT",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 58,
+                        "name": "GT3",
+                        "type": "CLASS",
+                        "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [1990, 1991] }
+                                ]
+                            }
+                        ]
+                    }
+                ]
             }
         ],
         "country": "US",
@@ -21813,6 +22322,28 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 48, "name": "CART", "type": "SERIES", "years": [2002, 2003, 2004, 2005, 2006] }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": 2,
+                "name": "GT",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 58,
+                        "name": "GT3",
+                        "type": "CLASS",
+                        "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [2005, 2006] }
+                                ]
+                            }
                         ]
                     }
                 ]
@@ -22260,6 +22791,28 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 48, "name": "CART", "type": "SERIES", "years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004] }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": 2,
+                "name": "GT",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 58,
+                        "name": "GT3",
+                        "type": "CLASS",
+                        "subcategories": [
+                            {
+                                "id": 13,
+                                "name": "GT World Challenge",
+                                "type": "CLASS",
+                                "subcategories": [
+                                    { "id": 36, "name": "GT World Challenge America", "type": "SERIES", "years": [1999] }
+                                ]
+                            }
                         ]
                     }
                 ]

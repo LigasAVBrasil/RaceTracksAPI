@@ -23,7 +23,9 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 
 | Track Name | Categories |
 | :--- | :--- |
+| **Baskerville Raceway** | GT World Challenge Australia |
 | **Lowood Airfield Circuit** | Australian Supercars |
+| **One Raceway (Wakefield Park)** | GT World Challenge Australia |
 
 ## Austria
 
@@ -57,7 +59,8 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 
 | Track Name | Categories |
 | :--- | :--- |
-| **Circuit Trois-Rivières** | Indy NXT |
+| **Circuit Riverside Speedway Ste-Croix** | GT World Challenge America |
+| **Circuit Trois-Rivières** | Indy NXT, GT World Challenge America |
 | **Markham Street Circuit** | IndyCar Series |
 | **Montreal Street Circuit** | Formula E |
 | **Sanair Super Speedway** | CART |
@@ -166,11 +169,24 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | **Putrajaya Street Circuit** | Formula E |
 | **Shah Alam Circuit** | MotoGP |
 
+## Mexico
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Autodrome Del Norte (Saltillo)** | GT World Challenge America |
+
 ## Morocco
 
 | Track Name | Categories |
 | :--- | :--- |
 | **Ain-Diab Circuit** | Formula 1 |
+
+## New Zealand
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Hampton Downs Motorsport Park** | GT World Challenge Australia |
+| **Highlands Motorsport Park** | GT World Challenge Australia |
 
 ## Portugal
 
@@ -179,6 +195,12 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | **Circuito da Boavista** | Formula 1 |
 | **Circuito Internacional de Vila Real** | TCR World Tour, WTCR |
 | **Monsanto Park Circuit** | Formula 1 |
+
+## Puerto Rico
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Fernando Luis Ribas Dominicci Airport (San Juan Airport Circuit)** | GT World Challenge America |
 
 ## Russia
 
@@ -243,12 +265,26 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 
 | Track Name | Categories |
 | :--- | :--- |
+| **Autobahn Country Club** | GT World Challenge America |
+| **Brainerd International Raceway** | GT World Challenge America |
+| **Dallas Street Circuit (Addison Airport)** | GT World Challenge America |
+| **Dallas Street Circuit (Reunion Arena)** | GT World Challenge America |
+| **Des Moines Street Circuit** | GT World Challenge America |
 | **Fair Park Street Circuit (Dallas)** | Formula 1 |
+| **Firebird International Raceway** | GT World Challenge America |
+| **Grand Rapids Street Circuit** | GT World Challenge America |
+| **Heartland Park Topeka** | GT World Challenge America |
 | **Miami Street Circuit (Bayfront Park)** | CART |
-| **Miami Street Circuit (Bicentennial Park)** | CART |
+| **Miami Street Circuit (Bicentennial Park)** | CART, GT World Challenge America |
+| **Minneapolis Street Circuit** | GT World Challenge America |
+| **New Jersey Motorsports Park** | GT World Challenge America |
 | **Phoenix Street Circuit** | Formula 1 |
+| **Reno Street Course** | GT World Challenge America |
+| **RFK Stadium Street Circuit (Washington, D.C.)** | GT World Challenge America |
+| **San Diego Street Circuit (Naval Training Center)** | GT World Challenge America |
 | **The Thermal Club** | IndyCar Series |
 | **Trenton International Speedway** | CART |
+| **Utah Motorsports Campus** | GT World Challenge America |
 | **Washington Street Circuit** | IndyCar Series |
 
 ## Venezuela

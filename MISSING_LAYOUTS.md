@@ -182,6 +182,7 @@ Active alternate configurations missing from circuits in [tracks.json](./tracks.
 | :--- | :--- | :--- | :--- | :--- |
 | `11` | **Miami International Autodrome** | ePrix Circuit | 2026–present | 2.320 km |
 | `14` | **Red Bull Ring** | Motorcycle Circuit (MotoGP Chicane) | 2022–present | 4.348 km |
+| `141` | **Buriram International Circuit** | 'D' Circuit | 2014–present | 3.126 km |
 | `192` | **The Bend Motorsport Park** | GT Circuit / East Circuit / West Circuit | 2018–present | 7.770 km / 3.930 km / 3.410 km |
 | `200` | **Snetterton Circuit** | 100 Circuit | 2011–present | 1.577 km |
 | `234` | **Autódromo Parque Ciudad de Río Cuarto** | Long Circuit (Full Circuit) | 2003–present | 4.047 km |

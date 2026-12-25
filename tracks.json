@@ -270,7 +270,12 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 67, "name": "Porsche Cup Brasil", "type": "SERIES", "years": [2026] }
+                            { "id": 67, "name": "Porsche Cup Brasil", "type": "SERIES", "years": [2026] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2020] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2010, 2014, 2017, 2020, 2023] },
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2014, 2017] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2017] },
+                            { "id": 105, "name": "Porsche Carrera Cup Scandinavia", "type": "SERIES", "years": [2023] }
                         ]
                     },
                     {
@@ -344,7 +349,12 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 67, "name": "Porsche Cup Brasil", "type": "SERIES", "years": [2026] }
+                            { "id": 67, "name": "Porsche Cup Brasil", "type": "SERIES", "years": [2026] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2020] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2010, 2014, 2017, 2020, 2023] },
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2014, 2017] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2017] },
+                            { "id": 105, "name": "Porsche Carrera Cup Scandinavia", "type": "SERIES", "years": [2023] }
                         ]
                     },
                     {
@@ -493,7 +503,11 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1998, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1998, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2021] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2001, 2010, 2021, 2023] },
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2018] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [1999, 2000, 2001, 2003, 2004, 2005, 2007, 2008] },
@@ -533,7 +547,9 @@
                             { "id": 42, "name": "TCR World Tour", "type": "SERIES", "years": [2025] },
                             { "id": 70, "name": "TCR International Series", "type": "SERIES", "years": [2015, 2017] },
                             { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2018, 2019, 2020, 2021, 2022, 2023, 2026] },
-                            { "id": 74, "name": "TCR Italy", "type": "SERIES", "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                            { "id": 74, "name": "TCR Italy", "type": "SERIES", "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 109, "name": "TCR Eastern Europe Trophy", "type": "SERIES", "years": [2019] },
+                            { "id": 117, "name": "TCR BeNeLux", "type": "SERIES", "years": [2019] }
                         ]
                     },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [1987, 2005, 2006, 2007, 2010, 2011, 2012, 2013, 2017] },
@@ -632,7 +648,11 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1998, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1998, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2021] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2001, 2010, 2021, 2023] },
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2018] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
                     { "id": 88, "name": "Eurocup-3", "type": "SERIES", "years": [2023, 2025, 2026] },
@@ -864,7 +884,12 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 1998, 1999, 2001, 2002, 2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 1998, 1999, 2001, 2002, 2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1991, 1992, 2002, 2021, 2022, 2023, 2025, 2026] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2007, 2010, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2024, 2025, 2026] },
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2015] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2015] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [1997, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009] },
@@ -904,7 +929,8 @@
                         "subcategories": [
                             { "id": 42, "name": "TCR World Tour", "type": "SERIES", "years": [2023] },
                             { "id": 70, "name": "TCR International Series", "type": "SERIES", "years": [2016, 2017] },
-                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 117, "name": "TCR BeNeLux", "type": "SERIES", "years": [2016, 2017, 2018, 2019] }
                         ]
                     },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [1987, 2005, 2014] },
@@ -1007,7 +1033,12 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 1998, 1999, 2001, 2002, 2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 1998, 1999, 2001, 2002, 2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1991, 1992, 2002, 2021, 2022, 2023, 2025, 2026] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2007, 2010, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2024, 2025, 2026] },
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2015] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2015] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
                     { "id": 88, "name": "Eurocup-3", "type": "SERIES", "years": [2023, 2024, 2025] },
@@ -1166,7 +1197,10 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2025, 2026] },
-                            { "id": 67, "name": "Porsche Cup Brasil", "type": "SERIES", "years": [2013] }
+                            { "id": 67, "name": "Porsche Cup Brasil", "type": "SERIES", "years": [2013] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2006, 2007, 2008, 2009] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024, 2025, 2026] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2017, 2019, 2022] }
                         ]
                     },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [2003] },
@@ -1203,7 +1237,9 @@
                         "name": "TCR",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2018, 2019, 2020, 2021, 2022, 2023, 2025, 2026] }
+                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2018, 2019, 2020, 2021, 2022, 2023, 2025, 2026] },
+                            { "id": 110, "name": "TCR Spain", "type": "SERIES", "years": [2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 117, "name": "TCR BeNeLux", "type": "SERIES", "years": [2018, 2019] }
                         ]
                     },
                     { "id": 90, "name": "European Touring Car Championship", "type": "SERIES", "years": [2003] }
@@ -1299,7 +1335,10 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2025, 2026] },
-                            { "id": 67, "name": "Porsche Cup Brasil", "type": "SERIES", "years": [2013] }
+                            { "id": 67, "name": "Porsche Cup Brasil", "type": "SERIES", "years": [2013] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2006, 2007, 2008, 2009] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024, 2025, 2026] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2017, 2019, 2022] }
                         ]
                     },
                     { "id": 88, "name": "Eurocup-3", "type": "SERIES", "years": [2023, 2024, 2025, 2026] },
@@ -1425,7 +1464,8 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1999] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1999] },
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2008, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     }
                 ]
@@ -1465,7 +1505,8 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1999] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1999] },
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2008, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     }
                 ]
@@ -1554,6 +1595,14 @@
                         "subcategories": [
                             { "id": 28, "name": "LMGTE", "type": "CLASS", "years": [2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019] }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2023, 2024, 2025, 2026] }
+                        ]
                     }
                 ]
             },
@@ -1577,7 +1626,9 @@
                         "name": "TCR",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 70, "name": "TCR International Series", "type": "SERIES", "years": [2015] }
+                            { "id": 70, "name": "TCR International Series", "type": "SERIES", "years": [2015] },
+                            { "id": 107, "name": "TCR Asia Series", "type": "SERIES", "years": [2016, 2017, 2018, 2019, 2021, 2025] },
+                            { "id": 108, "name": "TCR China Touring Car Championship", "type": "SERIES", "years": [2017, 2018, 2019, 2021, 2023, 2024, 2025, 2026] }
                         ]
                     },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [2012, 2013, 2014, 2015, 2016] }
@@ -1644,7 +1695,15 @@
                             { "id": 35, "name": "F1 Academy", "type": "SERIES", "years": [2025, 2026] }
                         ]
                     },
-                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2006, 2007, 2008] }
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2006, 2007, 2008] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2023, 2024, 2025, 2026] }
+                        ]
+                    }
                 ]
             },
             {
@@ -1735,6 +1794,15 @@
                             { "id": 53, "name": "Intercontinental GT Challenge", "type": "SERIES", "years": [2018, 2019, 2025, 2026] }
                         ]
                     },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2019, 2023, 2024] },
+                            { "id": 103, "name": "Porsche Carrera Cup Japan", "type": "SERIES", "years": [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [1997, 1998] }
                 ]
             },
@@ -1758,7 +1826,8 @@
                         "name": "TCR",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 69, "name": "WTCR", "type": "SERIES", "years": [2018, 2019] }
+                            { "id": 69, "name": "WTCR", "type": "SERIES", "years": [2018, 2019] },
+                            { "id": 114, "name": "TCR Japan", "type": "SERIES", "years": [2019, 2020, 2021, 2022, 2023, 2024] }
                         ]
                     },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [2011, 2012, 2013, 2014] }
@@ -1788,7 +1857,16 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 5, "name": "NASCAR", "type": "CLASS", "years": [] },
-                    { "id": 14, "name": "Super Formula", "type": "SERIES", "years": [1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                    { "id": 14, "name": "Super Formula", "type": "SERIES", "years": [1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2019, 2023, 2024] },
+                            { "id": 103, "name": "Porsche Carrera Cup Japan", "type": "SERIES", "years": [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    }
                 ]
             },
             {
@@ -1907,7 +1985,9 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2006, 2007, 2008, 2009, 2010, 2012] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2006, 2007, 2008, 2009, 2010, 2012] },
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2008] },
+                            { "id": 106, "name": "Porsche Carrera Cup Middle East", "type": "SERIES", "years": [2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025] }
                         ]
                     },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [2005] },
@@ -1943,7 +2023,8 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 69, "name": "WTCR", "type": "SERIES", "years": [2022] },
-                            { "id": 70, "name": "TCR International Series", "type": "SERIES", "years": [2016, 2017] }
+                            { "id": 70, "name": "TCR International Series", "type": "SERIES", "years": [2016, 2017] },
+                            { "id": 115, "name": "TCR Middle East", "type": "SERIES", "years": [2017, 2018] }
                         ]
                     }
                 ]
@@ -2016,7 +2097,9 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2006, 2007, 2008, 2009, 2010, 2012] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2006, 2007, 2008, 2009, 2010, 2012] },
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2008] },
+                            { "id": 106, "name": "Porsche Carrera Cup Middle East", "type": "SERIES", "years": [2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025] }
                         ]
                     },
                     {
@@ -2136,6 +2219,14 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 106, "name": "Porsche Carrera Cup Middle East", "type": "SERIES", "years": [2023, 2024, 2025] }
+                        ]
                     }
                 ]
             },
@@ -2174,6 +2265,14 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 9, "name": "FIA Formula 2", "type": "SERIES", "years": [2021, 2022, 2023, 2024, 2025] }
+                        ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 106, "name": "Porsche Carrera Cup Middle East", "type": "SERIES", "years": [2023, 2024, 2025] }
                         ]
                     }
                 ]
@@ -2243,6 +2342,21 @@
                 ]
             },
             {
+                "id": 2,
+                "name": "GT",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2023, 2024, 2025, 2026] }
+                        ]
+                    }
+                ]
+            },
+            {
                 "id": 4,
                 "name": "Touring Car",
                 "type": "CLASS",
@@ -2276,6 +2390,14 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 34, "name": "W Series", "type": "SERIES", "years": [2022] }
+                        ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2023, 2024, 2025, 2026] }
                         ]
                     }
                 ]
@@ -2340,6 +2462,14 @@
                 "name": "GT",
                 "type": "CLASS",
                 "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2024, 2025] }
+                        ]
+                    },
                     { "id": 91, "name": "Trans-Am Series", "type": "SERIES", "years": [2005] }
                 ]
             },
@@ -2378,6 +2508,14 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 9, "name": "FIA Formula 2", "type": "SERIES", "years": [2026] }
+                        ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2024, 2025] }
                         ]
                     }
                 ]
@@ -2603,7 +2741,11 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1997, 1998, 1999, 2000, 2001, 2002, 2003, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1997, 1998, 1999, 2000, 2001, 2002, 2003, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1991, 2002, 2003, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2023] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2012, 2013] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2021, 2023, 2024] }
                         ]
                     },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [1997, 1998, 2000, 2001] },
@@ -2639,7 +2781,9 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 70, "name": "TCR International Series", "type": "SERIES", "years": [2015] },
-                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2019, 2025] }
+                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2019, 2025] },
+                            { "id": 109, "name": "TCR Eastern Europe Trophy", "type": "SERIES", "years": [2019, 2022, 2023, 2024, 2025] },
+                            { "id": 112, "name": "ADAC TCR Germany", "type": "SERIES", "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022] }
                         ]
                     },
                     { "id": 90, "name": "European Touring Car Championship", "type": "SERIES", "years": [1978, 1979, 1983, 1984, 1985, 1986, 1987, 2000, 2001] },
@@ -2739,7 +2883,11 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1997, 1998, 1999, 2000, 2001, 2002, 2003, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1997, 1998, 1999, 2000, 2001, 2002, 2003, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1991, 2002, 2003, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2023] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2012, 2013] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2021, 2023, 2024] }
                         ]
                     },
                     { "id": 88, "name": "Eurocup-3", "type": "SERIES", "years": [2024, 2025] },
@@ -2892,7 +3040,8 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024] },
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [1997, 1998, 1999, 2000, 2001, 2002, 2005, 2006, 2007, 2008, 2009] },
@@ -3035,7 +3184,8 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024] },
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
                     { "id": 88, "name": "Eurocup-3", "type": "SERIES", "years": [2026] },
@@ -3203,7 +3353,9 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024, 2025, 2026] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024, 2025, 2026] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2014, 2024] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2025] }
                         ]
                     },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [1998, 1999, 2000, 2001, 2006, 2009] },
@@ -3242,7 +3394,9 @@
                             { "id": 42, "name": "TCR World Tour", "type": "SERIES", "years": [2023] },
                             { "id": 69, "name": "WTCR", "type": "SERIES", "years": [2018, 2019, 2020, 2021, 2022] },
                             { "id": 70, "name": "TCR International Series", "type": "SERIES", "years": [2017] },
-                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2018, 2019, 2023, 2026] }
+                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2018, 2019, 2023, 2026] },
+                            { "id": 109, "name": "TCR Eastern Europe Trophy", "type": "SERIES", "years": [2019, 2020, 2021, 2022, 2023, 2026] },
+                            { "id": 117, "name": "TCR BeNeLux", "type": "SERIES", "years": [2019] }
                         ]
                     },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017] },
@@ -3334,7 +3488,9 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024, 2025, 2026] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024, 2025, 2026] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2014, 2024] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2025] }
                         ]
                     },
                     { "id": 88, "name": "Eurocup-3", "type": "SERIES", "years": [2026] },
@@ -3462,7 +3618,10 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2021, 2022, 2023, 2024, 2025, 2026] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1991, 2001, 2003, 2004, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2015, 2016, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2016, 2018, 2022, 2026] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
                     {
@@ -3487,7 +3646,9 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 69, "name": "WTCR", "type": "SERIES", "years": [2018, 2019] },
-                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2018, 2021] }
+                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2018, 2021] },
+                            { "id": 112, "name": "ADAC TCR Germany", "type": "SERIES", "years": [2016, 2017, 2018, 2019, 2021] },
+                            { "id": 117, "name": "TCR BeNeLux", "type": "SERIES", "years": [2016, 2017, 2018] }
                         ]
                     },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [2007, 2008] },
@@ -3543,7 +3704,10 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2021, 2022, 2023, 2024, 2025, 2026] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1991, 2001, 2003, 2004, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2015, 2016, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2016, 2018, 2022, 2026] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
                     { "id": 88, "name": "Eurocup-3", "type": "SERIES", "years": [2023, 2024] },
@@ -3724,6 +3888,21 @@
                 ]
             },
             {
+                "id": 2,
+                "name": "GT",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2023, 2024, 2025, 2026] }
+                        ]
+                    }
+                ]
+            },
+            {
                 "id": 4,
                 "name": "Touring Car",
                 "type": "CLASS",
@@ -3733,7 +3912,8 @@
                         "name": "TCR",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 70, "name": "TCR International Series", "type": "SERIES", "years": [2015, 2016] }
+                            { "id": 70, "name": "TCR International Series", "type": "SERIES", "years": [2015, 2016] },
+                            { "id": 107, "name": "TCR Asia Series", "type": "SERIES", "years": [2015] }
                         ]
                     }
                 ]
@@ -3757,6 +3937,14 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 34, "name": "W Series", "type": "SERIES", "years": [2022] }
+                        ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2023, 2024, 2025, 2026] }
                         ]
                     }
                 ]
@@ -3877,7 +4065,8 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2014, 2015, 2016] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2014, 2015, 2016] },
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2021, 2023, 2024, 2025, 2026] }
                         ]
                     },
                     { "id": 91, "name": "Trans-Am Series", "type": "SERIES", "years": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
@@ -3997,7 +4186,8 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2014, 2015, 2016] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2014, 2015, 2016] },
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2021, 2023, 2024, 2025, 2026] }
                         ]
                     },
                     { "id": 68, "name": "Indy NXT", "type": "SERIES", "years": [2019] }
@@ -4113,7 +4303,8 @@
                         "name": "TCR",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 42, "name": "TCR World Tour", "type": "SERIES", "years": [2025] }
+                            { "id": 42, "name": "TCR World Tour", "type": "SERIES", "years": [2025] },
+                            { "id": 111, "name": "TCR Mexico", "type": "SERIES", "years": [2024, 2025, 2026] }
                         ]
                     },
                     { "id": 91, "name": "Trans-Am Series", "type": "SERIES", "years": [1978, 1979, 1991] }
@@ -4335,6 +4526,14 @@
                         "subcategories": [
                             { "id": 17, "name": "LMGT3", "type": "CLASS", "years": [2024, 2025] }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 106, "name": "Porsche Carrera Cup Middle East", "type": "SERIES", "years": [2012, 2013, 2014, 2015, 2024, 2025] }
+                        ]
                     }
                 ]
             },
@@ -4408,6 +4607,14 @@
                         "subcategories": [
                             { "id": 9, "name": "FIA Formula 2", "type": "SERIES", "years": [2024, 2025, 2026] }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 106, "name": "Porsche Carrera Cup Middle East", "type": "SERIES", "years": [2012, 2013, 2014, 2015, 2024, 2025] }
+                        ]
                     }
                 ]
             }
@@ -4476,7 +4683,8 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2009, 2011, 2013] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2009, 2011, 2013] },
+                            { "id": 106, "name": "Porsche Carrera Cup Middle East", "type": "SERIES", "years": [2010, 2011, 2012, 2014, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
                     {
@@ -4502,7 +4710,15 @@
                 "name": "Touring Car",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [2010, 2011, 2012] }
+                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [2010, 2011, 2012] },
+                    {
+                        "id": 41,
+                        "name": "TCR",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 115, "name": "TCR Middle East", "type": "SERIES", "years": [2017, 2018, 2019] }
+                        ]
+                    }
                 ]
             },
             {
@@ -4566,7 +4782,8 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2009, 2011, 2013] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2009, 2011, 2013] },
+                            { "id": 106, "name": "Porsche Carrera Cup Middle East", "type": "SERIES", "years": [2010, 2011, 2012, 2014, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
                     {
@@ -4736,7 +4953,11 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2022, 2024, 2025] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2022, 2024, 2025] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1992, 2022, 2024, 2025, 2026] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2014, 2016] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2024, 2026] }
                         ]
                     },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [2004, 2005] },
@@ -4874,7 +5095,11 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2022, 2024, 2025] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2022, 2024, 2025] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1992, 2022, 2024, 2025, 2026] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2014, 2016] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2024, 2026] }
                         ]
                     },
                     { "id": 88, "name": "Eurocup-3", "type": "SERIES", "years": [2026] },
@@ -4982,6 +5207,15 @@
                         "subcategories": [
                             { "id": 28, "name": "LMGTE", "type": "CLASS", "years": [2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023] }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2026] },
+                            { "id": 103, "name": "Porsche Carrera Cup Japan", "type": "SERIES", "years": [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
                     }
                 ]
             },
@@ -5001,6 +5235,14 @@
                 "name": "Touring Car",
                 "type": "CLASS",
                 "subcategories": [
+                    {
+                        "id": 41,
+                        "name": "TCR",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 114, "name": "TCR Japan", "type": "SERIES", "years": [2019, 2020, 2021, 2022, 2023] }
+                        ]
+                    },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [1987] }
                 ]
             },
@@ -5052,7 +5294,16 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 14, "name": "Super Formula", "type": "SERIES", "years": [1973, 1975, 1976, 1977, 1978, 1979, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
-                    { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023] }
+                    { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2026] },
+                            { "id": 103, "name": "Porsche Carrera Cup Japan", "type": "SERIES", "years": [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    }
                 ]
             },
             {
@@ -5349,6 +5600,14 @@
                             { "id": 54, "name": "GTLM", "type": "CLASS", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021] }
                         ]
                     },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [1997] },
                     { "id": 91, "name": "Trans-Am Series", "type": "SERIES", "years": [1966, 1967, 1968, 1999, 2000, 2001, 2011, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                 ]
@@ -5448,7 +5707,15 @@
                         ]
                     },
                     { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
-                    { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2014, 2015, 2016, 2017] }
+                    { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2014, 2015, 2016, 2017] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    }
                 ]
             },
             {
@@ -5570,6 +5837,14 @@
                             { "id": 54, "name": "GTLM", "type": "CLASS", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2021] }
                         ]
                     },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2022, 2023, 2026] }
+                        ]
+                    },
                     { "id": 91, "name": "Trans-Am Series", "type": "SERIES", "years": [1987, 1988, 1989, 1992, 1993, 1996, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005] }
                 ]
             },
@@ -5619,6 +5894,14 @@
                 "subcategories": [
                     { "id": 12, "name": "Formula E", "type": "SERIES", "years": [2015, 2016] },
                     { "id": 22, "name": "IndyCar Series", "type": "SERIES", "years": [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2022, 2023, 2026] }
+                        ]
+                    },
                     { "id": 68, "name": "Indy NXT", "type": "SERIES", "years": [2009, 2010, 2011, 2012, 2013, 2014, 2015] }
                 ]
             },
@@ -5725,6 +6008,14 @@
                             { "id": 54, "name": "GTLM", "type": "CLASS", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021] }
                         ]
                     },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2022, 2023] }
+                        ]
+                    },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [1997, 1998] },
                     { "id": 91, "name": "Trans-Am Series", "type": "SERIES", "years": [1969, 1970, 1971, 1972, 1979, 1980, 1981, 1982, 2000, 2001, 2004, 2019, 2021, 2022, 2025] }
                 ]
@@ -5809,6 +6100,14 @@
                     { "id": 22, "name": "IndyCar Series", "type": "SERIES", "years": [2019, 2021, 2022, 2023, 2024, 2025, 2026] },
                     { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2006] },
                     { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2014, 2015, 2016, 2017] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2022, 2023] }
+                        ]
+                    },
                     { "id": 68, "name": "Indy NXT", "type": "SERIES", "years": [2015, 2016, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
                 ]
             },
@@ -6029,6 +6328,14 @@
                             { "id": 54, "name": "GTLM", "type": "CLASS", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2021] }
                         ]
                     },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [1999] },
                     { "id": 91, "name": "Trans-Am Series", "type": "SERIES", "years": [1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1984, 1985, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2009, 2012, 2013, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
                 ]
@@ -6106,6 +6413,14 @@
                     { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2019, 2021, 2022, 2023, 2024, 2025, 2026] },
                     { "id": 22, "name": "IndyCar Series", "type": "SERIES", "years": [2005, 2006, 2007, 2008, 2009, 2010, 2016, 2017] },
                     { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2014, 2015, 2016, 2017] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    },
                     { "id": 68, "name": "Indy NXT", "type": "SERIES", "years": [2005, 2006, 2007, 2008, 2009, 2010, 2016, 2017] }
                 ]
             },
@@ -6370,6 +6685,14 @@
                             { "id": 54, "name": "GTLM", "type": "CLASS", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021] }
                         ]
                     },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    },
                     { "id": 91, "name": "Trans-Am Series", "type": "SERIES", "years": [1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                 ]
             },
@@ -6445,6 +6768,14 @@
                     { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
                     { "id": 22, "name": "IndyCar Series", "type": "SERIES", "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
                     { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2014, 2015, 2016, 2017] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    },
                     { "id": 68, "name": "Indy NXT", "type": "SERIES", "years": [2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
                 ]
             },
@@ -6516,6 +6847,14 @@
                             { "id": 54, "name": "GTLM", "type": "CLASS", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021] }
                         ]
                     },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2021] }
+                        ]
+                    },
                     { "id": 91, "name": "Trans-Am Series", "type": "SERIES", "years": [1966, 2002, 2009, 2010, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                 ]
             },
@@ -6567,7 +6906,15 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2014, 2015, 2016, 2017] }
+                    { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2014, 2015, 2016, 2017] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2021] }
+                        ]
+                    }
                 ]
             },
             {
@@ -6694,7 +7041,8 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2000, 2001, 2002, 2003, 2004, 2005, 2006] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2000, 2001, 2002, 2003, 2004, 2005, 2006] },
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
                     { "id": 91, "name": "Trans-Am Series", "type": "SERIES", "years": [2017, 2018, 2019, 2020, 2023, 2026] }
@@ -6781,7 +7129,8 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2000, 2001, 2002, 2003, 2004, 2005, 2006] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2000, 2001, 2002, 2003, 2004, 2005, 2006] },
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
                     { "id": 68, "name": "Indy NXT", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
@@ -6880,6 +7229,14 @@
                             { "id": 54, "name": "GTLM", "type": "CLASS", "years": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021] }
                         ]
                     },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2021, 2022, 2024, 2025, 2026] }
+                        ]
+                    },
                     { "id": 91, "name": "Trans-Am Series", "type": "SERIES", "years": [1972, 1973, 1977, 1982, 1984, 1986, 1987, 1988, 1989, 1990, 1993, 1994, 1995, 1999, 2002, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                 ]
             },
@@ -6955,7 +7312,15 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 19, "name": "LMP2", "type": "CLASS", "years": [2014, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
-                    { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2012, 2014, 2015, 2016, 2017] }
+                    { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2012, 2014, 2015, 2016, 2017] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2021, 2022, 2024, 2025, 2026] }
+                        ]
+                    }
                 ]
             },
             {
@@ -9433,7 +9798,8 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 69, "name": "WTCR", "type": "SERIES", "years": [2021] },
-                            { "id": 70, "name": "TCR International Series", "type": "SERIES", "years": [2016] }
+                            { "id": 70, "name": "TCR International Series", "type": "SERIES", "years": [2016] },
+                            { "id": 110, "name": "TCR Spain", "type": "SERIES", "years": [2023, 2024] }
                         ]
                     },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [2008] },
@@ -9641,7 +10007,12 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2009, 2011, 2013] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2009, 2011, 2013] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2011] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2011] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2019, 2020] },
+                            { "id": 105, "name": "Porsche Carrera Cup Scandinavia", "type": "SERIES", "years": [2011, 2018] }
                         ]
                     },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [1997] },
@@ -9677,7 +10048,8 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 69, "name": "WTCR", "type": "SERIES", "years": [2018, 2019, 2020, 2021] },
-                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2021, 2022] }
+                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2021, 2022] },
+                            { "id": 112, "name": "ADAC TCR Germany", "type": "SERIES", "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022] }
                         ]
                     },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [1987, 2015, 2016, 2017] },
@@ -9762,7 +10134,12 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2009, 2011, 2013] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2009, 2011, 2013] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2011] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2011] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2019, 2020] },
+                            { "id": 105, "name": "Porsche Carrera Cup Scandinavia", "type": "SERIES", "years": [2011, 2018] }
                         ]
                     },
                     { "id": 92, "name": "Audi Sport TT Cup", "type": "SERIES", "years": [2015, 2016, 2017] },
@@ -9965,7 +10342,8 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 67, "name": "Porsche Cup Brasil", "type": "SERIES", "years": [2012, 2013, 2025, 2026] }
+                            { "id": 67, "name": "Porsche Cup Brasil", "type": "SERIES", "years": [2012, 2013, 2025, 2026] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2021, 2024] }
                         ]
                     },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [2009] },
@@ -10089,7 +10467,8 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 67, "name": "Porsche Cup Brasil", "type": "SERIES", "years": [2012, 2013, 2025, 2026] }
+                            { "id": 67, "name": "Porsche Cup Brasil", "type": "SERIES", "years": [2012, 2013, 2025, 2026] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2021, 2024] }
                         ]
                     },
                     { "id": 88, "name": "Eurocup-3", "type": "SERIES", "years": [2024, 2025, 2026] },
@@ -10391,6 +10770,15 @@
                             },
                             { "id": 15, "name": "Super GT", "type": "SERIES", "years": [1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2025] },
+                            { "id": 103, "name": "Porsche Carrera Cup Japan", "type": "SERIES", "years": [2001, 2004, 2012, 2019] }
+                        ]
                     }
                 ]
             },
@@ -10407,6 +10795,14 @@
                 "name": "Touring Car",
                 "type": "CLASS",
                 "subcategories": [
+                    {
+                        "id": 41,
+                        "name": "TCR",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 114, "name": "TCR Japan", "type": "SERIES", "years": [2020, 2021, 2022, 2023, 2024] }
+                        ]
+                    },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [2015, 2016, 2017] }
                 ]
             },
@@ -10432,7 +10828,16 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 14, "name": "Super Formula", "type": "SERIES", "years": [1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
-                    { "id": 22, "name": "IndyCar Series", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011] }
+                    { "id": 22, "name": "IndyCar Series", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2025] },
+                            { "id": 103, "name": "Porsche Carrera Cup Japan", "type": "SERIES", "years": [2001, 2004, 2012, 2019] }
+                        ]
+                    }
                 ]
             },
             {
@@ -10519,6 +10924,14 @@
                             },
                             { "id": 15, "name": "Super GT", "type": "SERIES", "years": [1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 103, "name": "Porsche Carrera Cup Japan", "type": "SERIES", "years": [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
                     }
                 ]
             },
@@ -10534,7 +10947,16 @@
                 "id": 4,
                 "name": "Touring Car",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 41,
+                        "name": "TCR",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 114, "name": "TCR Japan", "type": "SERIES", "years": [2019, 2020, 2021, 2022, 2023] }
+                        ]
+                    }
+                ]
             },
             {
                 "id": 6,
@@ -10555,7 +10977,15 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 14, "name": "Super Formula", "type": "SERIES", "years": [1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                    { "id": 14, "name": "Super Formula", "type": "SERIES", "years": [1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 103, "name": "Porsche Carrera Cup Japan", "type": "SERIES", "years": [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    }
                 ]
             },
             {
@@ -10610,6 +11040,14 @@
                         "subcategories": [
                             { "id": 15, "name": "Super GT", "type": "SERIES", "years": [1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002] }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 103, "name": "Porsche Carrera Cup Japan", "type": "SERIES", "years": [2004] }
+                        ]
                     }
                 ]
             },
@@ -10640,7 +11078,15 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 14, "name": "Super Formula", "type": "SERIES", "years": [1977, 1978, 1979, 1980, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005] }
+                    { "id": 14, "name": "Super Formula", "type": "SERIES", "years": [1977, 1978, 1979, 1980, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 103, "name": "Porsche Carrera Cup Japan", "type": "SERIES", "years": [2004] }
+                        ]
+                    }
                 ]
             },
             {
@@ -10710,7 +11156,16 @@
                 "id": 4,
                 "name": "Touring Car",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 41,
+                        "name": "TCR",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 114, "name": "TCR Japan", "type": "SERIES", "years": [2019, 2020, 2021] }
+                        ]
+                    }
+                ]
             },
             {
                 "id": 6,
@@ -10804,6 +11259,14 @@
                             },
                             { "id": 15, "name": "Super GT", "type": "SERIES", "years": [1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 103, "name": "Porsche Carrera Cup Japan", "type": "SERIES", "years": [2001, 2002, 2003, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
                     }
                 ]
             },
@@ -10820,6 +11283,14 @@
                 "name": "Touring Car",
                 "type": "CLASS",
                 "subcategories": [
+                    {
+                        "id": 41,
+                        "name": "TCR",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 114, "name": "TCR Japan", "type": "SERIES", "years": [2019, 2020, 2022, 2023] }
+                        ]
+                    },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [2008, 2009, 2010] }
                 ]
             },
@@ -10837,7 +11308,15 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 14, "name": "Super Formula", "type": "SERIES", "years": [2007, 2008, 2015, 2016, 2017, 2018, 2019, 2020] }
+                    { "id": 14, "name": "Super Formula", "type": "SERIES", "years": [2007, 2008, 2015, 2016, 2017, 2018, 2019, 2020] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 103, "name": "Porsche Carrera Cup Japan", "type": "SERIES", "years": [2001, 2002, 2003, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    }
                 ]
             },
             {
@@ -12022,7 +12501,9 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2008, 2010, 2012, 2014, 2016, 2018, 2019] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2008, 2010, 2012, 2014, 2016, 2018, 2019] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2021, 2022, 2023, 2026] }
                         ]
                     },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [1997, 1998, 1999, 2004] },
@@ -12047,7 +12528,9 @@
                         "name": "TCR",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2019, 2025] }
+                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2019, 2025] },
+                            { "id": 112, "name": "ADAC TCR Germany", "type": "SERIES", "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022] },
+                            { "id": 117, "name": "TCR BeNeLux", "type": "SERIES", "years": [2019] }
                         ]
                     },
                     { "id": 90, "name": "European Touring Car Championship", "type": "SERIES", "years": [1986, 2004] },
@@ -12092,7 +12575,9 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2008, 2010, 2012, 2014, 2016, 2018, 2019] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2008, 2010, 2012, 2014, 2016, 2018, 2019] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2021, 2022, 2023, 2026] }
                         ]
                     },
                     { "id": 92, "name": "Audi Sport TT Cup", "type": "SERIES", "years": [2015, 2016, 2017] },
@@ -12207,6 +12692,14 @@
                             { "id": 75, "name": "ADAC GT Masters", "type": "SERIES", "years": [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2024] }
                         ]
                     },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1997, 1999, 2000, 2001, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2020, 2021, 2024] }
+                        ]
+                    },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [1998, 1999, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009] },
                     {
                         "id": 93,
@@ -12231,7 +12724,9 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 70, "name": "TCR International Series", "type": "SERIES", "years": [2016, 2017] },
-                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2019] }
+                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2019] },
+                            { "id": 109, "name": "TCR Eastern Europe Trophy", "type": "SERIES", "years": [2023] },
+                            { "id": 112, "name": "ADAC TCR Germany", "type": "SERIES", "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022] }
                         ]
                     },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [2005, 2006, 2007, 2008, 2009, 2010, 2011] },
@@ -12253,6 +12748,14 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 5, "name": "NASCAR", "type": "CLASS", "years": [] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1997, 1999, 2000, 2001, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2020, 2021, 2024] }
+                        ]
+                    },
                     { "id": 92, "name": "Audi Sport TT Cup", "type": "SERIES", "years": [2015] },
                     {
                         "id": 93,
@@ -12347,7 +12850,8 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1990, 1991, 1992, 1994, 1995, 1996, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2025, 2026] }
                         ]
                     }
                 ]
@@ -12396,7 +12900,8 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1990, 1991, 1992, 1994, 1995, 1996, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2025, 2026] }
                         ]
                     },
                     { "id": 92, "name": "Audi Sport TT Cup", "type": "SERIES", "years": [2015, 2016, 2017] }
@@ -12479,6 +12984,14 @@
                             { "id": 75, "name": "ADAC GT Masters", "type": "SERIES", "years": [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2020, 2021, 2022, 2025, 2026] }
                         ]
                     },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2020, 2022, 2023, 2026] }
+                        ]
+                    },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [2000] }
                 ]
             },
@@ -12487,7 +13000,15 @@
                 "name": "Touring Car",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 21, "name": "DTM", "type": "SERIES", "years": [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                    { "id": 21, "name": "DTM", "type": "SERIES", "years": [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                    {
+                        "id": 41,
+                        "name": "TCR",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 112, "name": "ADAC TCR Germany", "type": "SERIES", "years": [2020, 2021, 2022] }
+                        ]
+                    }
                 ]
             },
             {
@@ -12501,7 +13022,15 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2005] }
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2005] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2020, 2022, 2023, 2026] }
+                        ]
+                    }
                 ]
             },
             {
@@ -12578,6 +13107,14 @@
                             { "id": 21, "name": "DTM", "type": "SERIES", "years": [2000, 2001, 2002, 2023, 2024, 2025, 2026] },
                             { "id": 75, "name": "ADAC GT Masters", "type": "SERIES", "years": [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023] }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1999, 2000, 2001, 2002, 2014, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025] }
+                        ]
                     }
                 ]
             },
@@ -12586,7 +13123,15 @@
                 "name": "Touring Car",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 21, "name": "DTM", "type": "SERIES", "years": [2000, 2001, 2002, 2023, 2024, 2025, 2026] }
+                    { "id": 21, "name": "DTM", "type": "SERIES", "years": [2000, 2001, 2002, 2023, 2024, 2025, 2026] },
+                    {
+                        "id": 41,
+                        "name": "TCR",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 112, "name": "ADAC TCR Germany", "type": "SERIES", "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022] }
+                        ]
+                    }
                 ]
             },
             {
@@ -12595,6 +13140,21 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 64, "name": "MotoGP", "type": "SERIES", "years": [1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
+                ]
+            },
+            {
+                "id": 40,
+                "name": "Spec Series",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1999, 2000, 2001, 2002, 2014, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025] }
+                        ]
+                    }
                 ]
             },
             {
@@ -12691,6 +13251,15 @@
                             { "id": 75, "name": "ADAC GT Masters", "type": "SERIES", "years": [2007, 2011] }
                         ]
                     },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2002] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2013, 2014, 2015, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [1999, 2000, 2001, 2007, 2008, 2009] }
                 ]
             },
@@ -12707,7 +13276,8 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 69, "name": "WTCR", "type": "SERIES", "years": [2020] },
-                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2020, 2024] }
+                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2020, 2024] },
+                            { "id": 117, "name": "TCR BeNeLux", "type": "SERIES", "years": [2016, 2017] }
                         ]
                     },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [2010, 2011] },
@@ -12748,6 +13318,15 @@
                         "subcategories": [
                             { "id": 34, "name": "W Series", "type": "SERIES", "years": [2019] },
                             { "id": 85, "name": "FIA European Formula 3 Championship (1975–1984)", "type": "SERIES", "years": [1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984] }
+                        ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2002] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2013, 2014, 2015, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     }
                 ]
@@ -12848,6 +13427,14 @@
                         ]
                     },
                     { "id": 62, "name": "LMGT1", "type": "CLASS", "years": [2006] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2017, 2018, 2019, 2020, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [1997, 1998, 1999, 2000, 2002, 2003, 2004] },
                     {
                         "id": 93,
@@ -12965,6 +13552,14 @@
                     },
                     { "id": 56, "name": "Formula Le Mans", "type": "CLASS", "years": [2012] },
                     {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2017, 2018, 2019, 2020, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    },
+                    {
                         "id": 93,
                         "name": "Ferrari Challenge",
                         "type": "CLASS",
@@ -13073,6 +13668,15 @@
                             { "id": 21, "name": "DTM", "type": "SERIES", "years": [2003, 2004, 2010] }
                         ]
                     },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2003, 2004] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2007, 2008, 2009, 2010] }
+                        ]
+                    },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [2006, 2007, 2008, 2009] }
                 ]
             },
@@ -13106,6 +13710,15 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 51, "name": "Italian F4 Championship", "type": "SERIES", "years": [2014, 2015, 2016, 2017, 2018] }
+                        ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2003, 2004] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2007, 2008, 2009, 2010] }
                         ]
                     }
                 ]
@@ -13187,6 +13800,15 @@
                             { "id": 21, "name": "DTM", "type": "SERIES", "years": [2004, 2005] }
                         ]
                     },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1992, 2004] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2010] }
+                        ]
+                    },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008] },
                     {
                         "id": 93,
@@ -13209,7 +13831,8 @@
                         "name": "TCR",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2024] }
+                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2024] },
+                            { "id": 109, "name": "TCR Eastern Europe Trophy", "type": "SERIES", "years": [2019, 2020, 2021, 2023, 2024, 2025] }
                         ]
                     },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [1987, 2006, 2007, 2008, 2009, 2010, 2011] },
@@ -13240,6 +13863,15 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2006, 2007] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1992, 2004] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2010] }
+                        ]
+                    },
                     {
                         "id": 93,
                         "name": "Ferrari Challenge",
@@ -13324,7 +13956,8 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2007, 2008, 2009, 2011] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2007, 2008, 2009, 2011] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2005] }
                         ]
                     },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [2005] },
@@ -13419,7 +14052,8 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2007, 2008, 2009, 2011] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2007, 2008, 2009, 2011] },
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2005] }
                         ]
                     },
                     {
@@ -13491,6 +14125,16 @@
                         "subcategories": [
                             { "id": 21, "name": "DTM", "type": "SERIES", "years": [2006, 2008] }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2000, 2006] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [1987, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2002, 2003, 2004, 2005, 2011, 2013, 2015, 2016] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2016] }
+                        ]
                     }
                 ]
             },
@@ -13515,6 +14159,23 @@
                 "subcategories": [
                     { "id": 64, "name": "MotoGP", "type": "SERIES", "years": [1969, 1970, 1976, 1979, 1983, 1985, 1987, 1989, 1990, 1991, 1994, 1995, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
                     { "id": 94, "name": "FIM Endurance World Championship", "type": "SERIES", "years": [1981, 1983, 1986, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                ]
+            },
+            {
+                "id": 40,
+                "name": "Spec Series",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2000, 2006] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [1987, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2002, 2003, 2004, 2005, 2011, 2013, 2015, 2016] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2016] }
+                        ]
+                    }
                 ]
             },
             {
@@ -13614,6 +14275,15 @@
                         ]
                     },
                     {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2010] },
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    },
+                    {
                         "id": 93,
                         "name": "Ferrari Challenge",
                         "type": "CLASS",
@@ -13685,6 +14355,15 @@
                         ]
                     },
                     { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2005, 2007, 2008, 2009] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2010] },
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    },
                     {
                         "id": 93,
                         "name": "Ferrari Challenge",
@@ -13780,6 +14459,14 @@
                             { "id": 21, "name": "DTM", "type": "SERIES", "years": [2019, 2020, 2021] },
                             { "id": 75, "name": "ADAC GT Masters", "type": "SERIES", "years": [2008, 2009, 2010, 2011] }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2013, 2015, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
                     }
                 ]
             },
@@ -13794,7 +14481,8 @@
                         "name": "TCR",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2018] }
+                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2018] },
+                            { "id": 117, "name": "TCR BeNeLux", "type": "SERIES", "years": [2016, 2017, 2018] }
                         ]
                     }
                 ]
@@ -13825,6 +14513,14 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 34, "name": "W Series", "type": "SERIES", "years": [2019] }
+                        ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2013, 2015, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
                     { "id": 88, "name": "Eurocup-3", "type": "SERIES", "years": [2025] }
@@ -14109,6 +14805,16 @@
                         ]
                     },
                     {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1999] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2019, 2025] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    },
+                    {
                         "id": 93,
                         "name": "Ferrari Challenge",
                         "type": "CLASS",
@@ -14180,6 +14886,16 @@
                             { "id": 86, "name": "Euroformula Open Championship", "type": "SERIES", "years": [2026] }
                         ],
                         "years": []
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1999] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2019, 2025] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
                     },
                     {
                         "id": 93,
@@ -14295,7 +15011,10 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2022] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2022] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [1987, 1988, 1989, 1990, 1993, 1994, 1995, 1996, 1997, 1998, 2009, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2014, 2018] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2016, 2018] }
                         ]
                     },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [2006, 2009] },
@@ -14333,7 +15052,9 @@
                         "subcategories": [
                             { "id": 42, "name": "TCR World Tour", "type": "SERIES", "years": [2026] },
                             { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2018, 2020, 2021, 2022, 2023, 2026] },
-                            { "id": 74, "name": "TCR Italy", "type": "SERIES", "years": [2018] }
+                            { "id": 74, "name": "TCR Italy", "type": "SERIES", "years": [2018] },
+                            { "id": 110, "name": "TCR Spain", "type": "SERIES", "years": [2026] },
+                            { "id": 117, "name": "TCR BeNeLux", "type": "SERIES", "years": [2018] }
                         ]
                     },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [2014, 2015, 2016] },
@@ -14436,7 +15157,10 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2022] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [2022] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [1987, 1988, 1989, 1990, 1993, 1994, 1995, 1996, 1997, 1998, 2009, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2014, 2018] },
+                            { "id": 104, "name": "Porsche Carrera Cup Benelux", "type": "SERIES", "years": [2016, 2018] }
                         ]
                     },
                     { "id": 88, "name": "Eurocup-3", "type": "SERIES", "years": [2024, 2025, 2026] },
@@ -14561,6 +15285,15 @@
                         ]
                     },
                     { "id": 62, "name": "LMGT1", "type": "CLASS", "years": [2007] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2010] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2008, 2022, 2025] }
+                        ]
+                    },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [2000, 2004] },
                     { "id": 82, "name": "GT Winter Series", "type": "SERIES", "years": [2023, 2024, 2025, 2026] },
                     {
@@ -14597,7 +15330,8 @@
                         "subcategories": [
                             { "id": 42, "name": "TCR World Tour", "type": "SERIES", "years": [2025, 2026] },
                             { "id": 70, "name": "TCR International Series", "type": "SERIES", "years": [2015] },
-                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2024] }
+                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2024] },
+                            { "id": 110, "name": "TCR Spain", "type": "SERIES", "years": [2021, 2024, 2025, 2026] }
                         ]
                     },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012] },
@@ -14672,6 +15406,15 @@
                         "subcategories": [
                             { "id": 84, "name": "FIA Formula 3 European Championship", "type": "SERIES", "years": [2012] },
                             { "id": 86, "name": "Euroformula Open Championship", "type": "SERIES", "years": [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2011] }
+                        ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2010] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2008, 2022, 2025] }
                         ]
                     },
                     { "id": 88, "name": "Eurocup-3", "type": "SERIES", "years": [2023] },
@@ -14771,7 +15514,16 @@
                 "id": 4,
                 "name": "Touring Car",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 41,
+                        "name": "TCR",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 110, "name": "TCR Spain", "type": "SERIES", "years": [2022, 2023, 2024, 2025] }
+                        ]
+                    }
+                ]
             },
             {
                 "id": 6,
@@ -15022,6 +15774,16 @@
                             { "id": 21, "name": "DTM", "type": "SERIES", "years": [2007, 2008] }
                         ]
                     },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2008] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2013, 2024] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [1997, 2006] },
                     {
                         "id": 93,
@@ -15140,6 +15902,16 @@
                         ]
                     },
                     {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2008] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [2013, 2024] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    },
+                    {
                         "id": 93,
                         "name": "Ferrari Challenge",
                         "type": "CLASS",
@@ -15231,7 +16003,9 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 2000, 2003, 2004, 2005, 2006, 2007, 2008] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 2000, 2003, 2004, 2005, 2006, 2007, 2008] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [1991, 1992, 1993, 1994, 1995, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2012, 2013, 2014, 2015, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2026] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2013] }
                         ]
                     },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [2000, 2001, 2002, 2003, 2004, 2005] },
@@ -15292,7 +16066,9 @@
                         "name": "Porsche Cup",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 2000, 2003, 2004, 2005, 2006, 2007, 2008] }
+                            { "id": 66, "name": "Porsche Mobil 1 Supercup", "type": "SERIES", "years": [1993, 1994, 1995, 1996, 1997, 2000, 2003, 2004, 2005, 2006, 2007, 2008] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [1991, 1992, 1993, 1994, 1995, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2012, 2013, 2014, 2015, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2026] },
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2013] }
                         ]
                     },
                     {
@@ -15419,6 +16195,14 @@
                             }
                         ]
                     },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2014, 2019, 2022] }
+                        ]
+                    },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [2007, 2008] },
                     {
                         "id": 93,
@@ -15465,6 +16249,14 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 85, "name": "FIA European Formula 3 Championship (1975–1984)", "type": "SERIES", "years": [1982, 1983, 1984] }
+                        ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2014, 2019, 2022] }
                         ]
                     },
                     {
@@ -15673,7 +16465,8 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 69, "name": "WTCR", "type": "SERIES", "years": [2018, 2019, 2020] },
-                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2021] }
+                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2021] },
+                            { "id": 109, "name": "TCR Eastern Europe Trophy", "type": "SERIES", "years": [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [2012, 2013, 2014, 2015, 2016] }
@@ -15827,6 +16620,14 @@
                 "name": "GT",
                 "type": "CLASS",
                 "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 105, "name": "Porsche Carrera Cup Scandinavia", "type": "SERIES", "years": [2005, 2006, 2007, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [2001, 2002, 2003] }
                 ]
             },
@@ -15835,6 +16636,14 @@
                 "name": "Touring Car",
                 "type": "CLASS",
                 "subcategories": [
+                    {
+                        "id": 41,
+                        "name": "TCR",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 116, "name": "TCR Scandinavia", "type": "SERIES", "years": [2017, 2018, 2019, 2021, 2022] }
+                        ]
+                    },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [2007] },
                     { "id": 90, "name": "European Touring Car Championship", "type": "SERIES", "years": [1985, 1986, 1987, 2002, 2003] }
                 ]
@@ -15860,6 +16669,14 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 85, "name": "FIA European Formula 3 Championship (1975–1984)", "type": "SERIES", "years": [1975] }
+                        ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 105, "name": "Porsche Carrera Cup Scandinavia", "type": "SERIES", "years": [2005, 2006, 2007, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     }
                 ]
@@ -15987,6 +16804,15 @@
                             { "id": 21, "name": "DTM", "type": "SERIES", "years": [2008] }
                         ]
                     },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2009] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [1987, 1988, 1989, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2003, 2004, 2006, 2007, 2008, 2009, 2011, 2017, 2018, 2024, 2025, 2026] }
+                        ]
+                    },
                     { "id": 81, "name": "FIA GT Championship", "type": "SERIES", "years": [1998, 2006] }
                 ]
             },
@@ -16022,6 +16848,15 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 85, "name": "FIA European Formula 3 Championship (1975–1984)", "type": "SERIES", "years": [1978] }
+                        ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [2009] },
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [1987, 1988, 1989, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2003, 2004, 2006, 2007, 2008, 2009, 2011, 2017, 2018, 2024, 2025, 2026] }
                         ]
                     }
                 ]
@@ -16094,6 +16929,14 @@
                         "subcategories": [
                             { "id": 21, "name": "DTM", "type": "SERIES", "years": [1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995] }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1990, 1993, 1995, 1998] }
+                        ]
                     }
                 ]
             },
@@ -16130,6 +16973,14 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 85, "name": "FIA European Formula 3 Championship (1975–1984)", "type": "SERIES", "years": [1976] }
+                        ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1990, 1993, 1995, 1998] }
                         ]
                     }
                 ]
@@ -16199,6 +17050,14 @@
                         "subcategories": [
                             { "id": 21, "name": "DTM", "type": "SERIES", "years": [1991, 1992, 1993, 1994, 1995] }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1991, 1993, 1994, 1995] }
+                        ]
                     }
                 ]
             },
@@ -16214,7 +17073,16 @@
                 "id": 40,
                 "name": "Spec Series",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1991, 1993, 1994, 1995] }
+                        ]
+                    }
+                ]
             },
             {
                 "id": 60,
@@ -16325,6 +17193,14 @@
                         "subcategories": [
                             { "id": 21, "name": "DTM", "type": "SERIES", "years": [1985, 1987, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996] }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1990, 1992, 1993, 1994, 1995, 1996, 1997, 1998] }
+                        ]
                     }
                 ]
             },
@@ -16334,6 +17210,21 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 21, "name": "DTM", "type": "SERIES", "years": [1985, 1987, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996] }
+                ]
+            },
+            {
+                "id": 40,
+                "name": "Spec Series",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1990, 1992, 1993, 1994, 1995, 1996, 1997, 1998] }
+                        ]
+                    }
                 ]
             },
             {
@@ -16466,6 +17357,14 @@
                         ]
                     },
                     {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1993, 1999] }
+                        ]
+                    },
+                    {
                         "id": 93,
                         "name": "Ferrari Challenge",
                         "type": "CLASS",
@@ -16487,7 +17386,9 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 70, "name": "TCR International Series", "type": "SERIES", "years": [2015, 2016, 2017] },
-                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2024] }
+                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2024] },
+                            { "id": 109, "name": "TCR Eastern Europe Trophy", "type": "SERIES", "years": [2024, 2025, 2026] },
+                            { "id": 112, "name": "ADAC TCR Germany", "type": "SERIES", "years": [2022] }
                         ]
                     },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [2012, 2013, 2014] },
@@ -16508,6 +17409,14 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 33, "name": "Formula 4", "type": "CLASS", "years": [] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 96, "name": "Porsche Carrera Cup Germany", "type": "SERIES", "years": [1993, 1999] }
+                        ]
+                    },
                     {
                         "id": 93,
                         "name": "Ferrari Challenge",
@@ -17334,6 +18243,14 @@
                             }
                         ]
                     },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2022] }
+                        ]
+                    },
                     { "id": 91, "name": "Trans-Am Series", "type": "SERIES", "years": [1993, 1994, 2004, 2005, 2010] }
                 ]
             },
@@ -17353,6 +18270,14 @@
                 "subcategories": [
                     { "id": 5, "name": "NASCAR", "type": "CLASS", "years": [] },
                     { "id": 22, "name": "IndyCar Series", "type": "SERIES", "years": [2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 99, "name": "Porsche Carrera Cup North America", "type": "SERIES", "years": [2022] }
+                        ]
+                    },
                     { "id": 68, "name": "Indy NXT", "type": "SERIES", "years": [2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019] }
                 ]
             },
@@ -17609,6 +18534,14 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2003, 2004, 2006, 2007, 2008, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026] }
+                        ]
                     }
                 ]
             },
@@ -17628,7 +18561,15 @@
                     { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1994, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026] },
                     { "id": 22, "name": "IndyCar Series", "type": "SERIES", "years": [2008] },
                     { "id": 33, "name": "Formula 4", "type": "CLASS", "years": [] },
-                    { "id": 46, "name": "Formula 3", "type": "CLASS", "years": [] }
+                    { "id": 46, "name": "Formula 3", "type": "CLASS", "years": [] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2003, 2004, 2006, 2007, 2008, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    }
                 ]
             },
             {
@@ -18678,6 +19619,15 @@
                             { "id": 15, "name": "Super GT", "type": "SERIES", "years": [2002, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2025, 2027] },
                             { "id": 53, "name": "Intercontinental GT Challenge", "type": "SERIES", "years": [2016] }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2023, 2024, 2025, 2026] },
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2017] }
+                        ]
                     }
                 ]
             },
@@ -18700,7 +19650,8 @@
                         "type": "CLASS",
                         "subcategories": [
                             { "id": 69, "name": "WTCR", "type": "SERIES", "years": [2019] },
-                            { "id": 70, "name": "TCR International Series", "type": "SERIES", "years": [2015, 2016] }
+                            { "id": 70, "name": "TCR International Series", "type": "SERIES", "years": [2015, 2016] },
+                            { "id": 107, "name": "TCR Asia Series", "type": "SERIES", "years": [2015, 2016, 2017, 2018, 2019, 2024, 2025] }
                         ]
                     }
                 ]
@@ -18729,7 +19680,16 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2005, 2006, 2007, 2008] }
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2005, 2006, 2007, 2008] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2023, 2024, 2025, 2026] },
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2017] }
+                        ]
+                    }
                 ]
             },
             {
@@ -18800,6 +19760,14 @@
                             },
                             { "id": 15, "name": "Super GT", "type": "SERIES", "years": [2014, 2015, 2016, 2017, 2018, 2019] }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2015, 2016, 2023, 2024] }
+                        ]
                     }
                 ]
             },
@@ -18821,7 +19789,8 @@
                         "name": "TCR",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 70, "name": "TCR International Series", "type": "SERIES", "years": [2015, 2016, 2017] }
+                            { "id": 70, "name": "TCR International Series", "type": "SERIES", "years": [2015, 2016, 2017] },
+                            { "id": 107, "name": "TCR Asia Series", "type": "SERIES", "years": [2015, 2016, 2018, 2024] }
                         ]
                     },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [2015] }
@@ -18842,6 +19811,21 @@
                 "subcategories": [
                     { "id": 15, "name": "Super GT", "type": "SERIES", "years": [2014, 2015, 2016, 2017, 2018, 2019] },
                     { "id": 76, "name": "Asian Le Mans Series", "type": "SERIES", "years": [2016, 2017, 2018, 2019, 2020] }
+                ]
+            },
+            {
+                "id": 40,
+                "name": "Spec Series",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2015, 2016, 2023, 2024] }
+                        ]
+                    }
                 ]
             },
             {
@@ -18903,6 +19887,14 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2021] }
+                        ]
                     }
                 ]
             },
@@ -18916,7 +19908,9 @@
                         "name": "TCR",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 69, "name": "WTCR", "type": "SERIES", "years": [2018, 2019] }
+                            { "id": 69, "name": "WTCR", "type": "SERIES", "years": [2018, 2019] },
+                            { "id": 107, "name": "TCR Asia Series", "type": "SERIES", "years": [2025] },
+                            { "id": 108, "name": "TCR China Touring Car Championship", "type": "SERIES", "years": [2017, 2018, 2019, 2024, 2025, 2026] }
                         ]
                     },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [2017] }
@@ -18928,7 +19922,15 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 33, "name": "Formula 4", "type": "CLASS", "years": [] },
-                    { "id": 46, "name": "Formula 3", "type": "CLASS", "years": [] }
+                    { "id": 46, "name": "Formula 3", "type": "CLASS", "years": [] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2021] }
+                        ]
+                    }
                 ]
             }
         ],
@@ -18981,6 +19983,29 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2015, 2023] }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": 4,
+                "name": "Touring Car",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 41,
+                        "name": "TCR",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 107, "name": "TCR Asia Series", "type": "SERIES", "years": [2016, 2018] }
+                        ]
                     }
                 ]
             },
@@ -18988,7 +20013,16 @@
                 "id": 40,
                 "name": "Spec Series",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2015, 2023] }
+                        ]
+                    }
+                ]
             }
         ],
         "country": "KR",
@@ -19048,6 +20082,14 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2025] }
+                        ]
                     }
                 ]
             },
@@ -19063,7 +20105,16 @@
                 "id": 40,
                 "name": "Spec Series",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2025] }
+                        ]
+                    }
+                ]
             }
         ],
         "country": "ID",
@@ -19370,6 +20421,14 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 5, "name": "NASCAR", "type": "CLASS", "years": [] },
+                    {
+                        "id": 41,
+                        "name": "TCR",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 111, "name": "TCR Mexico", "type": "SERIES", "years": [2024, 2025, 2026] }
+                        ]
+                    },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [2005, 2006, 2008, 2009] }
                 ]
             },
@@ -19906,7 +20965,8 @@
                         "name": "TCR",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2020] }
+                            { "id": 71, "name": "TCR Europe", "type": "SERIES", "years": [2020] },
+                            { "id": 110, "name": "TCR Spain", "type": "SERIES", "years": [2021, 2022, 2024, 2026] }
                         ]
                     },
                     { "id": 89, "name": "World Touring Car Championship", "type": "SERIES", "years": [1987] },
@@ -20332,6 +21392,14 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2004, 2005, 2006, 2007, 2008, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2023, 2024, 2025, 2026] }
+                        ]
                     }
                 ]
             },
@@ -20362,7 +21430,15 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024, 2025, 2026] }
+                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024, 2025, 2026] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2004, 2005, 2006, 2007, 2008, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2023, 2024, 2025, 2026] }
+                        ]
+                    }
                 ]
             },
             {
@@ -20731,6 +21807,14 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2003, 2004, 2006, 2007, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026] }
+                        ]
                     }
                 ]
             },
@@ -20747,7 +21831,15 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2003, 2004, 2006, 2007, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    }
                 ]
             },
             {
@@ -20808,6 +21900,14 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2011, 2012] }
+                        ]
                     }
                 ]
             },
@@ -20825,7 +21925,15 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016] },
-                    { "id": 33, "name": "Formula 4", "type": "CLASS", "years": [] }
+                    { "id": 33, "name": "Formula 4", "type": "CLASS", "years": [] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2011, 2012] }
+                        ]
+                    }
                 ]
             },
             {
@@ -21110,6 +22218,14 @@
                             },
                             { "id": 53, "name": "Intercontinental GT Challenge", "type": "SERIES", "years": [2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024, 2025, 2026] }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
                     }
                 ]
             },
@@ -21142,7 +22258,15 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    }
                 ]
             },
             {
@@ -21258,6 +22382,14 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2005, 2006, 2007] }
+                        ]
                     }
                 ]
             },
@@ -21280,7 +22412,15 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008] }
+                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2005, 2006, 2007] }
+                        ]
+                    }
                 ]
             },
             {
@@ -21341,6 +22481,14 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2003, 2005, 2006, 2008, 2011, 2012, 2014, 2015, 2017, 2019] }
+                        ]
                     }
                 ]
             },
@@ -21374,7 +22522,15 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1976, 1977, 1990, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019] }
+                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1976, 1977, 1990, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2003, 2005, 2006, 2008, 2011, 2012, 2014, 2015, 2017, 2019] }
+                        ]
+                    }
                 ]
             },
             {
@@ -21484,6 +22640,14 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2003, 2004, 2005, 2007, 2008, 2025, 2026] }
+                        ]
                     }
                 ]
             },
@@ -21514,7 +22678,15 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1999, 2000, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2025, 2026] }
+                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1999, 2000, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2025, 2026] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2003, 2004, 2005, 2007, 2008, 2025, 2026] }
+                        ]
+                    }
                 ]
             },
             {
@@ -21575,6 +22747,14 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2011, 2012, 2013, 2014, 2015, 2019, 2021, 2022, 2023] }
+                        ]
                     }
                 ]
             },
@@ -21592,7 +22772,15 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
-                    { "id": 33, "name": "Formula 4", "type": "CLASS", "years": [] }
+                    { "id": 33, "name": "Formula 4", "type": "CLASS", "years": [] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2011, 2012, 2013, 2014, 2015, 2019, 2021, 2022, 2023] }
+                        ]
+                    }
                 ]
             },
             {
@@ -21746,6 +22934,14 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2014, 2015, 2016, 2017, 2018, 2021, 2022, 2023, 2024] }
+                        ]
                     }
                 ]
             },
@@ -21778,7 +22974,15 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1964, 1965, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
+                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1964, 1965, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2014, 2015, 2016, 2017, 2018, 2021, 2022, 2023, 2024] }
+                        ]
+                    }
                 ]
             },
             {
@@ -21924,6 +23128,15 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2016, 2018] },
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2003, 2004, 2005, 2013, 2014, 2016, 2018, 2024, 2025] }
+                        ]
                     }
                 ]
             },
@@ -21958,7 +23171,16 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1992, 1993, 1994, 1995, 1996, 1997, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2007, 2008, 2012, 2014, 2015, 2016, 2017, 2018, 2020, 2021, 2022, 2023, 2024, 2025, 2026] },
-                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2005, 2007, 2008] }
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2005, 2007, 2008] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 100, "name": "Porsche Carrera Cup Asia", "type": "SERIES", "years": [2016, 2018] },
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2003, 2004, 2005, 2013, 2014, 2016, 2018, 2024, 2025] }
+                        ]
+                    }
                 ]
             },
             {
@@ -22035,6 +23257,14 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2018] }
+                        ]
                     }
                 ]
             },
@@ -22065,7 +23295,15 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] }
+                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2018] }
+                        ]
+                    }
                 ]
             },
             {
@@ -22108,6 +23346,21 @@
                 ]
             },
             {
+                "id": 2,
+                "name": "GT",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2024] }
+                        ]
+                    }
+                ]
+            },
+            {
                 "id": 4,
                 "name": "Touring Car",
                 "type": "CLASS",
@@ -22121,7 +23374,15 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [2024, 2025, 2026] },
-                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2007, 2008, 2009] }
+                    { "id": 49, "name": "A1 Grand Prix", "type": "SERIES", "years": [2007, 2008, 2009] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2024] }
+                        ]
+                    }
                 ]
             },
             {
@@ -22206,6 +23467,14 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2018, 2019, 2021, 2022, 2023, 2025, 2026] }
+                        ]
                     }
                 ]
             },
@@ -22239,7 +23508,15 @@
                 "name": "Spec Series",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [2018, 2019, 2020, 2021, 2022, 2023, 2025, 2026] }
+                    { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [2018, 2019, 2020, 2021, 2022, 2023, 2025, 2026] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2018, 2019, 2021, 2022, 2023, 2025, 2026] }
+                        ]
+                    }
                 ]
             },
             {
@@ -22378,6 +23655,14 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2004, 2005, 2008, 2011, 2012, 2015] }
+                        ]
                     }
                 ]
             },
@@ -22401,7 +23686,15 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1973, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026] },
-                    { "id": 33, "name": "Formula 4", "type": "CLASS", "years": [] }
+                    { "id": 33, "name": "Formula 4", "type": "CLASS", "years": [] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2004, 2005, 2008, 2011, 2012, 2015] }
+                        ]
+                    }
                 ]
             },
             {
@@ -22462,6 +23755,14 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2003, 2004, 2007, 2013, 2022] }
+                        ]
                     }
                 ]
             },
@@ -22487,7 +23788,15 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 11, "name": "Australian Supercars", "type": "SERIES", "years": [1985, 1986, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022] },
-                    { "id": 33, "name": "Formula 4", "type": "CLASS", "years": [] }
+                    { "id": 33, "name": "Formula 4", "type": "CLASS", "years": [] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 101, "name": "Porsche Carrera Cup Australia", "type": "SERIES", "years": [2003, 2004, 2007, 2013, 2022] }
+                        ]
+                    }
                 ]
             },
             {
@@ -22597,7 +23906,16 @@
                 "id": 2,
                 "name": "GT",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2018, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    }
+                ]
             },
             {
                 "id": 4,
@@ -22634,7 +23952,15 @@
                             { "id": 52, "name": "British F4 Championship", "type": "SERIES", "years": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
-                    { "id": 46, "name": "Formula 3", "type": "CLASS", "years": [] }
+                    { "id": 46, "name": "Formula 3", "type": "CLASS", "years": [] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2018, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    }
                 ]
             }
         ],
@@ -22681,7 +24007,16 @@
                 "id": 2,
                 "name": "GT",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023] }
+                        ]
+                    }
+                ]
             },
             {
                 "id": 4,
@@ -22727,6 +24062,14 @@
                         ]
                     },
                     { "id": 46, "name": "Formula 3", "type": "CLASS", "years": [] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023] }
+                        ]
+                    },
                     { "id": 87, "name": "GB3 Championship", "type": "SERIES", "years": [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024] }
                 ]
             }
@@ -22805,7 +24148,16 @@
                 "id": 2,
                 "name": "GT",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2012, 2013, 2014, 2015, 2016, 2018, 2019, 2021, 2024, 2025, 2026] }
+                        ]
+                    }
+                ]
             },
             {
                 "id": 4,
@@ -22842,7 +24194,15 @@
                             { "id": 52, "name": "British F4 Championship", "type": "SERIES", "years": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2026] }
                         ]
                     },
-                    { "id": 46, "name": "Formula 3", "type": "CLASS", "years": [] }
+                    { "id": 46, "name": "Formula 3", "type": "CLASS", "years": [] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2012, 2013, 2014, 2015, 2016, 2018, 2019, 2021, 2024, 2025, 2026] }
+                        ]
+                    }
                 ]
             }
         ],
@@ -22903,6 +24263,21 @@
                 ]
             },
             {
+                "id": 2,
+                "name": "GT",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2016, 2017, 2019, 2020, 2021, 2022, 2025, 2026] }
+                        ]
+                    }
+                ]
+            },
+            {
                 "id": 4,
                 "name": "Touring Car",
                 "type": "CLASS",
@@ -22932,6 +24307,14 @@
                 "subcategories": [
                     { "id": 45, "name": "Formula 2", "type": "CLASS", "years": [] },
                     { "id": 46, "name": "Formula 3", "type": "CLASS", "years": [] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2016, 2017, 2019, 2020, 2021, 2022, 2025, 2026] }
+                        ]
+                    },
                     { "id": 87, "name": "GB3 Championship", "type": "SERIES", "years": [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023] }
                 ]
             }
@@ -23010,7 +24393,16 @@
                 "id": 2,
                 "name": "GT",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025] }
+                        ]
+                    }
+                ]
             },
             {
                 "id": 4,
@@ -23047,7 +24439,15 @@
                             { "id": 52, "name": "British F4 Championship", "type": "SERIES", "years": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025] }
                         ]
                     },
-                    { "id": 46, "name": "Formula 3", "type": "CLASS", "years": [] }
+                    { "id": 46, "name": "Formula 3", "type": "CLASS", "years": [] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025] }
+                        ]
+                    }
                 ]
             }
         ],
@@ -23077,7 +24477,16 @@
                 "id": 2,
                 "name": "GT",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2003, 2004, 2005, 2006] }
+                        ]
+                    }
+                ]
             },
             {
                 "id": 4,
@@ -23092,6 +24501,21 @@
                 "name": "Motorcycle Racing",
                 "type": "CLASS",
                 "subcategories": []
+            },
+            {
+                "id": 40,
+                "name": "Spec Series",
+                "type": "CLASS",
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2003, 2004, 2005, 2006] }
+                        ]
+                    }
+                ]
             }
         ],
         "country": "IE",
@@ -23427,7 +24851,16 @@
                 "id": 2,
                 "name": "GT",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2003, 2004, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015] }
+                        ]
+                    }
+                ]
             },
             {
                 "id": 4,
@@ -23459,6 +24892,14 @@
                         ]
                     },
                     { "id": 46, "name": "Formula 3", "type": "CLASS", "years": [] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 98, "name": "Porsche Carrera Cup Great Britain", "type": "SERIES", "years": [2003, 2004, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015] }
+                        ]
+                    },
                     { "id": 87, "name": "GB3 Championship", "type": "SERIES", "years": [2015, 2016, 2017, 2018] }
                 ]
             },
@@ -23582,7 +25023,16 @@
                 "id": 2,
                 "name": "GT",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2007, 2008, 2009] }
+                        ]
+                    }
+                ]
             },
             {
                 "id": 4,
@@ -23614,7 +25064,15 @@
                             { "id": 51, "name": "Italian F4 Championship", "type": "SERIES", "years": [2014] }
                         ]
                     },
-                    { "id": 46, "name": "Formula 3", "type": "CLASS", "years": [] }
+                    { "id": 46, "name": "Formula 3", "type": "CLASS", "years": [] },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2007, 2008, 2009] }
+                        ]
+                    }
                 ]
             },
             {
@@ -23686,6 +25144,14 @@
                 "type": "CLASS",
                 "subcategories": [
                     {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2007, 2008, 2009, 2010, 2011, 2012, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
+                        ]
+                    },
+                    {
                         "id": 93,
                         "name": "Ferrari Challenge",
                         "type": "CLASS",
@@ -23750,6 +25216,14 @@
                         "subcategories": [
                             { "id": 84, "name": "FIA Formula 3 European Championship", "type": "SERIES", "years": [2013] },
                             { "id": 85, "name": "FIA European Formula 3 Championship (1975–1984)", "type": "SERIES", "years": [1976, 1977, 1978, 1979, 1981, 1983] }
+                        ]
+                    },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 102, "name": "Porsche Carrera Cup Italy", "type": "SERIES", "years": [2007, 2008, 2009, 2010, 2011, 2012, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026] }
                         ]
                     },
                     {
@@ -24074,7 +25548,8 @@
                         "name": "TCR",
                         "type": "CLASS",
                         "subcategories": [
-                            { "id": 69, "name": "WTCR", "type": "SERIES", "years": [2020, 2021, 2022] }
+                            { "id": 69, "name": "WTCR", "type": "SERIES", "years": [2020, 2021, 2022] },
+                            { "id": 110, "name": "TCR Spain", "type": "SERIES", "years": [2021, 2022, 2025] }
                         ]
                     }
                 ]
@@ -26028,7 +27503,8 @@
                 "name": "Touring Car",
                 "type": "CLASS",
                 "subcategories": [
-                    { "id": 41, "name": "TCR", "type": "CLASS", "years": [] }
+                    { "id": 41, "name": "TCR", "type": "CLASS", "years": [] },
+                    { "id": 117, "name": "TCR BeNeLux", "type": "SERIES", "years": [2016, 2017] }
                 ]
             }
         ],
@@ -26799,7 +28275,8 @@
                 "type": "CLASS",
                 "subcategories": [
                     { "id": 5, "name": "NASCAR", "type": "CLASS", "years": null },
-                    { "id": 41, "name": "TCR", "type": "CLASS", "years": null }
+                    { "id": 41, "name": "TCR", "type": "CLASS", "years": null },
+                    { "id": 109, "name": "TCR Eastern Europe Trophy", "type": "SERIES", "years": [2019, 2020, 2021, 2022, 2026] }
                 ]
             },
             {
@@ -26866,7 +28343,16 @@
                 "id": 2,
                 "name": "GT",
                 "type": "CLASS",
-                "subcategories": []
+                "subcategories": [
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [1987, 1988, 1989, 1990, 1991, 1992, 1995, 1996, 1997, 2002, 2003, 2004, 2005, 2006, 2012, 2013] }
+                        ]
+                    }
+                ]
             },
             {
                 "id": 4,
@@ -26893,6 +28379,14 @@
                     { "id": 33, "name": "Formula 4", "type": "CLASS", "years": null },
                     { "id": 45, "name": "Formula 2", "type": "CLASS", "years": null },
                     { "id": 46, "name": "Formula 3", "type": "CLASS", "years": null },
+                    {
+                        "id": 65,
+                        "name": "Porsche Cup",
+                        "type": "CLASS",
+                        "subcategories": [
+                            { "id": 97, "name": "Porsche Carrera Cup France", "type": "SERIES", "years": [1987, 1988, 1989, 1990, 1991, 1992, 1995, 1996, 1997, 2002, 2003, 2004, 2005, 2006, 2012, 2013] }
+                        ]
+                    },
                     { "id": 84, "name": "FIA Formula 3 European Championship", "type": "SERIES", "years": [2012, 2014, 2015, 2016, 2017, 2018] },
                     { "id": 86, "name": "Euroformula Open Championship", "type": "SERIES", "years": [2019, 2022] }
                 ]

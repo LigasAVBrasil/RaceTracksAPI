@@ -1,0 +1,970 @@
+[
+  {
+    "id": 1,
+    "name": "Open Wheel",
+    "parent_ids": [],
+    "type": "CLASS"
+  },
+  {
+    "id": 2,
+    "name": "GT",
+    "parent_ids": [],
+    "type": "CLASS"
+  },
+  {
+    "id": 3,
+    "name": "Prototype",
+    "parent_ids": [],
+    "type": "CLASS"
+  },
+  {
+    "id": 4,
+    "name": "Touring Car",
+    "parent_ids": [],
+    "type": "CLASS"
+  },
+  {
+    "id": 5,
+    "name": "NASCAR",
+    "parent_ids": [
+      4,
+      40,
+      60
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 6,
+    "name": "Motorcycle Racing",
+    "parent_ids": [],
+    "type": "CLASS"
+  },
+  {
+    "id": 7,
+    "name": "Truck Racing",
+    "parent_ids": [],
+    "type": "CLASS"
+  },
+  {
+    "id": 8,
+    "name": "Formula 1",
+    "parent_ids": [
+      1
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 9,
+    "name": "FIA Formula 2",
+    "parent_ids": [
+      45
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 10,
+    "name": "FIA Formula 3",
+    "parent_ids": [
+      46
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 11,
+    "name": "Australian Supercars",
+    "parent_ids": [
+      4,
+      40,
+      60
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 12,
+    "name": "Formula E",
+    "parent_ids": [
+      1,
+      40
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 13,
+    "name": "GT World Challenge",
+    "parent_ids": [
+      58
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 14,
+    "name": "Super Formula",
+    "parent_ids": [
+      1,
+      40
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 15,
+    "name": "Super GT",
+    "parent_ids": [
+      2,
+      3,
+      25,
+      58,
+      60
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 16,
+    "name": "Hypercar",
+    "parent_ids": [
+      3,
+      30
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 17,
+    "name": "LMGT3",
+    "parent_ids": [
+      29,
+      30,
+      58
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 18,
+    "name": "GTP",
+    "parent_ids": [
+      3,
+      31
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 19,
+    "name": "LMP2",
+    "parent_ids": [
+      3,
+      29,
+      30,
+      31,
+      40
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 20,
+    "name": "GTD",
+    "parent_ids": [
+      31,
+      58
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 21,
+    "name": "DTM",
+    "parent_ids": [
+      4,
+      58,
+      60
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 22,
+    "name": "IndyCar Series",
+    "parent_ids": [
+      40,
+      61
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 23,
+    "name": "Stock Car Pro Series",
+    "parent_ids": [
+      4,
+      40,
+      60
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 24,
+    "name": "NASCAR Brasil Series",
+    "parent_ids": [
+      5
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 25,
+    "name": "Multi-Class Championships",
+    "parent_ids": [],
+    "type": "CLASS"
+  },
+  {
+    "id": 26,
+    "name": "Brazilian F4 Championship",
+    "parent_ids": [
+      33
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 27,
+    "name": "LMP1",
+    "parent_ids": [
+      3,
+      29,
+      30
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 28,
+    "name": "LMGTE",
+    "parent_ids": [
+      29,
+      30,
+      59
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 29,
+    "name": "ELMS",
+    "parent_ids": [
+      25
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 30,
+    "name": "FIA WEC",
+    "parent_ids": [
+      25
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 31,
+    "name": "IMSA",
+    "parent_ids": [
+      25
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 32,
+    "name": "LMP3",
+    "parent_ids": [
+      3,
+      29,
+      31
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 33,
+    "name": "Formula 4",
+    "parent_ids": [
+      1,
+      40
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 34,
+    "name": "W Series",
+    "parent_ids": [
+      46
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 35,
+    "name": "F1 Academy",
+    "parent_ids": [
+      33
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 36,
+    "name": "GT World Challenge America",
+    "parent_ids": [
+      13
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 37,
+    "name": "GT World Challenge Australia",
+    "parent_ids": [
+      13
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 38,
+    "name": "GT World Challenge Asia",
+    "parent_ids": [
+      13
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 39,
+    "name": "GT World Challenge Europe",
+    "parent_ids": [
+      13
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 40,
+    "name": "Spec Series",
+    "parent_ids": [],
+    "type": "CLASS"
+  },
+  {
+    "id": 41,
+    "name": "TCR",
+    "parent_ids": [
+      4
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 42,
+    "name": "TCR World Tour",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 43,
+    "name": "TCR South America",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 44,
+    "name": "TCR Brazil",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 45,
+    "name": "Formula 2",
+    "parent_ids": [
+      1,
+      40
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 46,
+    "name": "Formula 3",
+    "parent_ids": [
+      1,
+      40
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 47,
+    "name": "British Touring Car Championship",
+    "parent_ids": [
+      4
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 48,
+    "name": "CART",
+    "parent_ids": [
+      61
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 49,
+    "name": "A1 Grand Prix",
+    "parent_ids": [
+      1,
+      40
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 50,
+    "name": "EuroBOSS Series",
+    "parent_ids": [
+      1
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 51,
+    "name": "Italian F4 Championship",
+    "parent_ids": [
+      33
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 52,
+    "name": "British F4 Championship",
+    "parent_ids": [
+      33
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 53,
+    "name": "Intercontinental GT Challenge",
+    "parent_ids": [
+      58
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 54,
+    "name": "GTLM",
+    "parent_ids": [
+      31,
+      59
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 55,
+    "name": "IMSA Prototype",
+    "parent_ids": [
+      3,
+      31
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 56,
+    "name": "Formula Le Mans",
+    "parent_ids": [
+      3,
+      29,
+      31,
+      40
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 57,
+    "name": "DPi",
+    "parent_ids": [
+      3,
+      31
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 58,
+    "name": "GT3",
+    "parent_ids": [
+      2
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 59,
+    "name": "GTE",
+    "parent_ids": [
+      2
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 60,
+    "name": "Silhouette Racing Class",
+    "parent_ids": [],
+    "type": "CLASS"
+  },
+  {
+    "id": 61,
+    "name": "North American Open Wheel",
+    "parent_ids": [
+      1
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 62,
+    "name": "LMGT1",
+    "parent_ids": [
+      2,
+      3,
+      29
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 63,
+    "name": "Turismo Carretera",
+    "parent_ids": [
+      4,
+      60
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 64,
+    "name": "MotoGP",
+    "parent_ids": [
+      6
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 65,
+    "name": "Porsche Cup",
+    "parent_ids": [
+      2,
+      40
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 66,
+    "name": "Porsche Mobil 1 Supercup",
+    "parent_ids": [
+      65
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 67,
+    "name": "Porsche Cup Brasil",
+    "parent_ids": [
+      65
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 68,
+    "name": "Indy NXT",
+    "parent_ids": [
+      40,
+      61
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 69,
+    "name": "WTCR",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 70,
+    "name": "TCR International Series",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 71,
+    "name": "TCR Europe",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 72,
+    "name": "TCR Australia",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 73,
+    "name": "TCR UK",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 74,
+    "name": "TCR Italy",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 75,
+    "name": "ADAC GT Masters",
+    "parent_ids": [
+      58
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 76,
+    "name": "Asian Le Mans Series",
+    "parent_ids": [
+      25
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 77,
+    "name": "24H Series",
+    "parent_ids": [
+      25
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 78,
+    "name": "American Le Mans Series",
+    "parent_ids": [
+      25
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 79,
+    "name": "Campeonato Sudamericano de GT",
+    "parent_ids": [
+      58
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 80,
+    "name": "World Sportscar Championship",
+    "parent_ids": [
+      25
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 81,
+    "name": "FIA GT Championship",
+    "parent_ids": [
+      2
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 82,
+    "name": "GT Winter Series",
+    "parent_ids": [
+      2
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 83,
+    "name": "Formula 3 Sudamericana",
+    "parent_ids": [
+      46
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 84,
+    "name": "FIA Formula 3 European Championship",
+    "parent_ids": [
+      46
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 85,
+    "name": "FIA European Formula 3 Championship (1975–1984)",
+    "parent_ids": [
+      46
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 86,
+    "name": "Euroformula Open Championship",
+    "parent_ids": [
+      46
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 87,
+    "name": "GB3 Championship",
+    "parent_ids": [
+      46
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 88,
+    "name": "Eurocup-3",
+    "parent_ids": [
+      1,
+      40
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 89,
+    "name": "World Touring Car Championship",
+    "parent_ids": [
+      4
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 90,
+    "name": "European Touring Car Championship",
+    "parent_ids": [
+      4
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 91,
+    "name": "Trans-Am Series",
+    "parent_ids": [
+      2,
+      4,
+      60
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 92,
+    "name": "Audi Sport TT Cup",
+    "parent_ids": [
+      4,
+      40
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 93,
+    "name": "Ferrari Challenge",
+    "parent_ids": [
+      2,
+      40
+    ],
+    "type": "CLASS"
+  },
+  {
+    "id": 94,
+    "name": "FIM Endurance World Championship",
+    "parent_ids": [
+      6
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 95,
+    "name": "Ferrari Challenge Europe",
+    "parent_ids": [
+      93
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 96,
+    "name": "Porsche Carrera Cup Germany",
+    "parent_ids": [
+      65
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 97,
+    "name": "Porsche Carrera Cup France",
+    "parent_ids": [
+      65
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 98,
+    "name": "Porsche Carrera Cup Great Britain",
+    "parent_ids": [
+      65
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 99,
+    "name": "Porsche Carrera Cup North America",
+    "parent_ids": [
+      65
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 100,
+    "name": "Porsche Carrera Cup Asia",
+    "parent_ids": [
+      65
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 101,
+    "name": "Porsche Carrera Cup Australia",
+    "parent_ids": [
+      65
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 102,
+    "name": "Porsche Carrera Cup Italy",
+    "parent_ids": [
+      65
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 103,
+    "name": "Porsche Carrera Cup Japan",
+    "parent_ids": [
+      65
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 104,
+    "name": "Porsche Carrera Cup Benelux",
+    "parent_ids": [
+      65
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 105,
+    "name": "Porsche Carrera Cup Scandinavia",
+    "parent_ids": [
+      65
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 106,
+    "name": "Porsche Carrera Cup Middle East",
+    "parent_ids": [
+      65
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 107,
+    "name": "TCR Asia Series",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 108,
+    "name": "TCR China Touring Car Championship",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 109,
+    "name": "TCR Eastern Europe Trophy",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 110,
+    "name": "TCR Spain",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 111,
+    "name": "TCR Mexico",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 112,
+    "name": "ADAC TCR Germany",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 113,
+    "name": "TCR Denmark",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 114,
+    "name": "TCR Japan",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 115,
+    "name": "TCR Middle East",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 116,
+    "name": "TCR Scandinavia",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  },
+  {
+    "id": 117,
+    "name": "TCR BeNeLux",
+    "parent_ids": [
+      41
+    ],
+    "type": "SERIES"
+  }
+]

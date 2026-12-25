@@ -74,9 +74,11 @@ if (activeLayouts.length > 0) {
 
 ### 🗂️ Category Taxonomy Hierarchy
 
-To help visualize how racing categories and subcategories are structured in our schema (separating regulatory `CLASS` nodes from active championship `SERIES` organizers), refer to the dependency mapping below:
+To help visualize how racing categories and subcategories are structured in our schema (separating regulatory `CLASS` nodes from active championship `SERIES` organizers), the overview diagram below shows the core `CLASS` hierarchy and multi-class organizers, with leaf regional series (such as the 20 TCR and 13 Porsche Cup series) summarized as `+N series`:
 
 ![RaceTracksAPI Category Hierarchy](./api_showcase.svg)
+
+> 🔍 **Full Interactive Taxonomy:** Browse and search all 117+ categories (including every regional series and multi-parent link) in the **[Interactive Category Taxonomy Explorer](https://ligasavbrasil.github.io/RaceTracksAPI/taxonomy.html)** (backed by [`categories.json`](./categories.json)).
 
 ---
 

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="8108" height="608" viewBox="0 0 8108 608" role="img" aria-label="RaceTracksAPI Category Taxonomy Hierarchy">
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="459" viewBox="0 0 2400 459" role="img" aria-label="RaceTracksAPI Category Taxonomy Hierarchy">
   <title>RaceTracksAPI Category Taxonomy Hierarchy</title>
   <style>
     :root {
@@ -14,6 +14,7 @@
       --series-fill: #d5e8d4;
       --series-stroke: #5b9a4c;
       --series-fg: #0f172a;
+      --sub-fg: #334155;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -28,6 +29,7 @@
         --series-fill: #163324;
         --series-stroke: #3fb950;
         --series-fg: #e6edf3;
+        --sub-fg: #9fb3c8;
       }
     }
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
@@ -40,6 +42,7 @@
     .node-class text { fill: var(--class-fg); font-size: 12px; font-weight: 600; }
     .node-series rect { fill: var(--series-fill); stroke: var(--series-stroke); stroke-width: 1.5; }
     .node-series text { fill: var(--series-fg); font-size: 12px; font-weight: 500; }
+    .node-sub { fill: var(--sub-fg); font-size: 10.5px; font-weight: 500; }
     .edge-path { fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; stroke-opacity: 0.90; }
     .edge-arrow { stroke: none; fill-opacity: 0.95; }
     .ec-0 { stroke: #e11d1d; }
@@ -125,12 +128,12 @@
       .ea-19 { fill: #94a3b8; }
     }
   </style>
-  <rect class="canvas-bg" x="0" y="0" width="8108" height="608"/>
+  <rect class="canvas-bg" x="0" y="0" width="2400" height="459"/>
   <g id="header">
-    <rect class="header-bg" x="0" y="0" width="8108" height="56"/>
+    <rect class="header-bg" x="0" y="0" width="2400" height="56"/>
     <text class="title" x="24" y="25">RaceTracksAPI — Category Taxonomy</text>
-    <text class="subtitle" x="24" y="43">95 categories (33 CLASS · 62 SERIES) · 136 links</text>
-    <g transform="translate(7858, 14)">
+    <text class="subtitle" x="24" y="43">Overview: 36 core nodes (33 CLASS) · 81 leaf SERIES summarized as +N series · Full interactive tree in taxonomy.html</text>
+    <g transform="translate(2180, 14)">
       <g class="node-class">
         <rect x="0" y="2" width="18" height="18" rx="4" ry="4"/>
         <text class="legend-label" x="25" y="15">CLASS</text>
@@ -143,1369 +146,572 @@
   </g>
   <g id="edges">
     <g data-from="1" data-bus="true">
-      <path class="edge-path ec-2" d="M 890.00 256.00 L 2623.50 256.00"/>
-      <path class="edge-path ec-2" d="M 1838.00 228.00 L 1838.00 256.00"/>
-      <circle class="edge-arrow ea-2" cx="1073.00" cy="256.00" r="2.6"/>
-      <circle class="edge-arrow ea-2" cx="1249.50" cy="256.00" r="2.6"/>
-      <circle class="edge-arrow ea-2" cx="1404.50" cy="256.00" r="2.6"/>
-      <circle class="edge-arrow ea-2" cx="1741.00" cy="256.00" r="2.6"/>
-      <circle class="edge-arrow ea-2" cx="1838.00" cy="256.00" r="2.6"/>
-      <circle class="edge-arrow ea-2" cx="1928.50" cy="256.00" r="2.6"/>
-      <circle class="edge-arrow ea-2" cx="2103.50" cy="256.00" r="2.6"/>
-      <circle class="edge-arrow ea-2" cx="2278.50" cy="256.00" r="2.6"/>
-      <circle class="edge-arrow ea-2" cx="2458.50" cy="256.00" r="2.6"/>
+      <path class="edge-path ec-6" d="M 1744.25 176.00 L 2191.25 176.00"/>
+      <path class="edge-path ec-6" d="M 1955.25 131.50 L 1955.25 176.00"/>
+      <circle class="edge-arrow ea-6" cx="1889.25" cy="176.00" r="2.6"/>
+      <circle class="edge-arrow ea-6" cx="1955.25" cy="176.00" r="2.6"/>
+      <circle class="edge-arrow ea-6" cx="2034.25" cy="176.00" r="2.6"/>
     </g>
     <g data-from="2" data-bus="true">
-      <path class="edge-path ec-4" d="M 3853.50 150.00 L 6451.00 150.00"/>
-      <path class="edge-path ec-4" d="M 5004.00 122.00 L 5004.00 150.00"/>
-      <circle class="edge-arrow ea-4" cx="3960.00" cy="150.00" r="2.6"/>
-      <circle class="edge-arrow ea-4" cx="4169.00" cy="150.00" r="2.6"/>
-      <circle class="edge-arrow ea-4" cx="5004.00" cy="150.00" r="2.6"/>
-      <circle class="edge-arrow ea-4" cx="5720.00" cy="150.00" r="2.6"/>
-    </g>
-    <g data-from="2" data-bus="true">
-      <path class="edge-path ec-4" d="M 2926.50 256.00 L 6862.00 256.00"/>
-      <circle class="edge-arrow ea-4" cx="3118.50" cy="256.00" r="2.6"/>
-      <circle class="edge-arrow ea-4" cx="5015.00" cy="256.00" r="2.6"/>
-      <circle class="edge-arrow ea-4" cx="6087.00" cy="256.00" r="2.6"/>
-    </g>
-    <g data-from="3" data-bus="true">
-      <path class="edge-path ec-3" d="M 6109.00 298.00 L 7832.50 298.00"/>
-      <path class="edge-path ec-3" d="M 6896.00 228.00 L 6896.00 298.00"/>
-      <circle class="edge-arrow ea-3" cx="6505.50" cy="298.00" r="2.6"/>
-      <circle class="edge-arrow ea-3" cx="6644.00" cy="298.00" r="2.6"/>
-      <circle class="edge-arrow ea-3" cx="6762.00" cy="298.00" r="2.6"/>
-      <circle class="edge-arrow ea-3" cx="6884.00" cy="298.00" r="2.6"/>
-      <circle class="edge-arrow ea-3" cx="6896.00" cy="298.00" r="2.6"/>
-      <circle class="edge-arrow ea-3" cx="7040.50" cy="298.00" r="2.6"/>
-      <circle class="edge-arrow ea-3" cx="7422.00" cy="298.00" r="2.6"/>
-      <circle class="edge-arrow ea-3" cx="7530.50" cy="298.00" r="2.6"/>
-      <circle class="edge-arrow ea-3" cx="7681.50" cy="298.00" r="2.6"/>
+      <path class="edge-path ec-4" d="M 360.25 176.00 L 1516.25 176.00"/>
+      <path class="edge-path ec-4" d="M 1240.25 131.50 L 1240.25 176.00"/>
+      <circle class="edge-arrow ea-4" cx="583.25" cy="176.00" r="2.6"/>
+      <circle class="edge-arrow ea-4" cx="1240.25" cy="176.00" r="2.6"/>
+      <circle class="edge-arrow ea-4" cx="1335.25" cy="176.00" r="2.6"/>
     </g>
     <g data-from="4" data-bus="true">
-      <path class="edge-path ec-1" d="M 3315.50 284.00 L 5158.00 284.00"/>
-      <path class="edge-path ec-1" d="M 4410.00 228.00 L 4410.00 284.00"/>
-      <circle class="edge-arrow ea-1" cx="3523.00" cy="284.00" r="2.6"/>
-      <circle class="edge-arrow ea-1" cx="3687.00" cy="284.00" r="2.6"/>
-      <circle class="edge-arrow ea-1" cx="3843.00" cy="284.00" r="2.6"/>
-      <circle class="edge-arrow ea-1" cx="4041.00" cy="284.00" r="2.6"/>
-      <circle class="edge-arrow ea-1" cx="4250.00" cy="284.00" r="2.6"/>
-      <circle class="edge-arrow ea-1" cx="4410.00" cy="284.00" r="2.6"/>
-      <circle class="edge-arrow ea-1" cx="4570.00" cy="284.00" r="2.6"/>
-      <circle class="edge-arrow ea-1" cx="4781.50" cy="284.00" r="2.6"/>
-      <circle class="edge-arrow ea-1" cx="4993.00" cy="284.00" r="2.6"/>
-    </g>
-    <g data-from="5" data-bus="true">
-      <path class="edge-path ec-19" d="M 3515.00 462.00 L 3682.00 462.00"/>
-      <path class="edge-path ec-19" d="M 3682.00 426.00 L 3682.00 462.00"/>
-    </g>
-    <g data-from="6" data-bus="true">
-      <path class="edge-path ec-16" d="M 7730.00 150.00 L 7902.00 150.00"/>
-      <path class="edge-path ec-16" d="M 7816.00 122.00 L 7816.00 150.00"/>
-      <circle class="edge-arrow ea-16" cx="7816.00" cy="150.00" r="2.6"/>
-    </g>
-    <g data-from="13" data-bus="true">
-      <path class="edge-path ec-13" d="M 5305.00 462.00 L 5887.00 462.00"/>
-      <path class="edge-path ec-13" d="M 5321.00 432.00 L 5321.00 462.00"/>
-      <circle class="edge-arrow ea-13" cx="5321.00" cy="462.00" r="2.6"/>
-      <circle class="edge-arrow ea-13" cx="5499.00" cy="462.00" r="2.6"/>
-      <circle class="edge-arrow ea-13" cx="5693.00" cy="462.00" r="2.6"/>
+      <path class="edge-path ec-9" d="M 110.25 176.00 L 235.25 176.00"/>
+      <path class="edge-path ec-9" d="M 110.25 131.50 L 110.25 176.00"/>
     </g>
     <g data-from="25" data-bus="true">
-      <path class="edge-path ec-6" d="M 6269.00 164.00 L 7569.00 164.00"/>
-      <path class="edge-path ec-6" d="M 6916.00 128.00 L 6916.00 164.00"/>
-      <circle class="edge-arrow ea-6" cx="6390.50" cy="164.00" r="2.6"/>
-      <circle class="edge-arrow ea-6" cx="6600.00" cy="164.00" r="2.6"/>
-      <circle class="edge-arrow ea-6" cx="6758.00" cy="164.00" r="2.6"/>
-      <circle class="edge-arrow ea-6" cx="6916.00" cy="164.00" r="2.6"/>
-      <circle class="edge-arrow ea-6" cx="7074.00" cy="164.00" r="2.6"/>
-      <circle class="edge-arrow ea-6" cx="7265.00" cy="164.00" r="2.6"/>
-      <circle class="edge-arrow ea-6" cx="7415.00" cy="164.00" r="2.6"/>
-    </g>
-    <g data-from="25" data-bus="true">
-      <path class="edge-path ec-6" d="M 6120.00 312.00 L 6390.50 312.00"/>
-    </g>
-    <g data-from="29" data-bus="true">
-      <path class="edge-path ec-9" d="M 6250.00 340.00 L 7411.00 340.00"/>
-      <path class="edge-path ec-9" d="M 6753.00 228.00 L 6753.00 340.00"/>
-      <circle class="edge-arrow ea-9" cx="6375.00" cy="340.00" r="2.6"/>
-      <circle class="edge-arrow ea-9" cx="6633.00" cy="340.00" r="2.6"/>
-      <circle class="edge-arrow ea-9" cx="6751.00" cy="340.00" r="2.6"/>
-      <circle class="edge-arrow ea-9" cx="6753.00" cy="340.00" r="2.6"/>
-      <circle class="edge-arrow ea-9" cx="6873.00" cy="340.00" r="2.6"/>
-      <circle class="edge-arrow ea-9" cx="7029.50" cy="340.00" r="2.6"/>
-    </g>
-    <g data-from="30" data-bus="true">
-      <path class="edge-path ec-12" d="M 6239.00 326.00 L 6740.00 326.00"/>
-      <path class="edge-path ec-12" d="M 6269.00 228.00 L 6269.00 326.00"/>
-      <circle class="edge-arrow ea-12" cx="6269.00" cy="326.00" r="2.6"/>
-      <circle class="edge-arrow ea-12" cx="6353.00" cy="326.00" r="2.6"/>
-      <circle class="edge-arrow ea-12" cx="6494.50" cy="326.00" r="2.6"/>
-      <circle class="edge-arrow ea-12" cx="6622.00" cy="326.00" r="2.6"/>
-    </g>
-    <g data-from="31" data-bus="true">
-      <path class="edge-path ec-7" d="M 6773.00 312.00 L 7843.50 312.00"/>
-      <path class="edge-path ec-7" d="M 7402.00 228.00 L 7402.00 312.00"/>
-      <circle class="edge-arrow ea-7" cx="7051.50" cy="312.00" r="2.6"/>
-      <circle class="edge-arrow ea-7" cx="7195.50" cy="312.00" r="2.6"/>
-      <circle class="edge-arrow ea-7" cx="7309.50" cy="312.00" r="2.6"/>
-      <circle class="edge-arrow ea-7" cx="7402.00" cy="312.00" r="2.6"/>
-      <circle class="edge-arrow ea-7" cx="7433.00" cy="312.00" r="2.6"/>
-      <circle class="edge-arrow ea-7" cx="7541.50" cy="312.00" r="2.6"/>
-      <circle class="edge-arrow ea-7" cx="7692.50" cy="312.00" r="2.6"/>
-    </g>
-    <g data-from="33" data-bus="true">
-      <path class="edge-path ec-14" d="M 2013.00 490.00 L 2560.00 490.00"/>
-      <path class="edge-path ec-14" d="M 2109.00 426.00 L 2109.00 490.00"/>
-      <circle class="edge-arrow ea-14" cx="2109.00" cy="490.00" r="2.6"/>
-      <circle class="edge-arrow ea-14" cx="2193.00" cy="490.00" r="2.6"/>
-      <circle class="edge-arrow ea-14" cx="2373.00" cy="490.00" r="2.6"/>
+      <path class="edge-path ec-7" d="M 717.25 189.00 L 1021.25 189.00"/>
+      <path class="edge-path ec-7" d="M 859.25 139.00 L 859.25 189.00"/>
+      <circle class="edge-arrow ea-7" cx="859.25" cy="189.00" r="2.6"/>
     </g>
     <g data-from="40" data-bus="true">
-      <path class="edge-path ec-0" d="M 1260.50 270.00 L 7018.50 270.00"/>
-      <path class="edge-path ec-0" d="M 2788.00 228.00 L 2788.00 270.00"/>
-      <circle class="edge-arrow ea-0" cx="1415.50" cy="270.00" r="2.6"/>
-      <circle class="edge-arrow ea-0" cx="1939.50" cy="270.00" r="2.6"/>
-      <circle class="edge-arrow ea-0" cx="2114.50" cy="270.00" r="2.6"/>
-      <circle class="edge-arrow ea-0" cx="2289.50" cy="270.00" r="2.6"/>
-      <circle class="edge-arrow ea-0" cx="2469.50" cy="270.00" r="2.6"/>
-      <circle class="edge-arrow ea-0" cx="2634.50" cy="270.00" r="2.6"/>
-      <circle class="edge-arrow ea-0" cx="2717.00" cy="270.00" r="2.6"/>
-      <circle class="edge-arrow ea-0" cx="2788.00" cy="270.00" r="2.6"/>
-      <circle class="edge-arrow ea-0" cx="2915.50" cy="270.00" r="2.6"/>
-      <circle class="edge-arrow ea-0" cx="3107.50" cy="270.00" r="2.6"/>
-      <circle class="edge-arrow ea-0" cx="3304.50" cy="270.00" r="2.6"/>
-      <circle class="edge-arrow ea-0" cx="3676.00" cy="270.00" r="2.6"/>
-      <circle class="edge-arrow ea-0" cx="4030.00" cy="270.00" r="2.6"/>
-      <circle class="edge-arrow ea-0" cx="4559.00" cy="270.00" r="2.6"/>
-      <circle class="edge-arrow ea-0" cx="6729.00" cy="270.00" r="2.6"/>
-    </g>
-    <g data-from="40" data-bus="true">
-      <path class="edge-path ec-0" d="M 1846.50 476.00 L 2760.50 476.00"/>
-    </g>
-    <g data-from="41" data-bus="true">
-      <path class="edge-path ec-5" d="M 3691.00 476.00 L 5111.00 476.00"/>
-      <path class="edge-path ec-5" d="M 4410.00 426.00 L 4410.00 476.00"/>
-      <circle class="edge-arrow ea-5" cx="3845.00" cy="476.00" r="2.6"/>
-      <circle class="edge-arrow ea-5" cx="4029.00" cy="476.00" r="2.6"/>
-      <circle class="edge-arrow ea-5" cx="4242.00" cy="476.00" r="2.6"/>
-      <circle class="edge-arrow ea-5" cx="4410.00" cy="476.00" r="2.6"/>
-      <circle class="edge-arrow ea-5" cx="4440.00" cy="476.00" r="2.6"/>
-      <circle class="edge-arrow ea-5" cx="4590.00" cy="476.00" r="2.6"/>
-      <circle class="edge-arrow ea-5" cx="4748.00" cy="476.00" r="2.6"/>
-      <circle class="edge-arrow ea-5" cx="4928.00" cy="476.00" r="2.6"/>
-    </g>
-    <g data-from="45" data-bus="true">
-      <path class="edge-path ec-0" d="M 113.00 462.00 L 1255.00 462.00"/>
-      <path class="edge-path ec-0" d="M 1255.00 426.00 L 1255.00 462.00"/>
-    </g>
-    <g data-from="46" data-bus="true">
-      <path class="edge-path ec-10" d="M 300.00 476.00 L 1522.00 476.00"/>
-      <path class="edge-path ec-10" d="M 1410.00 426.00 L 1410.00 476.00"/>
-      <circle class="edge-arrow ea-10" cx="502.00" cy="476.00" r="2.6"/>
-      <circle class="edge-arrow ea-10" cx="707.00" cy="476.00" r="2.6"/>
-      <circle class="edge-arrow ea-10" cx="883.00" cy="476.00" r="2.6"/>
-      <circle class="edge-arrow ea-10" cx="1074.00" cy="476.00" r="2.6"/>
-      <circle class="edge-arrow ea-10" cx="1298.00" cy="476.00" r="2.6"/>
-      <circle class="edge-arrow ea-10" cx="1410.00" cy="476.00" r="2.6"/>
-    </g>
-    <g data-from="58" data-bus="true">
-      <path class="edge-path ec-8" d="M 5180.00 284.00 L 7184.50 284.00"/>
-      <path class="edge-path ec-8" d="M 5720.00 228.00 L 5720.00 284.00"/>
-      <circle class="edge-arrow ea-8" cx="5321.00" cy="284.00" r="2.6"/>
-      <circle class="edge-arrow ea-8" cx="5514.00" cy="284.00" r="2.6"/>
-      <circle class="edge-arrow ea-8" cx="5720.00" cy="284.00" r="2.6"/>
-      <circle class="edge-arrow ea-8" cx="5922.00" cy="284.00" r="2.6"/>
-      <circle class="edge-arrow ea-8" cx="6098.00" cy="284.00" r="2.6"/>
-      <circle class="edge-arrow ea-8" cx="6228.00" cy="284.00" r="2.6"/>
-    </g>
-    <g data-from="59" data-bus="true">
-      <path class="edge-path ec-17" d="M 6364.00 354.00 L 7298.50 354.00"/>
-      <path class="edge-path ec-17" d="M 6451.00 228.00 L 6451.00 354.00"/>
-      <circle class="edge-arrow ea-17" cx="6451.00" cy="354.00" r="2.6"/>
+      <path class="edge-path ec-2" d="M 259.25 163.00 L 2022.25 163.00"/>
+      <path class="edge-path ec-2" d="M 1583.25 131.50 L 1583.25 163.00"/>
+      <circle class="edge-arrow ea-2" cx="1347.25" cy="163.00" r="2.6"/>
+      <circle class="edge-arrow ea-2" cx="1528.25" cy="163.00" r="2.6"/>
+      <circle class="edge-arrow ea-2" cx="1583.25" cy="163.00" r="2.6"/>
+      <circle class="edge-arrow ea-2" cx="1732.25" cy="163.00" r="2.6"/>
+      <circle class="edge-arrow ea-2" cx="1877.25" cy="163.00" r="2.6"/>
     </g>
     <g data-from="60" data-bus="true">
-      <path class="edge-path ec-11" d="M 3698.00 298.00 L 6076.00 298.00"/>
-      <path class="edge-path ec-11" d="M 4791.00 234.00 L 4791.00 298.00"/>
-      <circle class="edge-arrow ea-11" cx="4052.00" cy="298.00" r="2.6"/>
-      <circle class="edge-arrow ea-11" cx="4581.00" cy="298.00" r="2.6"/>
-      <circle class="edge-arrow ea-11" cx="4791.00" cy="298.00" r="2.6"/>
-      <circle class="edge-arrow ea-11" cx="4792.50" cy="298.00" r="2.6"/>
-      <circle class="edge-arrow ea-11" cx="5004.00" cy="298.00" r="2.6"/>
-      <circle class="edge-arrow ea-11" cx="5169.00" cy="298.00" r="2.6"/>
-    </g>
-    <g data-from="61" data-bus="true">
-      <path class="edge-path ec-15" d="M 1698.00 462.00 L 2749.50 462.00"/>
-      <path class="edge-path ec-15" d="M 1741.00 432.00 L 1741.00 462.00"/>
-      <circle class="edge-arrow ea-15" cx="1741.00" cy="462.00" r="2.6"/>
-      <circle class="edge-arrow ea-15" cx="1835.50" cy="462.00" r="2.6"/>
-    </g>
-    <g data-from="65" data-bus="true">
-      <path class="edge-path ec-18" d="M 3113.00 462.00 L 3313.00 462.00"/>
-      <path class="edge-path ec-18" d="M 3113.00 426.00 L 3113.00 462.00"/>
-      <circle class="edge-arrow ea-18" cx="3130.00" cy="462.00" r="2.6"/>
-    </g>
-    <g data-from="93" data-bus="true">
-      <path class="edge-path ec-1" d="M 2921.00 462.00 L 2950.00 462.00"/>
-      <path class="edge-path ec-1" d="M 2921.00 426.00 L 2921.00 462.00"/>
+      <path class="edge-path ec-11" d="M 247.25 189.00 L 269.25 189.00"/>
+      <path class="edge-path ec-11" d="M 269.25 139.00 L 269.25 189.00"/>
     </g>
     <g data-from="2" data-bus="true">
-      <path class="edge-path ec-4" d="M 3853.50 150.00 L 3853.50 256.00"/>
+      <path class="edge-path ec-4" d="M 1752.25 311.00 L 1810.75 311.00"/>
+      <path class="edge-path ec-4" d="M 1810.75 176.00 L 1810.75 311.00"/>
+      <path class="edge-path ec-4" d="M 1240.25 176.00 L 1810.75 176.00"/>
+      <circle class="edge-arrow ea-4" cx="1810.75" cy="176.00" r="2.6"/>
     </g>
-    <g data-from="25" data-bus="true">
-      <path class="edge-path ec-6" d="M 6390.50 164.00 L 6390.50 312.00"/>
+    <g data-from="3" data-bus="true">
+      <path class="edge-path ec-0" d="M 704.25 324.00 L 1740.25 324.00"/>
+      <path class="edge-path ec-0" d="M 1150.25 266.50 L 1150.25 324.00"/>
+      <circle class="edge-arrow ea-0" cx="822.25" cy="324.00" r="2.6"/>
+      <circle class="edge-arrow ea-0" cx="952.25" cy="324.00" r="2.6"/>
+      <circle class="edge-arrow ea-0" cx="1061.25" cy="324.00" r="2.6"/>
+      <circle class="edge-arrow ea-0" cx="1150.25" cy="324.00" r="2.6"/>
+      <circle class="edge-arrow ea-0" cx="1204.25" cy="324.00" r="2.6"/>
+      <circle class="edge-arrow ea-0" cx="1350.25" cy="324.00" r="2.6"/>
+      <circle class="edge-arrow ea-0" cx="1493.25" cy="324.00" r="2.6"/>
+      <circle class="edge-arrow ea-0" cx="1636.25" cy="324.00" r="2.6"/>
+    </g>
+    <g data-from="29" data-bus="true">
+      <path class="edge-path ec-3" d="M 262.25 298.00 L 1728.25 298.00"/>
+      <path class="edge-path ec-3" d="M 859.25 262.50 L 859.25 298.00"/>
+      <circle class="edge-arrow ea-3" cx="482.25" cy="298.00" r="2.6"/>
+      <circle class="edge-arrow ea-3" cx="692.25" cy="298.00" r="2.6"/>
+      <circle class="edge-arrow ea-3" cx="859.25" cy="298.00" r="2.6"/>
+      <circle class="edge-arrow ea-3" cx="928.25" cy="298.00" r="2.6"/>
+      <circle class="edge-arrow ea-3" cx="1037.25" cy="298.00" r="2.6"/>
+      <circle class="edge-arrow ea-3" cx="1180.25" cy="298.00" r="2.6"/>
+    </g>
+    <g data-from="30" data-bus="true">
+      <path class="edge-path ec-5" d="M 250.25 337.00 L 916.25 337.00"/>
+      <path class="edge-path ec-5" d="M 717.25 262.50 L 717.25 337.00"/>
+      <circle class="edge-arrow ea-5" cx="470.25" cy="337.00" r="2.6"/>
+      <circle class="edge-arrow ea-5" cx="680.25" cy="337.00" r="2.6"/>
+      <circle class="edge-arrow ea-5" cx="717.25" cy="337.00" r="2.6"/>
+      <circle class="edge-arrow ea-5" cx="810.25" cy="337.00" r="2.6"/>
+    </g>
+    <g data-from="31" data-bus="true">
+      <path class="edge-path ec-1" d="M 366.25 311.00 L 1624.25 311.00"/>
+      <path class="edge-path ec-1" d="M 1021.25 262.50 L 1021.25 311.00"/>
+      <circle class="edge-arrow ea-1" cx="589.25" cy="311.00" r="2.6"/>
+      <circle class="edge-arrow ea-1" cx="940.25" cy="311.00" r="2.6"/>
+      <circle class="edge-arrow ea-1" cx="1021.25" cy="311.00" r="2.6"/>
+      <circle class="edge-arrow ea-1" cx="1049.25" cy="311.00" r="2.6"/>
+      <circle class="edge-arrow ea-1" cx="1192.25" cy="311.00" r="2.6"/>
+      <circle class="edge-arrow ea-1" cx="1338.25" cy="311.00" r="2.6"/>
+      <circle class="edge-arrow ea-1" cx="1481.25" cy="311.00" r="2.6"/>
     </g>
     <g data-from="40" data-bus="true">
-      <path class="edge-path ec-0" d="M 2717.00 270.00 L 2717.00 476.00"/>
+      <path class="edge-path ec-2" d="M 964.25 350.00 L 1216.25 350.00"/>
+      <path class="edge-path ec-2" d="M 1081.25 163.00 L 1081.25 350.00"/>
+      <path class="edge-path ec-2" d="M 1583.25 163.00 L 1081.25 163.00"/>
+      <circle class="edge-arrow ea-2" cx="1081.25" cy="163.00" r="2.6"/>
+      <circle class="edge-arrow ea-2" cx="1081.25" cy="350.00" r="2.6"/>
     </g>
-    <g data-from="1" data-to="8">
-      <path class="edge-path ec-2" d="M 890.00 256.00 L 890.00 384.00"/>
-      <polygon class="edge-arrow ea-2" points="890.00,390.00 886.20,382.50 893.80,382.50"/>
+    <g data-from="58" data-bus="true">
+      <path class="edge-path ec-8" d="M 105.25 324.00 L 360.25 324.00"/>
+      <path class="edge-path ec-8" d="M 360.25 266.50 L 360.25 324.00"/>
+      <circle class="edge-arrow ea-8" cx="238.25" cy="324.00" r="2.6"/>
+      <circle class="edge-arrow ea-8" cx="354.25" cy="324.00" r="2.6"/>
     </g>
-    <g data-from="1" data-to="12">
-      <path class="edge-path ec-2" d="M 2623.50 256.00 L 2623.50 384.00"/>
-      <polygon class="edge-arrow ea-2" points="2623.50,390.00 2619.70,382.50 2627.30,382.50"/>
-    </g>
-    <g data-from="1" data-to="14">
-      <path class="edge-path ec-2" d="M 1928.50 256.00 L 1928.50 384.00"/>
-      <polygon class="edge-arrow ea-2" points="1928.50,390.00 1924.70,382.50 1932.30,382.50"/>
+    <g data-from="59" data-bus="true">
+      <path class="edge-path ec-10" d="M 458.25 324.00 L 583.25 324.00"/>
+      <path class="edge-path ec-10" d="M 583.25 262.50 L 583.25 324.00"/>
+      <circle class="edge-arrow ea-10" cx="577.25" cy="324.00" r="2.6"/>
     </g>
     <g data-from="1" data-to="33">
-      <path class="edge-path ec-2" d="M 2103.50 256.00 L 2103.50 384.00"/>
-      <polygon class="edge-arrow ea-2" points="2103.50,390.00 2099.70,382.50 2107.30,382.50"/>
+      <path class="edge-path ec-6" d="M 1889.25 176.00 L 1889.25 216.50"/>
+      <polygon class="edge-arrow ea-6" points="1889.25,222.50 1885.45,215.00 1893.05,215.00"/>
     </g>
     <g data-from="1" data-to="45">
-      <path class="edge-path ec-2" d="M 1249.50 256.00 L 1249.50 384.00"/>
-      <polygon class="edge-arrow ea-2" points="1249.50,390.00 1245.70,382.50 1253.30,382.50"/>
+      <path class="edge-path ec-6" d="M 2034.25 176.00 L 2034.25 216.50"/>
+      <polygon class="edge-arrow ea-6" points="2034.25,222.50 2030.45,215.00 2038.05,215.00"/>
     </g>
     <g data-from="1" data-to="46">
-      <path class="edge-path ec-2" d="M 1404.50 256.00 L 1404.50 384.00"/>
-      <polygon class="edge-arrow ea-2" points="1404.50,390.00 1400.70,382.50 1408.30,382.50"/>
-    </g>
-    <g data-from="1" data-to="49">
-      <path class="edge-path ec-2" d="M 2278.50 256.00 L 2278.50 384.00"/>
-      <polygon class="edge-arrow ea-2" points="2278.50,390.00 2274.70,382.50 2282.30,382.50"/>
-    </g>
-    <g data-from="1" data-to="50">
-      <path class="edge-path ec-2" d="M 1073.00 256.00 L 1073.00 384.00"/>
-      <polygon class="edge-arrow ea-2" points="1073.00,390.00 1069.20,382.50 1076.80,382.50"/>
+      <path class="edge-path ec-6" d="M 1744.25 176.00 L 1744.25 216.50"/>
+      <polygon class="edge-arrow ea-6" points="1744.25,222.50 1740.45,215.00 1748.05,215.00"/>
     </g>
     <g data-from="1" data-to="61">
-      <path class="edge-path ec-2" d="M 1741.00 256.00 L 1741.00 378.00"/>
-      <polygon class="edge-arrow ea-2" points="1741.00,384.00 1737.20,376.50 1744.80,376.50"/>
-    </g>
-    <g data-from="1" data-to="88">
-      <path class="edge-path ec-2" d="M 2458.50 256.00 L 2458.50 384.00"/>
-      <polygon class="edge-arrow ea-2" points="2458.50,390.00 2454.70,382.50 2462.30,382.50"/>
-    </g>
-    <g data-from="2" data-to="15">
-      <path class="edge-path ec-4" d="M 6087.00 256.00 L 6087.00 384.00"/>
-      <polygon class="edge-arrow ea-4" points="6087.00,390.00 6083.20,382.50 6090.80,382.50"/>
+      <path class="edge-path ec-6" d="M 2191.25 176.00 L 2191.25 209.00"/>
+      <polygon class="edge-arrow ea-6" points="2191.25,215.00 2187.45,207.50 2195.05,207.50"/>
     </g>
     <g data-from="2" data-to="58">
-      <path class="edge-path ec-4" d="M 5720.00 150.00 L 5720.00 186.00"/>
-      <polygon class="edge-arrow ea-4" points="5720.00,192.00 5716.20,184.50 5723.80,184.50"/>
+      <path class="edge-path ec-4" d="M 360.25 176.00 L 360.25 216.50"/>
+      <polygon class="edge-arrow ea-4" points="360.25,222.50 356.45,215.00 364.05,215.00"/>
     </g>
     <g data-from="2" data-to="59">
-      <path class="edge-path ec-4" d="M 6451.00 150.00 L 6451.00 186.00"/>
-      <polygon class="edge-arrow ea-4" points="6451.00,192.00 6447.20,184.50 6454.80,184.50"/>
+      <path class="edge-path ec-4" d="M 583.25 176.00 L 583.25 220.50"/>
+      <polygon class="edge-arrow ea-4" points="583.25,226.50 579.45,219.00 587.05,219.00"/>
     </g>
     <g data-from="2" data-to="62">
-      <path class="edge-path ec-4" d="M 6862.00 256.00 L 6862.00 384.00"/>
-      <polygon class="edge-arrow ea-4" points="6862.00,390.00 6858.20,382.50 6865.80,382.50"/>
+      <path class="edge-path ec-4" d="M 1752.25 311.00 L 1752.25 381.50"/>
+      <polygon class="edge-arrow ea-4" points="1752.25,387.50 1748.45,380.00 1756.05,380.00"/>
     </g>
     <g data-from="2" data-to="65">
-      <path class="edge-path ec-4" d="M 3118.50 256.00 L 3118.50 384.00"/>
-      <polygon class="edge-arrow ea-4" points="3118.50,390.00 3114.70,382.50 3122.30,382.50"/>
-    </g>
-    <g data-from="2" data-to="81">
-      <path class="edge-path ec-4" d="M 3960.00 150.00 L 3960.00 180.00"/>
-      <polygon class="edge-arrow ea-4" points="3960.00,186.00 3956.20,178.50 3963.80,178.50"/>
-    </g>
-    <g data-from="2" data-to="82">
-      <path class="edge-path ec-4" d="M 4169.00 150.00 L 4169.00 186.00"/>
-      <polygon class="edge-arrow ea-4" points="4169.00,192.00 4165.20,184.50 4172.80,184.50"/>
-    </g>
-    <g data-from="2" data-to="91">
-      <path class="edge-path ec-4" d="M 5015.00 256.00 L 5015.00 384.00"/>
-      <polygon class="edge-arrow ea-4" points="5015.00,390.00 5011.20,382.50 5018.80,382.50"/>
+      <path class="edge-path ec-4" d="M 1335.25 176.00 L 1335.25 216.50"/>
+      <polygon class="edge-arrow ea-4" points="1335.25,222.50 1331.45,215.00 1339.05,215.00"/>
     </g>
     <g data-from="2" data-to="93">
-      <path class="edge-path ec-4" d="M 2926.50 256.00 L 2926.50 384.00"/>
-      <polygon class="edge-arrow ea-4" points="2926.50,390.00 2922.70,382.50 2930.30,382.50"/>
-    </g>
-    <g data-from="3" data-to="15">
-      <path class="edge-path ec-3" d="M 6109.00 298.00 L 6109.00 384.00"/>
-      <polygon class="edge-arrow ea-3" points="6109.00,390.00 6105.20,382.50 6112.80,382.50"/>
+      <path class="edge-path ec-4" d="M 1516.25 176.00 L 1516.25 216.50"/>
+      <polygon class="edge-arrow ea-4" points="1516.25,222.50 1512.45,215.00 1520.05,215.00"/>
     </g>
     <g data-from="3" data-to="16">
-      <path class="edge-path ec-3" d="M 6505.50 298.00 L 6505.50 384.00"/>
-      <polygon class="edge-arrow ea-3" points="6505.50,390.00 6501.70,382.50 6509.30,382.50"/>
+      <path class="edge-path ec-0" d="M 822.25 324.00 L 822.25 381.50"/>
+      <polygon class="edge-arrow ea-0" points="822.25,387.50 818.45,380.00 826.05,380.00"/>
     </g>
     <g data-from="3" data-to="18">
-      <path class="edge-path ec-3" d="M 7530.50 298.00 L 7530.50 384.00"/>
-      <polygon class="edge-arrow ea-3" points="7530.50,390.00 7526.70,382.50 7534.30,382.50"/>
+      <path class="edge-path ec-0" d="M 1350.25 324.00 L 1350.25 381.50"/>
+      <polygon class="edge-arrow ea-0" points="1350.25,387.50 1346.45,380.00 1354.05,380.00"/>
     </g>
     <g data-from="3" data-to="19">
-      <path class="edge-path ec-3" d="M 6762.00 298.00 L 6762.00 384.00"/>
-      <polygon class="edge-arrow ea-3" points="6762.00,390.00 6758.20,382.50 6765.80,382.50"/>
+      <path class="edge-path ec-0" d="M 952.25 324.00 L 952.25 381.50"/>
+      <polygon class="edge-arrow ea-0" points="952.25,387.50 948.45,380.00 956.05,380.00"/>
     </g>
     <g data-from="3" data-to="27">
-      <path class="edge-path ec-3" d="M 6644.00 298.00 L 6644.00 384.00"/>
-      <polygon class="edge-arrow ea-3" points="6644.00,390.00 6640.20,382.50 6647.80,382.50"/>
+      <path class="edge-path ec-0" d="M 704.25 324.00 L 704.25 381.50"/>
+      <polygon class="edge-arrow ea-0" points="704.25,387.50 700.45,380.00 708.05,380.00"/>
     </g>
     <g data-from="3" data-to="32">
-      <path class="edge-path ec-3" d="M 7422.00 298.00 L 7422.00 384.00"/>
-      <polygon class="edge-arrow ea-3" points="7422.00,390.00 7418.20,382.50 7425.80,382.50"/>
+      <path class="edge-path ec-0" d="M 1061.25 324.00 L 1061.25 381.50"/>
+      <polygon class="edge-arrow ea-0" points="1061.25,387.50 1057.45,380.00 1065.05,380.00"/>
     </g>
     <g data-from="3" data-to="55">
-      <path class="edge-path ec-3" d="M 7681.50 298.00 L 7681.50 384.00"/>
-      <polygon class="edge-arrow ea-3" points="7681.50,390.00 7677.70,382.50 7685.30,382.50"/>
+      <path class="edge-path ec-0" d="M 1493.25 324.00 L 1493.25 381.50"/>
+      <polygon class="edge-arrow ea-0" points="1493.25,387.50 1489.45,380.00 1497.05,380.00"/>
     </g>
     <g data-from="3" data-to="56">
-      <path class="edge-path ec-3" d="M 7040.50 298.00 L 7040.50 384.00"/>
-      <polygon class="edge-arrow ea-3" points="7040.50,390.00 7036.70,382.50 7044.30,382.50"/>
+      <path class="edge-path ec-0" d="M 1204.25 324.00 L 1204.25 381.50"/>
+      <polygon class="edge-arrow ea-0" points="1204.25,387.50 1200.45,380.00 1208.05,380.00"/>
     </g>
     <g data-from="3" data-to="57">
-      <path class="edge-path ec-3" d="M 7832.50 298.00 L 7832.50 384.00"/>
-      <polygon class="edge-arrow ea-3" points="7832.50,390.00 7828.70,382.50 7836.30,382.50"/>
+      <path class="edge-path ec-0" d="M 1636.25 324.00 L 1636.25 381.50"/>
+      <polygon class="edge-arrow ea-0" points="1636.25,387.50 1632.45,380.00 1640.05,380.00"/>
     </g>
     <g data-from="3" data-to="62">
-      <path class="edge-path ec-3" d="M 6884.00 298.00 L 6884.00 384.00"/>
-      <polygon class="edge-arrow ea-3" points="6884.00,390.00 6880.20,382.50 6887.80,382.50"/>
+      <path class="edge-path ec-0" d="M 1740.25 324.00 L 1740.25 381.50"/>
+      <polygon class="edge-arrow ea-0" points="1740.25,387.50 1736.45,380.00 1744.05,380.00"/>
     </g>
     <g data-from="4" data-to="5">
-      <path class="edge-path ec-1" d="M 3687.00 284.00 L 3687.00 384.00"/>
-      <polygon class="edge-arrow ea-1" points="3687.00,390.00 3683.20,382.50 3690.80,382.50"/>
-    </g>
-    <g data-from="4" data-to="11">
-      <path class="edge-path ec-1" d="M 4570.00 284.00 L 4570.00 378.00"/>
-      <polygon class="edge-arrow ea-1" points="4570.00,384.00 4566.20,376.50 4573.80,376.50"/>
-    </g>
-    <g data-from="4" data-to="21">
-      <path class="edge-path ec-1" d="M 5158.00 284.00 L 5158.00 384.00"/>
-      <polygon class="edge-arrow ea-1" points="5158.00,390.00 5154.20,382.50 5161.80,382.50"/>
-    </g>
-    <g data-from="4" data-to="23">
-      <path class="edge-path ec-1" d="M 4041.00 284.00 L 4041.00 378.00"/>
-      <polygon class="edge-arrow ea-1" points="4041.00,384.00 4037.20,376.50 4044.80,376.50"/>
+      <path class="edge-path ec-9" d="M 235.25 176.00 L 235.25 216.50"/>
+      <polygon class="edge-arrow ea-9" points="235.25,222.50 231.45,215.00 239.05,215.00"/>
     </g>
     <g data-from="4" data-to="41">
-      <path class="edge-path ec-1" d="M 4410.00 284.00 L 4410.00 384.00"/>
-      <polygon class="edge-arrow ea-1" points="4410.00,390.00 4406.20,382.50 4413.80,382.50"/>
-    </g>
-    <g data-from="4" data-to="47">
-      <path class="edge-path ec-1" d="M 3523.00 284.00 L 3523.00 378.00"/>
-      <polygon class="edge-arrow ea-1" points="3523.00,384.00 3519.20,376.50 3526.80,376.50"/>
-    </g>
-    <g data-from="4" data-to="63">
-      <path class="edge-path ec-1" d="M 4781.50 284.00 L 4781.50 384.00"/>
-      <polygon class="edge-arrow ea-1" points="4781.50,390.00 4777.70,382.50 4785.30,382.50"/>
-    </g>
-    <g data-from="4" data-to="89">
-      <path class="edge-path ec-1" d="M 3843.00 284.00 L 3843.00 378.00"/>
-      <polygon class="edge-arrow ea-1" points="3843.00,384.00 3839.20,376.50 3846.80,376.50"/>
-    </g>
-    <g data-from="4" data-to="90">
-      <path class="edge-path ec-1" d="M 4250.00 284.00 L 4250.00 378.00"/>
-      <polygon class="edge-arrow ea-1" points="4250.00,384.00 4246.20,376.50 4253.80,376.50"/>
-    </g>
-    <g data-from="4" data-to="91">
-      <path class="edge-path ec-1" d="M 4993.00 284.00 L 4993.00 384.00"/>
-      <polygon class="edge-arrow ea-1" points="4993.00,390.00 4989.20,382.50 4996.80,382.50"/>
-    </g>
-    <g data-from="4" data-to="92">
-      <path class="edge-path ec-1" d="M 3315.50 284.00 L 3315.50 384.00"/>
-      <polygon class="edge-arrow ea-1" points="3315.50,390.00 3311.70,382.50 3319.30,382.50"/>
-    </g>
-    <g data-from="5" data-to="24">
-      <path class="edge-path ec-19" d="M 3515.00 462.00 L 3515.00 514.00"/>
-      <polygon class="edge-arrow ea-19" points="3515.00,520.00 3511.20,512.50 3518.80,512.50"/>
-    </g>
-    <g data-from="6" data-to="64">
-      <path class="edge-path ec-16" d="M 7730.00 150.00 L 7730.00 186.00"/>
-      <polygon class="edge-arrow ea-16" points="7730.00,192.00 7726.20,184.50 7733.80,184.50"/>
-    </g>
-    <g data-from="6" data-to="94">
-      <path class="edge-path ec-16" d="M 7902.00 150.00 L 7902.00 180.00"/>
-      <polygon class="edge-arrow ea-16" points="7902.00,186.00 7898.20,178.50 7905.80,178.50"/>
-    </g>
-    <g data-from="13" data-to="36">
-      <path class="edge-path ec-13" d="M 5499.00 462.00 L 5499.00 514.00"/>
-      <polygon class="edge-arrow ea-13" points="5499.00,520.00 5495.20,512.50 5502.80,512.50"/>
-    </g>
-    <g data-from="13" data-to="37">
-      <path class="edge-path ec-13" d="M 5693.00 462.00 L 5693.00 514.00"/>
-      <polygon class="edge-arrow ea-13" points="5693.00,520.00 5689.20,512.50 5696.80,512.50"/>
-    </g>
-    <g data-from="13" data-to="38">
-      <path class="edge-path ec-13" d="M 5887.00 462.00 L 5887.00 514.00"/>
-      <polygon class="edge-arrow ea-13" points="5887.00,520.00 5883.20,512.50 5890.80,512.50"/>
-    </g>
-    <g data-from="13" data-to="39">
-      <path class="edge-path ec-13" d="M 5305.00 462.00 L 5305.00 514.00"/>
-      <polygon class="edge-arrow ea-13" points="5305.00,520.00 5301.20,512.50 5308.80,512.50"/>
-    </g>
-    <g data-from="25" data-to="15">
-      <path class="edge-path ec-6" d="M 6120.00 312.00 L 6120.00 384.00"/>
-      <polygon class="edge-arrow ea-6" points="6120.00,390.00 6116.20,382.50 6123.80,382.50"/>
+      <path class="edge-path ec-9" d="M 110.25 176.00 L 110.25 216.50"/>
+      <polygon class="edge-arrow ea-9" points="110.25,222.50 106.45,215.00 114.05,215.00"/>
     </g>
     <g data-from="25" data-to="29">
-      <path class="edge-path ec-6" d="M 6758.00 164.00 L 6758.00 186.00"/>
-      <polygon class="edge-arrow ea-6" points="6758.00,192.00 6754.20,184.50 6761.80,184.50"/>
+      <path class="edge-path ec-7" d="M 859.25 189.00 L 859.25 220.50"/>
+      <polygon class="edge-arrow ea-7" points="859.25,226.50 855.45,219.00 863.05,219.00"/>
     </g>
     <g data-from="25" data-to="30">
-      <path class="edge-path ec-6" d="M 6269.00 164.00 L 6269.00 186.00"/>
-      <polygon class="edge-arrow ea-6" points="6269.00,192.00 6265.20,184.50 6272.80,184.50"/>
+      <path class="edge-path ec-7" d="M 717.25 189.00 L 717.25 220.50"/>
+      <polygon class="edge-arrow ea-7" points="717.25,226.50 713.45,219.00 721.05,219.00"/>
     </g>
     <g data-from="25" data-to="31">
-      <path class="edge-path ec-6" d="M 7415.00 164.00 L 7415.00 186.00"/>
-      <polygon class="edge-arrow ea-6" points="7415.00,192.00 7411.20,184.50 7418.80,184.50"/>
-    </g>
-    <g data-from="25" data-to="76">
-      <path class="edge-path ec-6" d="M 7074.00 164.00 L 7074.00 180.00"/>
-      <polygon class="edge-arrow ea-6" points="7074.00,186.00 7070.20,178.50 7077.80,178.50"/>
-    </g>
-    <g data-from="25" data-to="77">
-      <path class="edge-path ec-6" d="M 7265.00 164.00 L 7265.00 186.00"/>
-      <polygon class="edge-arrow ea-6" points="7265.00,192.00 7261.20,184.50 7268.80,184.50"/>
-    </g>
-    <g data-from="25" data-to="78">
-      <path class="edge-path ec-6" d="M 7569.00 164.00 L 7569.00 180.00"/>
-      <polygon class="edge-arrow ea-6" points="7569.00,186.00 7565.20,178.50 7572.80,178.50"/>
-    </g>
-    <g data-from="25" data-to="80">
-      <path class="edge-path ec-6" d="M 6600.00 164.00 L 6600.00 180.00"/>
-      <polygon class="edge-arrow ea-6" points="6600.00,186.00 6596.20,178.50 6603.80,178.50"/>
+      <path class="edge-path ec-7" d="M 1021.25 189.00 L 1021.25 220.50"/>
+      <polygon class="edge-arrow ea-7" points="1021.25,226.50 1017.45,219.00 1025.05,219.00"/>
     </g>
     <g data-from="29" data-to="17">
-      <path class="edge-path ec-9" d="M 6250.00 340.00 L 6250.00 384.00"/>
-      <polygon class="edge-arrow ea-9" points="6250.00,390.00 6246.20,382.50 6253.80,382.50"/>
+      <path class="edge-path ec-3" d="M 262.25 298.00 L 262.25 381.50"/>
+      <polygon class="edge-arrow ea-3" points="262.25,387.50 258.45,380.00 266.05,380.00"/>
     </g>
     <g data-from="29" data-to="19">
-      <path class="edge-path ec-9" d="M 6751.00 340.00 L 6751.00 384.00"/>
-      <polygon class="edge-arrow ea-9" points="6751.00,390.00 6747.20,382.50 6754.80,382.50"/>
+      <path class="edge-path ec-3" d="M 928.25 298.00 L 928.25 381.50"/>
+      <polygon class="edge-arrow ea-3" points="928.25,387.50 924.45,380.00 932.05,380.00"/>
     </g>
     <g data-from="29" data-to="27">
-      <path class="edge-path ec-9" d="M 6633.00 340.00 L 6633.00 384.00"/>
-      <polygon class="edge-arrow ea-9" points="6633.00,390.00 6629.20,382.50 6636.80,382.50"/>
+      <path class="edge-path ec-3" d="M 692.25 298.00 L 692.25 381.50"/>
+      <polygon class="edge-arrow ea-3" points="692.25,387.50 688.45,380.00 696.05,380.00"/>
     </g>
     <g data-from="29" data-to="28">
-      <path class="edge-path ec-9" d="M 6375.00 340.00 L 6375.00 384.00"/>
-      <polygon class="edge-arrow ea-9" points="6375.00,390.00 6371.20,382.50 6378.80,382.50"/>
+      <path class="edge-path ec-3" d="M 482.25 298.00 L 482.25 381.50"/>
+      <polygon class="edge-arrow ea-3" points="482.25,387.50 478.45,380.00 486.05,380.00"/>
     </g>
     <g data-from="29" data-to="32">
-      <path class="edge-path ec-9" d="M 7411.00 340.00 L 7411.00 384.00"/>
-      <polygon class="edge-arrow ea-9" points="7411.00,390.00 7407.20,382.50 7414.80,382.50"/>
+      <path class="edge-path ec-3" d="M 1037.25 298.00 L 1037.25 381.50"/>
+      <polygon class="edge-arrow ea-3" points="1037.25,387.50 1033.45,380.00 1041.05,380.00"/>
     </g>
     <g data-from="29" data-to="56">
-      <path class="edge-path ec-9" d="M 7029.50 340.00 L 7029.50 384.00"/>
-      <polygon class="edge-arrow ea-9" points="7029.50,390.00 7025.70,382.50 7033.30,382.50"/>
+      <path class="edge-path ec-3" d="M 1180.25 298.00 L 1180.25 381.50"/>
+      <polygon class="edge-arrow ea-3" points="1180.25,387.50 1176.45,380.00 1184.05,380.00"/>
     </g>
     <g data-from="29" data-to="62">
-      <path class="edge-path ec-9" d="M 6873.00 340.00 L 6873.00 384.00"/>
-      <polygon class="edge-arrow ea-9" points="6873.00,390.00 6869.20,382.50 6876.80,382.50"/>
+      <path class="edge-path ec-3" d="M 1728.25 298.00 L 1728.25 381.50"/>
+      <polygon class="edge-arrow ea-3" points="1728.25,387.50 1724.45,380.00 1732.05,380.00"/>
     </g>
     <g data-from="30" data-to="16">
-      <path class="edge-path ec-12" d="M 6494.50 326.00 L 6494.50 384.00"/>
-      <polygon class="edge-arrow ea-12" points="6494.50,390.00 6490.70,382.50 6498.30,382.50"/>
+      <path class="edge-path ec-5" d="M 810.25 337.00 L 810.25 381.50"/>
+      <polygon class="edge-arrow ea-5" points="810.25,387.50 806.45,380.00 814.05,380.00"/>
     </g>
     <g data-from="30" data-to="17">
-      <path class="edge-path ec-12" d="M 6239.00 326.00 L 6239.00 384.00"/>
-      <polygon class="edge-arrow ea-12" points="6239.00,390.00 6235.20,382.50 6242.80,382.50"/>
+      <path class="edge-path ec-5" d="M 250.25 337.00 L 250.25 381.50"/>
+      <polygon class="edge-arrow ea-5" points="250.25,387.50 246.45,380.00 254.05,380.00"/>
     </g>
     <g data-from="30" data-to="19">
-      <path class="edge-path ec-12" d="M 6740.00 326.00 L 6740.00 384.00"/>
-      <polygon class="edge-arrow ea-12" points="6740.00,390.00 6736.20,382.50 6743.80,382.50"/>
+      <path class="edge-path ec-5" d="M 916.25 337.00 L 916.25 381.50"/>
+      <polygon class="edge-arrow ea-5" points="916.25,387.50 912.45,380.00 920.05,380.00"/>
     </g>
     <g data-from="30" data-to="27">
-      <path class="edge-path ec-12" d="M 6622.00 326.00 L 6622.00 384.00"/>
-      <polygon class="edge-arrow ea-12" points="6622.00,390.00 6618.20,382.50 6625.80,382.50"/>
+      <path class="edge-path ec-5" d="M 680.25 337.00 L 680.25 381.50"/>
+      <polygon class="edge-arrow ea-5" points="680.25,387.50 676.45,380.00 684.05,380.00"/>
     </g>
     <g data-from="30" data-to="28">
-      <path class="edge-path ec-12" d="M 6353.00 326.00 L 6353.00 384.00"/>
-      <polygon class="edge-arrow ea-12" points="6353.00,390.00 6349.20,382.50 6356.80,382.50"/>
+      <path class="edge-path ec-5" d="M 470.25 337.00 L 470.25 381.50"/>
+      <polygon class="edge-arrow ea-5" points="470.25,387.50 466.45,380.00 474.05,380.00"/>
     </g>
     <g data-from="31" data-to="18">
-      <path class="edge-path ec-7" d="M 7541.50 312.00 L 7541.50 384.00"/>
-      <polygon class="edge-arrow ea-7" points="7541.50,390.00 7537.70,382.50 7545.30,382.50"/>
+      <path class="edge-path ec-1" d="M 1338.25 311.00 L 1338.25 381.50"/>
+      <polygon class="edge-arrow ea-1" points="1338.25,387.50 1334.45,380.00 1342.05,380.00"/>
     </g>
     <g data-from="31" data-to="19">
-      <path class="edge-path ec-7" d="M 6773.00 312.00 L 6773.00 384.00"/>
-      <polygon class="edge-arrow ea-7" points="6773.00,390.00 6769.20,382.50 6776.80,382.50"/>
+      <path class="edge-path ec-1" d="M 940.25 311.00 L 940.25 381.50"/>
+      <polygon class="edge-arrow ea-1" points="940.25,387.50 936.45,380.00 944.05,380.00"/>
     </g>
     <g data-from="31" data-to="20">
-      <path class="edge-path ec-7" d="M 7195.50 312.00 L 7195.50 384.00"/>
-      <polygon class="edge-arrow ea-7" points="7195.50,390.00 7191.70,382.50 7199.30,382.50"/>
+      <path class="edge-path ec-1" d="M 366.25 311.00 L 366.25 381.50"/>
+      <polygon class="edge-arrow ea-1" points="366.25,387.50 362.45,380.00 370.05,380.00"/>
     </g>
     <g data-from="31" data-to="32">
-      <path class="edge-path ec-7" d="M 7433.00 312.00 L 7433.00 384.00"/>
-      <polygon class="edge-arrow ea-7" points="7433.00,390.00 7429.20,382.50 7436.80,382.50"/>
+      <path class="edge-path ec-1" d="M 1049.25 311.00 L 1049.25 381.50"/>
+      <polygon class="edge-arrow ea-1" points="1049.25,387.50 1045.45,380.00 1053.05,380.00"/>
     </g>
     <g data-from="31" data-to="54">
-      <path class="edge-path ec-7" d="M 7309.50 312.00 L 7309.50 384.00"/>
-      <polygon class="edge-arrow ea-7" points="7309.50,390.00 7305.70,382.50 7313.30,382.50"/>
+      <path class="edge-path ec-1" d="M 589.25 311.00 L 589.25 381.50"/>
+      <polygon class="edge-arrow ea-1" points="589.25,387.50 585.45,380.00 593.05,380.00"/>
     </g>
     <g data-from="31" data-to="55">
-      <path class="edge-path ec-7" d="M 7692.50 312.00 L 7692.50 384.00"/>
-      <polygon class="edge-arrow ea-7" points="7692.50,390.00 7688.70,382.50 7696.30,382.50"/>
+      <path class="edge-path ec-1" d="M 1481.25 311.00 L 1481.25 381.50"/>
+      <polygon class="edge-arrow ea-1" points="1481.25,387.50 1477.45,380.00 1485.05,380.00"/>
     </g>
     <g data-from="31" data-to="56">
-      <path class="edge-path ec-7" d="M 7051.50 312.00 L 7051.50 384.00"/>
-      <polygon class="edge-arrow ea-7" points="7051.50,390.00 7047.70,382.50 7055.30,382.50"/>
+      <path class="edge-path ec-1" d="M 1192.25 311.00 L 1192.25 381.50"/>
+      <polygon class="edge-arrow ea-1" points="1192.25,387.50 1188.45,380.00 1196.05,380.00"/>
     </g>
     <g data-from="31" data-to="57">
-      <path class="edge-path ec-7" d="M 7843.50 312.00 L 7843.50 384.00"/>
-      <polygon class="edge-arrow ea-7" points="7843.50,390.00 7839.70,382.50 7847.30,382.50"/>
-    </g>
-    <g data-from="33" data-to="26">
-      <path class="edge-path ec-14" d="M 2013.00 490.00 L 2013.00 514.00"/>
-      <polygon class="edge-arrow ea-14" points="2013.00,520.00 2009.20,512.50 2016.80,512.50"/>
-    </g>
-    <g data-from="33" data-to="35">
-      <path class="edge-path ec-14" d="M 2193.00 490.00 L 2193.00 520.00"/>
-      <polygon class="edge-arrow ea-14" points="2193.00,526.00 2189.20,518.50 2196.80,518.50"/>
-    </g>
-    <g data-from="33" data-to="51">
-      <path class="edge-path ec-14" d="M 2373.00 490.00 L 2373.00 514.00"/>
-      <polygon class="edge-arrow ea-14" points="2373.00,520.00 2369.20,512.50 2376.80,512.50"/>
-    </g>
-    <g data-from="33" data-to="52">
-      <path class="edge-path ec-14" d="M 2560.00 490.00 L 2560.00 514.00"/>
-      <polygon class="edge-arrow ea-14" points="2560.00,520.00 2556.20,512.50 2563.80,512.50"/>
+      <path class="edge-path ec-1" d="M 1624.25 311.00 L 1624.25 381.50"/>
+      <polygon class="edge-arrow ea-1" points="1624.25,387.50 1620.45,380.00 1628.05,380.00"/>
     </g>
     <g data-from="40" data-to="5">
-      <path class="edge-path ec-0" d="M 3676.00 270.00 L 3676.00 384.00"/>
-      <polygon class="edge-arrow ea-0" points="3676.00,390.00 3672.20,382.50 3679.80,382.50"/>
-    </g>
-    <g data-from="40" data-to="11">
-      <path class="edge-path ec-0" d="M 4559.00 270.00 L 4559.00 378.00"/>
-      <polygon class="edge-arrow ea-0" points="4559.00,384.00 4555.20,376.50 4562.80,376.50"/>
-    </g>
-    <g data-from="40" data-to="12">
-      <path class="edge-path ec-0" d="M 2634.50 270.00 L 2634.50 384.00"/>
-      <polygon class="edge-arrow ea-0" points="2634.50,390.00 2630.70,382.50 2638.30,382.50"/>
-    </g>
-    <g data-from="40" data-to="14">
-      <path class="edge-path ec-0" d="M 1939.50 270.00 L 1939.50 384.00"/>
-      <polygon class="edge-arrow ea-0" points="1939.50,390.00 1935.70,382.50 1943.30,382.50"/>
+      <path class="edge-path ec-2" d="M 259.25 163.00 L 259.25 216.50"/>
+      <polygon class="edge-arrow ea-2" points="259.25,222.50 255.45,215.00 263.05,215.00"/>
     </g>
     <g data-from="40" data-to="19">
-      <path class="edge-path ec-0" d="M 6729.00 270.00 L 6729.00 384.00"/>
-      <polygon class="edge-arrow ea-0" points="6729.00,390.00 6725.20,382.50 6732.80,382.50"/>
-    </g>
-    <g data-from="40" data-to="22">
-      <path class="edge-path ec-0" d="M 2760.50 476.00 L 2760.50 520.00"/>
-      <polygon class="edge-arrow ea-0" points="2760.50,526.00 2756.70,518.50 2764.30,518.50"/>
-    </g>
-    <g data-from="40" data-to="23">
-      <path class="edge-path ec-0" d="M 4030.00 270.00 L 4030.00 378.00"/>
-      <polygon class="edge-arrow ea-0" points="4030.00,384.00 4026.20,376.50 4033.80,376.50"/>
+      <path class="edge-path ec-2" d="M 964.25 350.00 L 964.25 381.50"/>
+      <polygon class="edge-arrow ea-2" points="964.25,387.50 960.45,380.00 968.05,380.00"/>
     </g>
     <g data-from="40" data-to="33">
-      <path class="edge-path ec-0" d="M 2114.50 270.00 L 2114.50 384.00"/>
-      <polygon class="edge-arrow ea-0" points="2114.50,390.00 2110.70,382.50 2118.30,382.50"/>
+      <path class="edge-path ec-2" d="M 1877.25 163.00 L 1877.25 216.50"/>
+      <polygon class="edge-arrow ea-2" points="1877.25,222.50 1873.45,215.00 1881.05,215.00"/>
     </g>
     <g data-from="40" data-to="45">
-      <path class="edge-path ec-0" d="M 1260.50 270.00 L 1260.50 384.00"/>
-      <polygon class="edge-arrow ea-0" points="1260.50,390.00 1256.70,382.50 1264.30,382.50"/>
+      <path class="edge-path ec-2" d="M 2022.25 163.00 L 2022.25 216.50"/>
+      <polygon class="edge-arrow ea-2" points="2022.25,222.50 2018.45,215.00 2026.05,215.00"/>
     </g>
     <g data-from="40" data-to="46">
-      <path class="edge-path ec-0" d="M 1415.50 270.00 L 1415.50 384.00"/>
-      <polygon class="edge-arrow ea-0" points="1415.50,390.00 1411.70,382.50 1419.30,382.50"/>
-    </g>
-    <g data-from="40" data-to="49">
-      <path class="edge-path ec-0" d="M 2289.50 270.00 L 2289.50 384.00"/>
-      <polygon class="edge-arrow ea-0" points="2289.50,390.00 2285.70,382.50 2293.30,382.50"/>
+      <path class="edge-path ec-2" d="M 1732.25 163.00 L 1732.25 216.50"/>
+      <polygon class="edge-arrow ea-2" points="1732.25,222.50 1728.45,215.00 1736.05,215.00"/>
     </g>
     <g data-from="40" data-to="56">
-      <path class="edge-path ec-0" d="M 7018.50 270.00 L 7018.50 384.00"/>
-      <polygon class="edge-arrow ea-0" points="7018.50,390.00 7014.70,382.50 7022.30,382.50"/>
+      <path class="edge-path ec-2" d="M 1216.25 350.00 L 1216.25 381.50"/>
+      <polygon class="edge-arrow ea-2" points="1216.25,387.50 1212.45,380.00 1220.05,380.00"/>
     </g>
     <g data-from="40" data-to="65">
-      <path class="edge-path ec-0" d="M 3107.50 270.00 L 3107.50 384.00"/>
-      <polygon class="edge-arrow ea-0" points="3107.50,390.00 3103.70,382.50 3111.30,382.50"/>
-    </g>
-    <g data-from="40" data-to="68">
-      <path class="edge-path ec-0" d="M 1846.50 476.00 L 1846.50 520.00"/>
-      <polygon class="edge-arrow ea-0" points="1846.50,526.00 1842.70,518.50 1850.30,518.50"/>
-    </g>
-    <g data-from="40" data-to="88">
-      <path class="edge-path ec-0" d="M 2469.50 270.00 L 2469.50 384.00"/>
-      <polygon class="edge-arrow ea-0" points="2469.50,390.00 2465.70,382.50 2473.30,382.50"/>
-    </g>
-    <g data-from="40" data-to="92">
-      <path class="edge-path ec-0" d="M 3304.50 270.00 L 3304.50 384.00"/>
-      <polygon class="edge-arrow ea-0" points="3304.50,390.00 3300.70,382.50 3308.30,382.50"/>
+      <path class="edge-path ec-2" d="M 1347.25 163.00 L 1347.25 216.50"/>
+      <polygon class="edge-arrow ea-2" points="1347.25,222.50 1343.45,215.00 1351.05,215.00"/>
     </g>
     <g data-from="40" data-to="93">
-      <path class="edge-path ec-0" d="M 2915.50 270.00 L 2915.50 384.00"/>
-      <polygon class="edge-arrow ea-0" points="2915.50,390.00 2911.70,382.50 2919.30,382.50"/>
-    </g>
-    <g data-from="41" data-to="42">
-      <path class="edge-path ec-5" d="M 4029.00 476.00 L 4029.00 520.00"/>
-      <polygon class="edge-arrow ea-5" points="4029.00,526.00 4025.20,518.50 4032.80,518.50"/>
-    </g>
-    <g data-from="41" data-to="43">
-      <path class="edge-path ec-5" d="M 4242.00 476.00 L 4242.00 520.00"/>
-      <polygon class="edge-arrow ea-5" points="4242.00,526.00 4238.20,518.50 4245.80,518.50"/>
-    </g>
-    <g data-from="41" data-to="44">
-      <path class="edge-path ec-5" d="M 4440.00 476.00 L 4440.00 520.00"/>
-      <polygon class="edge-arrow ea-5" points="4440.00,526.00 4436.20,518.50 4443.80,518.50"/>
-    </g>
-    <g data-from="41" data-to="69">
-      <path class="edge-path ec-5" d="M 4590.00 476.00 L 4590.00 520.00"/>
-      <polygon class="edge-arrow ea-5" points="4590.00,526.00 4586.20,518.50 4593.80,518.50"/>
-    </g>
-    <g data-from="41" data-to="70">
-      <path class="edge-path ec-5" d="M 4748.00 476.00 L 4748.00 514.00"/>
-      <polygon class="edge-arrow ea-5" points="4748.00,520.00 4744.20,512.50 4751.80,512.50"/>
-    </g>
-    <g data-from="41" data-to="71">
-      <path class="edge-path ec-5" d="M 4928.00 476.00 L 4928.00 520.00"/>
-      <polygon class="edge-arrow ea-5" points="4928.00,526.00 4924.20,518.50 4931.80,518.50"/>
-    </g>
-    <g data-from="41" data-to="72">
-      <path class="edge-path ec-5" d="M 5111.00 476.00 L 5111.00 520.00"/>
-      <polygon class="edge-arrow ea-5" points="5111.00,526.00 5107.20,518.50 5114.80,518.50"/>
-    </g>
-    <g data-from="41" data-to="73">
-      <path class="edge-path ec-5" d="M 3691.00 476.00 L 3691.00 520.00"/>
-      <polygon class="edge-arrow ea-5" points="3691.00,526.00 3687.20,518.50 3694.80,518.50"/>
-    </g>
-    <g data-from="41" data-to="74">
-      <path class="edge-path ec-5" d="M 3845.00 476.00 L 3845.00 520.00"/>
-      <polygon class="edge-arrow ea-5" points="3845.00,526.00 3841.20,518.50 3848.80,518.50"/>
-    </g>
-    <g data-from="45" data-to="9">
-      <path class="edge-path ec-0" d="M 113.00 462.00 L 113.00 520.00"/>
-      <polygon class="edge-arrow ea-0" points="113.00,526.00 109.20,518.50 116.80,518.50"/>
-    </g>
-    <g data-from="46" data-to="10">
-      <path class="edge-path ec-10" d="M 707.00 476.00 L 707.00 520.00"/>
-      <polygon class="edge-arrow ea-10" points="707.00,526.00 703.20,518.50 710.80,518.50"/>
-    </g>
-    <g data-from="46" data-to="34">
-      <path class="edge-path ec-10" d="M 883.00 476.00 L 883.00 520.00"/>
-      <polygon class="edge-arrow ea-10" points="883.00,526.00 879.20,518.50 886.80,518.50"/>
-    </g>
-    <g data-from="46" data-to="83">
-      <path class="edge-path ec-10" d="M 1074.00 476.00 L 1074.00 514.00"/>
-      <polygon class="edge-arrow ea-10" points="1074.00,520.00 1070.20,512.50 1077.80,512.50"/>
-    </g>
-    <g data-from="46" data-to="84">
-      <path class="edge-path ec-10" d="M 1298.00 476.00 L 1298.00 514.00"/>
-      <polygon class="edge-arrow ea-10" points="1298.00,520.00 1294.20,512.50 1301.80,512.50"/>
-    </g>
-    <g data-from="46" data-to="85">
-      <path class="edge-path ec-10" d="M 1522.00 476.00 L 1522.00 506.00"/>
-      <polygon class="edge-arrow ea-10" points="1522.00,512.00 1518.20,504.50 1525.80,504.50"/>
-    </g>
-    <g data-from="46" data-to="86">
-      <path class="edge-path ec-10" d="M 300.00 476.00 L 300.00 514.00"/>
-      <polygon class="edge-arrow ea-10" points="300.00,520.00 296.20,512.50 303.80,512.50"/>
-    </g>
-    <g data-from="46" data-to="87">
-      <path class="edge-path ec-10" d="M 502.00 476.00 L 502.00 520.00"/>
-      <polygon class="edge-arrow ea-10" points="502.00,526.00 498.20,518.50 505.80,518.50"/>
+      <path class="edge-path ec-2" d="M 1528.25 163.00 L 1528.25 216.50"/>
+      <polygon class="edge-arrow ea-2" points="1528.25,222.50 1524.45,215.00 1532.05,215.00"/>
     </g>
     <g data-from="58" data-to="13">
-      <path class="edge-path ec-8" d="M 5321.00 284.00 L 5321.00 378.00"/>
-      <polygon class="edge-arrow ea-8" points="5321.00,384.00 5317.20,376.50 5324.80,376.50"/>
-    </g>
-    <g data-from="58" data-to="15">
-      <path class="edge-path ec-8" d="M 6098.00 284.00 L 6098.00 384.00"/>
-      <polygon class="edge-arrow ea-8" points="6098.00,390.00 6094.20,382.50 6101.80,382.50"/>
+      <path class="edge-path ec-8" d="M 105.25 324.00 L 105.25 370.00"/>
+      <polygon class="edge-arrow ea-8" points="105.25,376.00 101.45,368.50 109.05,368.50"/>
     </g>
     <g data-from="58" data-to="17">
-      <path class="edge-path ec-8" d="M 6228.00 284.00 L 6228.00 384.00"/>
-      <polygon class="edge-arrow ea-8" points="6228.00,390.00 6224.20,382.50 6231.80,382.50"/>
+      <path class="edge-path ec-8" d="M 238.25 324.00 L 238.25 381.50"/>
+      <polygon class="edge-arrow ea-8" points="238.25,387.50 234.45,380.00 242.05,380.00"/>
     </g>
     <g data-from="58" data-to="20">
-      <path class="edge-path ec-8" d="M 7184.50 284.00 L 7184.50 384.00"/>
-      <polygon class="edge-arrow ea-8" points="7184.50,390.00 7180.70,382.50 7188.30,382.50"/>
-    </g>
-    <g data-from="58" data-to="21">
-      <path class="edge-path ec-8" d="M 5180.00 284.00 L 5180.00 384.00"/>
-      <polygon class="edge-arrow ea-8" points="5180.00,390.00 5176.20,382.50 5183.80,382.50"/>
-    </g>
-    <g data-from="58" data-to="53">
-      <path class="edge-path ec-8" d="M 5514.00 284.00 L 5514.00 378.00"/>
-      <polygon class="edge-arrow ea-8" points="5514.00,384.00 5510.20,376.50 5517.80,376.50"/>
-    </g>
-    <g data-from="58" data-to="75">
-      <path class="edge-path ec-8" d="M 5720.00 284.00 L 5720.00 384.00"/>
-      <polygon class="edge-arrow ea-8" points="5720.00,390.00 5716.20,382.50 5723.80,382.50"/>
-    </g>
-    <g data-from="58" data-to="79">
-      <path class="edge-path ec-8" d="M 5922.00 284.00 L 5922.00 370.00"/>
-      <polygon class="edge-arrow ea-8" points="5922.00,376.00 5918.20,368.50 5925.80,368.50"/>
+      <path class="edge-path ec-8" d="M 354.25 324.00 L 354.25 381.50"/>
+      <polygon class="edge-arrow ea-8" points="354.25,387.50 350.45,380.00 358.05,380.00"/>
     </g>
     <g data-from="59" data-to="28">
-      <path class="edge-path ec-17" d="M 6364.00 354.00 L 6364.00 384.00"/>
-      <polygon class="edge-arrow ea-17" points="6364.00,390.00 6360.20,382.50 6367.80,382.50"/>
+      <path class="edge-path ec-10" d="M 458.25 324.00 L 458.25 381.50"/>
+      <polygon class="edge-arrow ea-10" points="458.25,387.50 454.45,380.00 462.05,380.00"/>
     </g>
     <g data-from="59" data-to="54">
-      <path class="edge-path ec-17" d="M 7298.50 354.00 L 7298.50 384.00"/>
-      <polygon class="edge-arrow ea-17" points="7298.50,390.00 7294.70,382.50 7302.30,382.50"/>
+      <path class="edge-path ec-10" d="M 577.25 324.00 L 577.25 381.50"/>
+      <polygon class="edge-arrow ea-10" points="577.25,387.50 573.45,380.00 581.05,380.00"/>
     </g>
     <g data-from="60" data-to="5">
-      <path class="edge-path ec-11" d="M 3698.00 298.00 L 3698.00 384.00"/>
-      <polygon class="edge-arrow ea-11" points="3698.00,390.00 3694.20,382.50 3701.80,382.50"/>
-    </g>
-    <g data-from="60" data-to="11">
-      <path class="edge-path ec-11" d="M 4581.00 298.00 L 4581.00 378.00"/>
-      <polygon class="edge-arrow ea-11" points="4581.00,384.00 4577.20,376.50 4584.80,376.50"/>
-    </g>
-    <g data-from="60" data-to="15">
-      <path class="edge-path ec-11" d="M 6076.00 298.00 L 6076.00 384.00"/>
-      <polygon class="edge-arrow ea-11" points="6076.00,390.00 6072.20,382.50 6079.80,382.50"/>
-    </g>
-    <g data-from="60" data-to="21">
-      <path class="edge-path ec-11" d="M 5169.00 298.00 L 5169.00 384.00"/>
-      <polygon class="edge-arrow ea-11" points="5169.00,390.00 5165.20,382.50 5172.80,382.50"/>
-    </g>
-    <g data-from="60" data-to="23">
-      <path class="edge-path ec-11" d="M 4052.00 298.00 L 4052.00 378.00"/>
-      <polygon class="edge-arrow ea-11" points="4052.00,384.00 4048.20,376.50 4055.80,376.50"/>
-    </g>
-    <g data-from="60" data-to="63">
-      <path class="edge-path ec-11" d="M 4792.50 298.00 L 4792.50 384.00"/>
-      <polygon class="edge-arrow ea-11" points="4792.50,390.00 4788.70,382.50 4796.30,382.50"/>
-    </g>
-    <g data-from="60" data-to="91">
-      <path class="edge-path ec-11" d="M 5004.00 298.00 L 5004.00 384.00"/>
-      <polygon class="edge-arrow ea-11" points="5004.00,390.00 5000.20,382.50 5007.80,382.50"/>
-    </g>
-    <g data-from="61" data-to="22">
-      <path class="edge-path ec-15" d="M 2749.50 462.00 L 2749.50 520.00"/>
-      <polygon class="edge-arrow ea-15" points="2749.50,526.00 2745.70,518.50 2753.30,518.50"/>
-    </g>
-    <g data-from="61" data-to="48">
-      <path class="edge-path ec-15" d="M 1698.00 462.00 L 1698.00 520.00"/>
-      <polygon class="edge-arrow ea-15" points="1698.00,526.00 1694.20,518.50 1701.80,518.50"/>
-    </g>
-    <g data-from="61" data-to="68">
-      <path class="edge-path ec-15" d="M 1835.50 462.00 L 1835.50 520.00"/>
-      <polygon class="edge-arrow ea-15" points="1835.50,526.00 1831.70,518.50 1839.30,518.50"/>
-    </g>
-    <g data-from="65" data-to="66">
-      <path class="edge-path ec-18" d="M 3130.00 462.00 L 3130.00 514.00"/>
-      <polygon class="edge-arrow ea-18" points="3130.00,520.00 3126.20,512.50 3133.80,512.50"/>
-    </g>
-    <g data-from="65" data-to="67">
-      <path class="edge-path ec-18" d="M 3313.00 462.00 L 3313.00 514.00"/>
-      <polygon class="edge-arrow ea-18" points="3313.00,520.00 3309.20,512.50 3316.80,512.50"/>
-    </g>
-    <g data-from="93" data-to="95">
-      <path class="edge-path ec-1" d="M 2950.00 462.00 L 2950.00 514.00"/>
-      <polygon class="edge-arrow ea-1" points="2950.00,520.00 2946.20,512.50 2953.80,512.50"/>
+      <path class="edge-path ec-11" d="M 247.25 189.00 L 247.25 216.50"/>
+      <polygon class="edge-arrow ea-11" points="247.25,222.50 243.45,215.00 251.05,215.00"/>
     </g>
   </g>
   <g id="nodes">
     <g class="node-class" data-id="1" data-type="CLASS">
-      <rect x="1773.00" y="192.00" width="130.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="1838.00" y="210.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="1838.00" dy="0">Open Wheel (1)</tspan>
+      <rect x="1892.75" y="87.50" width="125.00" height="44.00" rx="6.00" ry="6.00"/>
+      <text x="1955.25" y="102.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="1955.25" dy="0">Open Wheel (1)</tspan>
+        <tspan class="node-sub" x="1955.25" dy="14.0">+6 series</tspan>
       </text>
     </g>
     <g class="node-class" data-id="2" data-type="CLASS">
-      <rect x="4962.00" y="86.00" width="84.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="5004.00" y="104.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="5004.00" dy="0">GT (2)</tspan>
+      <rect x="1195.75" y="87.50" width="89.00" height="44.00" rx="6.00" ry="6.00"/>
+      <text x="1240.25" y="102.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="1240.25" dy="0">GT (2)</tspan>
+        <tspan class="node-sub" x="1240.25" dy="14.0">+4 series</tspan>
       </text>
     </g>
     <g class="node-class" data-id="3" data-type="CLASS">
-      <rect x="6835.00" y="192.00" width="122.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="6896.00" y="210.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="6896.00" dy="0">Prototype (3)</tspan>
+      <rect x="1091.25" y="222.50" width="118.00" height="44.00" rx="6.00" ry="6.00"/>
+      <text x="1150.25" y="237.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="1150.25" dy="0">Prototype (3)</tspan>
+        <tspan class="node-sub" x="1150.25" dy="14.0">+1 series</tspan>
       </text>
     </g>
     <g class="node-class" data-id="4" data-type="CLASS">
-      <rect x="4341.50" y="192.00" width="137.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="4410.00" y="210.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="4410.00" dy="0">Touring Car (4)</tspan>
+      <rect x="44.25" y="87.50" width="132.00" height="44.00" rx="6.00" ry="6.00"/>
+      <text x="110.25" y="102.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="110.25" dy="0">Touring Car (4)</tspan>
+        <tspan class="node-sub" x="110.25" dy="14.0">+9 series</tspan>
       </text>
     </g>
     <g class="node-class" data-id="5" data-type="CLASS">
-      <rect x="3637.00" y="390.00" width="100.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="3687.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="3687.00" dy="0">NASCAR (5)</tspan>
+      <rect x="199.25" y="222.50" width="96.00" height="44.00" rx="6.00" ry="6.00"/>
+      <text x="247.25" y="237.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="247.25" dy="0">NASCAR (5)</tspan>
+        <tspan class="node-sub" x="247.25" dy="14.0">+1 series</tspan>
       </text>
     </g>
     <g class="node-class" data-id="6" data-type="CLASS">
-      <rect x="7725.50" y="86.00" width="181.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="7816.00" y="104.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="7816.00" dy="0">Motorcycle Racing (6)</tspan>
+      <rect x="2037.75" y="87.50" width="175.00" height="44.00" rx="6.00" ry="6.00"/>
+      <text x="2125.25" y="102.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="2125.25" dy="0">Motorcycle Racing (6)</tspan>
+        <tspan class="node-sub" x="2125.25" dy="14.0">+2 series</tspan>
       </text>
     </g>
     <g class="node-class" data-id="7" data-type="CLASS">
-      <rect x="7932.00" y="86.00" width="144.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="8004.00" y="104.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="8004.00" dy="0">Truck Racing (7)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="8" data-type="SERIES">
-      <rect x="824.00" y="390.00" width="132.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="890.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="890.00" dy="0">Formula 1 (8)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="9" data-type="SERIES">
-      <rect x="32.00" y="526.00" width="162.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="113.00" y="544.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="113.00" dy="0">FIA Formula 2 (9)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="10" data-type="SERIES">
-      <rect x="622.50" y="526.00" width="169.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="707.00" y="544.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="707.00" dy="0">FIA Formula 3 (10)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="11" data-type="SERIES">
-      <rect x="4478.00" y="384.00" width="184.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="4570.00" y="400.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="4570.00" dy="0">Australian Supercars</tspan>
-        <tspan x="4570.00" dy="16.0">(11)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="12" data-type="SERIES">
-      <rect x="2559.00" y="390.00" width="140.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="2629.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="2629.00" dy="0">Formula E (12)</tspan>
+      <rect x="2232.75" y="91.50" width="139.00" height="36.00" rx="6.00" ry="6.00"/>
+      <text x="2302.25" y="109.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="2302.25" dy="0">Truck Racing (7)</tspan>
       </text>
     </g>
     <g class="node-class" data-id="13" data-type="CLASS">
-      <rect x="5241.50" y="384.00" width="159.00" height="48.00" rx="6.00" ry="6.00"/>
-      <text x="5321.00" y="400.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="5321.00" dy="0">GT World Challenge</tspan>
-        <tspan x="5321.00" dy="16.0">(13)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="14" data-type="SERIES">
-      <rect x="1849.50" y="390.00" width="169.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="1934.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="1934.00" dy="0">Super Formula (14)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="15" data-type="SERIES">
-      <rect x="6032.00" y="390.00" width="132.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="6098.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="6098.00" dy="0">Super GT (15)</tspan>
+      <rect x="28.25" y="376.00" width="154.00" height="59.00" rx="6.00" ry="6.00"/>
+      <text x="105.25" y="390.75" text-anchor="middle" dominant-baseline="central">
+        <tspan x="105.25" dy="0">GT World Challenge</tspan>
+        <tspan x="105.25" dy="15.5">(13)</tspan>
+        <tspan class="node-sub" x="105.25" dy="14.0">+4 series</tspan>
       </text>
     </g>
     <g class="node-class" data-id="16" data-type="CLASS">
-      <rect x="6439.00" y="390.00" width="122.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="6500.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="6500.00" dy="0">Hypercar (16)</tspan>
+      <rect x="757.25" y="387.50" width="118.00" height="36.00" rx="6.00" ry="6.00"/>
+      <text x="816.25" y="405.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="816.25" dy="0">Hypercar (16)</tspan>
       </text>
     </g>
     <g class="node-class" data-id="17" data-type="CLASS">
-      <rect x="6189.00" y="390.00" width="100.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="6239.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="6239.00" dy="0">LMGT3 (17)</tspan>
+      <rect x="202.25" y="387.50" width="96.00" height="36.00" rx="6.00" ry="6.00"/>
+      <text x="250.25" y="405.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="250.25" dy="0">LMGT3 (17)</tspan>
       </text>
     </g>
     <g class="node-class" data-id="18" data-type="CLASS">
-      <rect x="7493.50" y="390.00" width="85.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="7536.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="7536.00" dy="0">GTP (18)</tspan>
+      <rect x="1302.25" y="387.50" width="84.00" height="36.00" rx="6.00" ry="6.00"/>
+      <text x="1344.25" y="405.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="1344.25" dy="0">GTP (18)</tspan>
       </text>
     </g>
     <g class="node-class" data-id="19" data-type="CLASS">
-      <rect x="6704.50" y="390.00" width="93.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="6751.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="6751.00" dy="0">LMP2 (19)</tspan>
+      <rect x="895.75" y="387.50" width="89.00" height="36.00" rx="6.00" ry="6.00"/>
+      <text x="940.25" y="405.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="940.25" dy="0">LMP2 (19)</tspan>
       </text>
     </g>
     <g class="node-class" data-id="20" data-type="CLASS">
-      <rect x="7147.50" y="390.00" width="85.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="7190.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="7190.00" dy="0">GTD (20)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="21" data-type="SERIES">
-      <rect x="5121.50" y="390.00" width="95.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="5169.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="5169.00" dy="0">DTM (21)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="22" data-type="SERIES">
-      <rect x="2666.50" y="526.00" width="177.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="2755.00" y="544.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="2755.00" dy="0">IndyCar Series (22)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="23" data-type="SERIES">
-      <rect x="3949.00" y="384.00" width="184.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="4041.00" y="400.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="4041.00" dy="0">Stock Car Pro Series</tspan>
-        <tspan x="4041.00" dy="16.0">(23)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="24" data-type="SERIES">
-      <rect x="3423.00" y="520.00" width="184.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="3515.00" y="536.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="3515.00" dy="0">NASCAR Brasil Series</tspan>
-        <tspan x="3515.00" dy="16.0">(24)</tspan>
+      <rect x="318.25" y="387.50" width="84.00" height="36.00" rx="6.00" ry="6.00"/>
+      <text x="360.25" y="405.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="360.25" dy="0">GTD (20)</tspan>
       </text>
     </g>
     <g class="node-class" data-id="25" data-type="CLASS">
-      <rect x="6836.50" y="80.00" width="159.00" height="48.00" rx="6.00" ry="6.00"/>
-      <text x="6916.00" y="96.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="6916.00" dy="0">Multi-Class</tspan>
-        <tspan x="6916.00" dy="16.0">Championships (25)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="26" data-type="SERIES">
-      <rect x="1932.00" y="520.00" width="162.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="2013.00" y="536.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="2013.00" dy="0">Brazilian F4</tspan>
-        <tspan x="2013.00" dy="16.0">Championship (26)</tspan>
+      <rect x="782.25" y="80.00" width="154.00" height="59.00" rx="6.00" ry="6.00"/>
+      <text x="859.25" y="94.75" text-anchor="middle" dominant-baseline="central">
+        <tspan x="859.25" dy="0">Multi-Class</tspan>
+        <tspan x="859.25" dy="15.5">Championships (25)</tspan>
+        <tspan class="node-sub" x="859.25" dy="14.0">+5 series</tspan>
       </text>
     </g>
     <g class="node-class" data-id="27" data-type="CLASS">
-      <rect x="6586.50" y="390.00" width="93.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="6633.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="6633.00" dy="0">LMP1 (27)</tspan>
+      <rect x="647.75" y="387.50" width="89.00" height="36.00" rx="6.00" ry="6.00"/>
+      <text x="692.25" y="405.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="692.25" dy="0">LMP1 (27)</tspan>
       </text>
     </g>
     <g class="node-class" data-id="28" data-type="CLASS">
-      <rect x="6314.00" y="390.00" width="100.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="6364.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="6364.00" dy="0">LMGTE (28)</tspan>
+      <rect x="422.25" y="387.50" width="96.00" height="36.00" rx="6.00" ry="6.00"/>
+      <text x="470.25" y="405.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="470.25" dy="0">LMGTE (28)</tspan>
       </text>
     </g>
     <g class="node-series" data-id="29" data-type="SERIES">
-      <rect x="6706.50" y="192.00" width="103.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="6758.00" y="210.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="6758.00" dy="0">ELMS (29)</tspan>
+      <rect x="809.75" y="226.50" width="99.00" height="36.00" rx="18.00" ry="18.00"/>
+      <text x="859.25" y="244.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="859.25" dy="0">ELMS (29)</tspan>
       </text>
     </g>
     <g class="node-series" data-id="30" data-type="SERIES">
-      <rect x="6206.50" y="192.00" width="125.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="6269.00" y="210.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="6269.00" dy="0">FIA WEC (30)</tspan>
+      <rect x="657.25" y="226.50" width="120.00" height="36.00" rx="18.00" ry="18.00"/>
+      <text x="717.25" y="244.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="717.25" dy="0">FIA WEC (30)</tspan>
       </text>
     </g>
     <g class="node-series" data-id="31" data-type="SERIES">
-      <rect x="7363.50" y="192.00" width="103.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="7415.00" y="210.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="7415.00" dy="0">IMSA (31)</tspan>
+      <rect x="971.75" y="226.50" width="99.00" height="36.00" rx="18.00" ry="18.00"/>
+      <text x="1021.25" y="244.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="1021.25" dy="0">IMSA (31)</tspan>
       </text>
     </g>
     <g class="node-class" data-id="32" data-type="CLASS">
-      <rect x="7375.50" y="390.00" width="93.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="7422.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="7422.00" dy="0">LMP3 (32)</tspan>
+      <rect x="1004.75" y="387.50" width="89.00" height="36.00" rx="6.00" ry="6.00"/>
+      <text x="1049.25" y="405.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="1049.25" dy="0">LMP3 (32)</tspan>
       </text>
     </g>
     <g class="node-class" data-id="33" data-type="CLASS">
-      <rect x="2044.00" y="390.00" width="130.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="2109.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="2109.00" dy="0">Formula 4 (33)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="34" data-type="SERIES">
-      <rect x="817.00" y="526.00" width="132.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="883.00" y="544.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="883.00" dy="0">W Series (34)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="35" data-type="SERIES">
-      <rect x="2119.50" y="526.00" width="147.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="2193.00" y="544.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="2193.00" dy="0">F1 Academy (35)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="36" data-type="SERIES">
-      <rect x="5414.50" y="520.00" width="169.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="5499.00" y="536.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="5499.00" dy="0">GT World Challenge</tspan>
-        <tspan x="5499.00" dy="16.0">America (36)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="37" data-type="SERIES">
-      <rect x="5608.50" y="520.00" width="169.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="5693.00" y="536.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="5693.00" dy="0">GT World Challenge</tspan>
-        <tspan x="5693.00" dy="16.0">Australia (37)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="38" data-type="SERIES">
-      <rect x="5802.50" y="520.00" width="169.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="5887.00" y="536.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="5887.00" dy="0">GT World Challenge</tspan>
-        <tspan x="5887.00" dy="16.0">Asia (38)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="39" data-type="SERIES">
-      <rect x="5220.50" y="520.00" width="169.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="5305.00" y="536.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="5305.00" dy="0">GT World Challenge</tspan>
-        <tspan x="5305.00" dy="16.0">Europe (39)</tspan>
+      <rect x="1820.75" y="222.50" width="125.00" height="44.00" rx="6.00" ry="6.00"/>
+      <text x="1883.25" y="237.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="1883.25" dy="0">Formula 4 (33)</tspan>
+        <tspan class="node-sub" x="1883.25" dy="14.0">+4 series</tspan>
       </text>
     </g>
     <g class="node-class" data-id="40" data-type="CLASS">
-      <rect x="2716.00" y="192.00" width="144.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="2788.00" y="210.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="2788.00" dy="0">Spec Series (40)</tspan>
+      <rect x="1513.75" y="87.50" width="139.00" height="44.00" rx="6.00" ry="6.00"/>
+      <text x="1583.25" y="102.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="1583.25" dy="0">Spec Series (40)</tspan>
+        <tspan class="node-sub" x="1583.25" dy="14.0">+9 series</tspan>
       </text>
     </g>
     <g class="node-class" data-id="41" data-type="CLASS">
-      <rect x="4367.50" y="390.00" width="85.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="4410.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="4410.00" dy="0">TCR (41)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="42" data-type="SERIES">
-      <rect x="3940.50" y="526.00" width="177.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="4029.00" y="544.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="4029.00" dy="0">TCR World Tour (42)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="43" data-type="SERIES">
-      <rect x="4142.50" y="526.00" width="199.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="4242.00" y="544.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="4242.00" dy="0">TCR South America (43)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="44" data-type="SERIES">
-      <rect x="4366.50" y="526.00" width="147.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="4440.00" y="544.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="4440.00" dy="0">TCR Brazil (44)</tspan>
+      <rect x="62.25" y="222.50" width="96.00" height="44.00" rx="6.00" ry="6.00"/>
+      <text x="110.25" y="237.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="110.25" dy="0">TCR (41)</tspan>
+        <tspan class="node-sub" x="110.25" dy="14.0">+20 series</tspan>
       </text>
     </g>
     <g class="node-class" data-id="45" data-type="CLASS">
-      <rect x="1190.00" y="390.00" width="130.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="1255.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="1255.00" dy="0">Formula 2 (45)</tspan>
+      <rect x="1965.75" y="222.50" width="125.00" height="44.00" rx="6.00" ry="6.00"/>
+      <text x="2028.25" y="237.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="2028.25" dy="0">Formula 2 (45)</tspan>
+        <tspan class="node-sub" x="2028.25" dy="14.0">+1 series</tspan>
       </text>
     </g>
     <g class="node-class" data-id="46" data-type="CLASS">
-      <rect x="1345.00" y="390.00" width="130.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="1410.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="1410.00" dy="0">Formula 3 (46)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="47" data-type="SERIES">
-      <rect x="3434.50" y="384.00" width="177.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="3523.00" y="400.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="3523.00" dy="0">British Touring Car</tspan>
-        <tspan x="3523.00" dy="16.0">Championship (47)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="48" data-type="SERIES">
-      <rect x="1646.50" y="526.00" width="103.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="1698.00" y="544.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="1698.00" dy="0">CART (48)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="49" data-type="SERIES">
-      <rect x="2199.50" y="390.00" width="169.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="2284.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="2284.00" dy="0">A1 Grand Prix (49)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="50" data-type="SERIES">
-      <rect x="981.00" y="390.00" width="184.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="1073.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="1073.00" dy="0">EuroBOSS Series (50)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="51" data-type="SERIES">
-      <rect x="2292.00" y="520.00" width="162.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="2373.00" y="536.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="2373.00" dy="0">Italian F4</tspan>
-        <tspan x="2373.00" dy="16.0">Championship (51)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="52" data-type="SERIES">
-      <rect x="2479.00" y="520.00" width="162.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="2560.00" y="536.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="2560.00" dy="0">British F4</tspan>
-        <tspan x="2560.00" dy="16.0">Championship (52)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="53" data-type="SERIES">
-      <rect x="5425.50" y="384.00" width="177.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="5514.00" y="400.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="5514.00" dy="0">Intercontinental GT</tspan>
-        <tspan x="5514.00" dy="16.0">Challenge (53)</tspan>
+      <rect x="1675.75" y="222.50" width="125.00" height="44.00" rx="6.00" ry="6.00"/>
+      <text x="1738.25" y="237.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="1738.25" dy="0">Formula 3 (46)</tspan>
+        <tspan class="node-sub" x="1738.25" dy="14.0">+7 series</tspan>
       </text>
     </g>
     <g class="node-class" data-id="54" data-type="CLASS">
-      <rect x="7257.50" y="390.00" width="93.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="7304.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="7304.00" dy="0">GTLM (54)</tspan>
+      <rect x="538.75" y="387.50" width="89.00" height="36.00" rx="6.00" ry="6.00"/>
+      <text x="583.25" y="405.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="583.25" dy="0">GTLM (54)</tspan>
       </text>
     </g>
     <g class="node-class" data-id="55" data-type="CLASS">
-      <rect x="7603.50" y="390.00" width="167.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="7687.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="7687.00" dy="0">IMSA Prototype (55)</tspan>
+      <rect x="1406.75" y="387.50" width="161.00" height="36.00" rx="6.00" ry="6.00"/>
+      <text x="1487.25" y="405.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="1487.25" dy="0">IMSA Prototype (55)</tspan>
       </text>
     </g>
     <g class="node-class" data-id="56" data-type="CLASS">
-      <rect x="6948.00" y="390.00" width="174.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="7035.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="7035.00" dy="0">Formula Le Mans (56)</tspan>
+      <rect x="1114.25" y="387.50" width="168.00" height="36.00" rx="6.00" ry="6.00"/>
+      <text x="1198.25" y="405.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="1198.25" dy="0">Formula Le Mans (56)</tspan>
       </text>
     </g>
     <g class="node-class" data-id="57" data-type="CLASS">
-      <rect x="7795.50" y="390.00" width="85.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="7838.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="7838.00" dy="0">DPi (57)</tspan>
+      <rect x="1588.25" y="387.50" width="84.00" height="36.00" rx="6.00" ry="6.00"/>
+      <text x="1630.25" y="405.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="1630.25" dy="0">DPi (57)</tspan>
       </text>
     </g>
     <g class="node-class" data-id="58" data-type="CLASS">
-      <rect x="5677.50" y="192.00" width="85.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="5720.00" y="210.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="5720.00" dy="0">GT3 (58)</tspan>
+      <rect x="315.75" y="222.50" width="89.00" height="44.00" rx="6.00" ry="6.00"/>
+      <text x="360.25" y="237.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="360.25" dy="0">GT3 (58)</tspan>
+        <tspan class="node-sub" x="360.25" dy="14.0">+5 series</tspan>
       </text>
     </g>
     <g class="node-class" data-id="59" data-type="CLASS">
-      <rect x="6408.50" y="192.00" width="85.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="6451.00" y="210.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="6451.00" dy="0">GTE (59)</tspan>
+      <rect x="541.25" y="226.50" width="84.00" height="36.00" rx="6.00" ry="6.00"/>
+      <text x="583.25" y="244.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="583.25" dy="0">GTE (59)</tspan>
       </text>
     </g>
     <g class="node-class" data-id="60" data-type="CLASS">
-      <rect x="4711.00" y="186.00" width="152.00" height="48.00" rx="6.00" ry="6.00"/>
-      <text x="4787.00" y="202.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="4787.00" dy="0">Silhouette Racing</tspan>
-        <tspan x="4787.00" dy="16.0">Class (60)</tspan>
+      <rect x="196.25" y="80.00" width="146.00" height="59.00" rx="6.00" ry="6.00"/>
+      <text x="269.25" y="94.75" text-anchor="middle" dominant-baseline="central">
+        <tspan x="269.25" dy="0">Silhouette Racing</tspan>
+        <tspan x="269.25" dy="15.5">Class (60)</tspan>
+        <tspan class="node-sub" x="269.25" dy="14.0">+6 series</tspan>
       </text>
     </g>
     <g class="node-class" data-id="61" data-type="CLASS">
-      <rect x="1657.50" y="384.00" width="167.00" height="48.00" rx="6.00" ry="6.00"/>
-      <text x="1741.00" y="400.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="1741.00" dy="0">North American Open</tspan>
-        <tspan x="1741.00" dy="16.0">Wheel (61)</tspan>
+      <rect x="2110.75" y="215.00" width="161.00" height="59.00" rx="6.00" ry="6.00"/>
+      <text x="2191.25" y="229.75" text-anchor="middle" dominant-baseline="central">
+        <tspan x="2191.25" dy="0">North American Open</tspan>
+        <tspan x="2191.25" dy="15.5">Wheel (61)</tspan>
+        <tspan class="node-sub" x="2191.25" dy="14.0">+3 series</tspan>
       </text>
     </g>
     <g class="node-class" data-id="62" data-type="CLASS">
-      <rect x="6823.00" y="390.00" width="100.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="6873.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="6873.00" dy="0">LMGT1 (62)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="63" data-type="SERIES">
-      <rect x="4687.50" y="390.00" width="199.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="4787.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="4787.00" dy="0">Turismo Carretera (63)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="64" data-type="SERIES">
-      <rect x="7671.50" y="192.00" width="117.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="7730.00" y="210.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="7730.00" dy="0">MotoGP (64)</tspan>
+      <rect x="1692.25" y="387.50" width="96.00" height="36.00" rx="6.00" ry="6.00"/>
+      <text x="1740.25" y="405.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="1740.25" dy="0">LMGT1 (62)</tspan>
       </text>
     </g>
     <g class="node-class" data-id="65" data-type="CLASS">
-      <rect x="3041.00" y="390.00" width="144.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="3113.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="3113.00" dy="0">Porsche Cup (65)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="66" data-type="SERIES">
-      <rect x="3056.50" y="520.00" width="147.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="3130.00" y="536.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="3130.00" dy="0">Porsche Mobil 1</tspan>
-        <tspan x="3130.00" dy="16.0">Supercup (66)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="67" data-type="SERIES">
-      <rect x="3228.50" y="520.00" width="169.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="3313.00" y="536.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="3313.00" dy="0">Porsche Cup Brasil</tspan>
-        <tspan x="3313.00" dy="16.0">(67)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="68" data-type="SERIES">
-      <rect x="1775.00" y="526.00" width="132.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="1841.00" y="544.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="1841.00" dy="0">Indy NXT (68)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="69" data-type="SERIES">
-      <rect x="4538.50" y="526.00" width="103.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="4590.00" y="544.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="4590.00" dy="0">WTCR (69)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="70" data-type="SERIES">
-      <rect x="4667.00" y="520.00" width="162.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="4748.00" y="536.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="4748.00" dy="0">TCR International</tspan>
-        <tspan x="4748.00" dy="16.0">Series (70)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="71" data-type="SERIES">
-      <rect x="4854.50" y="526.00" width="147.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="4928.00" y="544.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="4928.00" dy="0">TCR Europe (71)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="72" data-type="SERIES">
-      <rect x="5026.50" y="526.00" width="169.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="5111.00" y="544.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="5111.00" dy="0">TCR Australia (72)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="73" data-type="SERIES">
-      <rect x="3632.50" y="526.00" width="117.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="3691.00" y="544.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="3691.00" dy="0">TCR UK (73)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="74" data-type="SERIES">
-      <rect x="3775.00" y="526.00" width="140.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="3845.00" y="544.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="3845.00" dy="0">TCR Italy (74)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="75" data-type="SERIES">
-      <rect x="5628.00" y="390.00" width="184.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="5720.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="5720.00" dy="0">ADAC GT Masters (75)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="76" data-type="SERIES">
-      <rect x="6982.00" y="186.00" width="184.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="7074.00" y="202.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="7074.00" dy="0">Asian Le Mans Series</tspan>
-        <tspan x="7074.00" dy="16.0">(76)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="77" data-type="SERIES">
-      <rect x="7191.50" y="192.00" width="147.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="7265.00" y="210.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="7265.00" dy="0">24H Series (77)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="78" data-type="SERIES">
-      <rect x="7492.00" y="186.00" width="154.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="7569.00" y="202.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="7569.00" dy="0">American Le Mans</tspan>
-        <tspan x="7569.00" dy="16.0">Series (78)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="79" data-type="SERIES">
-      <rect x="5837.50" y="376.00" width="169.00" height="64.00" rx="32.00" ry="32.00"/>
-      <text x="5922.00" y="392.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="5922.00" dy="0">Campeonato</tspan>
-        <tspan x="5922.00" dy="16.0">Sudamericano de GT</tspan>
-        <tspan x="5922.00" dy="16.0">(79)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="80" data-type="SERIES">
-      <rect x="6519.00" y="186.00" width="162.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="6600.00" y="202.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="6600.00" dy="0">World Sportscar</tspan>
-        <tspan x="6600.00" dy="16.0">Championship (80)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="81" data-type="SERIES">
-      <rect x="3871.50" y="186.00" width="177.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="3960.00" y="202.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="3960.00" dy="0">FIA GT Championship</tspan>
-        <tspan x="3960.00" dy="16.0">(81)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="82" data-type="SERIES">
-      <rect x="4073.50" y="192.00" width="191.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="4169.00" y="210.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="4169.00" dy="0">GT Winter Series (82)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="83" data-type="SERIES">
-      <rect x="974.50" y="520.00" width="199.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="1074.00" y="536.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="1074.00" dy="0">Formula 3 Sudamericana</tspan>
-        <tspan x="1074.00" dy="16.0">(83)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="84" data-type="SERIES">
-      <rect x="1198.50" y="520.00" width="199.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="1298.00" y="536.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="1298.00" dy="0">FIA Formula 3 European</tspan>
-        <tspan x="1298.00" dy="16.0">Championship (84)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="85" data-type="SERIES">
-      <rect x="1422.50" y="512.00" width="199.00" height="64.00" rx="32.00" ry="32.00"/>
-      <text x="1522.00" y="528.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="1522.00" dy="0">FIA European Formula 3</tspan>
-        <tspan x="1522.00" dy="16.0">Championship</tspan>
-        <tspan x="1522.00" dy="16.0">(1975–1984) (85)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="86" data-type="SERIES">
-      <rect x="219.00" y="520.00" width="162.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="300.00" y="536.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="300.00" dy="0">Euroformula Open</tspan>
-        <tspan x="300.00" dy="16.0">Championship (86)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="87" data-type="SERIES">
-      <rect x="406.50" y="526.00" width="191.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="502.00" y="544.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="502.00" dy="0">GB3 Championship (87)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="88" data-type="SERIES">
-      <rect x="2394.00" y="390.00" width="140.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="2464.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="2464.00" dy="0">Eurocup-3 (88)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="89" data-type="SERIES">
-      <rect x="3762.00" y="384.00" width="162.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="3843.00" y="400.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="3843.00" dy="0">World Touring Car</tspan>
-        <tspan x="3843.00" dy="16.0">Championship (89)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="90" data-type="SERIES">
-      <rect x="4158.00" y="384.00" width="184.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="4250.00" y="400.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="4250.00" dy="0">European Touring Car</tspan>
-        <tspan x="4250.00" dy="16.0">Championship (90)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="91" data-type="SERIES">
-      <rect x="4912.00" y="390.00" width="184.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="5004.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="5004.00" dy="0">Trans-Am Series (91)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="92" data-type="SERIES">
-      <rect x="3210.50" y="390.00" width="199.00" height="36.00" rx="18.00" ry="18.00"/>
-      <text x="3310.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="3310.00" dy="0">Audi Sport TT Cup (92)</tspan>
+      <rect x="1271.75" y="222.50" width="139.00" height="44.00" rx="6.00" ry="6.00"/>
+      <text x="1341.25" y="237.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="1341.25" dy="0">Porsche Cup (65)</tspan>
+        <tspan class="node-sub" x="1341.25" dy="14.0">+13 series</tspan>
       </text>
     </g>
     <g class="node-class" data-id="93" data-type="CLASS">
-      <rect x="2826.50" y="390.00" width="189.00" height="36.00" rx="6.00" ry="6.00"/>
-      <text x="2921.00" y="408.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="2921.00" dy="0">Ferrari Challenge (93)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="94" data-type="SERIES">
-      <rect x="7813.50" y="186.00" width="177.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="7902.00" y="202.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="7902.00" dy="0">FIM Endurance World</tspan>
-        <tspan x="7902.00" dy="16.0">Championship (94)</tspan>
-      </text>
-    </g>
-    <g class="node-series" data-id="95" data-type="SERIES">
-      <rect x="2869.00" y="520.00" width="162.00" height="48.00" rx="24.00" ry="24.00"/>
-      <text x="2950.00" y="536.00" text-anchor="middle" dominant-baseline="central">
-        <tspan x="2950.00" dy="0">Ferrari Challenge</tspan>
-        <tspan x="2950.00" dy="16.0">Europe (95)</tspan>
+      <rect x="1431.25" y="222.50" width="182.00" height="44.00" rx="6.00" ry="6.00"/>
+      <text x="1522.25" y="237.50" text-anchor="middle" dominant-baseline="central">
+        <tspan x="1522.25" dy="0">Ferrari Challenge (93)</tspan>
+        <tspan class="node-sub" x="1522.25" dy="14.0">+1 series</tspan>
       </text>
     </g>
   </g>

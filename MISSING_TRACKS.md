@@ -33,7 +33,7 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | :--- | :--- |
 | **Baskerville Raceway** | GT World Challenge Australia |
 | **Lowood Airfield Circuit** | Australian Supercars |
-| **One Raceway (Wakefield Park)** | GT World Challenge Australia |
+| **One Raceway (Wakefield Park)** | GT World Challenge Australia, Porsche Carrera Cup Australia |
 
 ## Austria
 
@@ -94,14 +94,18 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | :--- | :--- |
 | **Beijing International Street Circuit (Yizhuang / Jingkai)** | A1 Grand Prix |
 | **Beijing Olympic Green Circuit** | Formula E |
-| **Chengdu Goldenport Circuit** | A1 Grand Prix |
-| **Chengdu Tianfu International Circuit** | TCR World Tour |
-| **Goldenport Park Circuit (Beijing)** | World Touring Car Championship |
-| **Shanghai Tianma Circuit** | World Touring Car Championship |
+| **Chengdu Goldenport Circuit** | A1 Grand Prix, Porsche Carrera Cup Asia |
+| **Chengdu Tianfu International Circuit** | TCR World Tour, TCR Asia Series, TCR China Touring Car Championship |
+| **Goldenport Park Circuit (Beijing)** | World Touring Car Championship, Porsche Carrera Cup Asia |
+| **Guangdong International Circuit** | TCR China Touring Car Championship |
+| **Jiangsu Wantrack International Circuit** | TCR China Touring Car Championship |
+| **Ordos International Circuit** | Porsche Carrera Cup Asia, TCR China Touring Car Championship |
+| **Shanghai Tianma Circuit** | World Touring Car Championship, TCR Asia Series, TCR China Touring Car Championship |
+| **Tianjin V1 International Circuit** | Porsche Carrera Cup Asia |
 | **Wuhan Street Circuit** | WTCR |
-| **Zhejiang International Circuit** | TCR International Series |
-| **Zhuhai International Circuit** | A1 Grand Prix, Asian Le Mans Series, FIA GT Championship, FIM Endurance World Championship |
-| **Zhuzhou International Circuit** | TCR World Tour |
+| **Zhejiang International Circuit** | TCR International Series, TCR Asia Series, TCR China Touring Car Championship |
+| **Zhuhai International Circuit** | A1 Grand Prix, Asian Le Mans Series, FIA GT Championship, FIM Endurance World Championship, Porsche Carrera Cup Asia, TCR Asia Series, TCR China Touring Car Championship |
+| **Zhuzhou International Circuit** | TCR World Tour, Porsche Carrera Cup Asia, TCR Asia Series, TCR China Touring Car Championship |
 
 ## Croatia
 
@@ -113,19 +117,25 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 
 | Track Name | Categories |
 | :--- | :--- |
-| **Autodrom Most** | WTCR, ADAC GT Masters, FIM Endurance World Championship |
+| **Autodrom Most** | WTCR, ADAC GT Masters, FIM Endurance World Championship, Porsche Carrera Cup Germany, TCR Eastern Europe Trophy, ADAC TCR Germany |
 
 ## Denmark
 
 | Track Name | Categories |
 | :--- | :--- |
-| **Ring Djursland** | FIA European Formula 3 Championship (1975–1984) |
+| **Aarhus Street Circuit (Classic Race Aarhus)** | TCR Denmark |
+| **Bellahøj Park (Copenhagen Street Circuit)** | TCR Denmark |
+| **FDM Jyllandsringen** | Porsche Carrera Cup Scandinavia, TCR Denmark, TCR Scandinavia |
+| **Padborg Park** | TCR Denmark |
+| **Ring Djursland** | FIA European Formula 3 Championship (1975–1984), TCR Denmark |
 
 ## Finland
 
 | Track Name | Categories |
 | :--- | :--- |
-| **Helsinki Thunder** | DTM, FIA GT Championship |
+| **Ahvenisto Race Circuit** | Porsche Carrera Cup Scandinavia |
+| **Alastaro Circuit** | Porsche Carrera Cup Scandinavia, TCR Scandinavia |
+| **Helsinki Thunder** | DTM, FIA GT Championship, Porsche Carrera Cup Germany |
 | **Imatra Circuit** | MotoGP |
 | **Pyynikki Circuit (Tampere)** | MotoGP |
 
@@ -135,14 +145,17 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | :--- | :--- |
 | **Anneau du Rhin** | WTCR |
 | **Autodrome de Linas-Montlhéry** | World Sportscar Championship |
+| **Circuit d'Albi (Le Séquestre)** | Porsche Carrera Cup France |
 | **Circuit d'Albi (Les Planques)** | MotoGP |
-| **Circuit de Charade (Clermont-Ferrand)** | Formula 1, MotoGP, World Sportscar Championship |
-| **Circuit de Croix-en-Ternois** | FIA European Formula 3 Championship (1975–1984) |
+| **Circuit de Charade (Clermont-Ferrand)** | Formula 1, MotoGP, World Sportscar Championship, Porsche Carrera Cup France |
+| **Circuit de Croix-en-Ternois** | FIA European Formula 3 Championship (1975–1984), Porsche Carrera Cup France |
 | **Circuit de la Châtre** | FIA European Formula 3 Championship (1975–1984) |
+| **Circuit de Lédenon** | Porsche Carrera Cup France |
 | **Circuit de Reims-Gueux** | Formula 1, MotoGP, World Sportscar Championship |
+| **Circuit du Val de Vienne** | Porsche Carrera Cup France |
 | **Circuit Pau-Arnos** | WTCR |
 | **Mont Ventoux Hillclimb** | European Touring Car Championship |
-| **Rouen-Les-Essarts** | Formula 1, MotoGP |
+| **Rouen-Les-Essarts** | Formula 1, MotoGP, Porsche Carrera Cup France |
 
 ## Georgia
 
@@ -157,6 +170,7 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | **Fliegerhorst Erding** | DTM |
 | **Karl-Marx-Allee Circuit (Berlin Street Circuit)** | Formula E |
 | **Kassel-Calden Circuit** | FIA European Formula 3 Championship (1975–1984) |
+| **Regio-Ring (Lahr Airport)** | Porsche Carrera Cup Germany |
 | **Siegerlandring** | DTM |
 | **Solitudering** | MotoGP |
 
@@ -164,7 +178,7 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 
 | Track Name | Categories |
 | :--- | :--- |
-| **Balaton Park Circuit** | Formula 4, TCR, GT, MotoGP, Ferrari Challenge Europe |
+| **Balaton Park Circuit** | Formula 4, TCR, GT, MotoGP, Ferrari Challenge Europe, TCR Eastern Europe Trophy |
 | **Népliget Park (Budapest)** | European Touring Car Championship |
 
 ## India
@@ -177,29 +191,36 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 
 | Track Name | Categories |
 | :--- | :--- |
-| **Sentul International Circuit** | A1 Grand Prix, MotoGP |
+| **Sentul International Circuit** | A1 Grand Prix, MotoGP, Porsche Carrera Cup Asia |
 
 ## Italy
 
 | Track Name | Categories |
 | :--- | :--- |
+| **Autodromo di Franciacorta** | Porsche Carrera Cup Italy |
 | **Autodromo di Pergusa** | TCR Italy, 24H Series, World Sportscar Championship, FIA GT Championship, FIA European Formula 3 Championship (1975–1984), European Touring Car Championship, Ferrari Challenge Europe |
 | **Circuito del Garda** | World Sportscar Championship |
 | **Circuito Stradale del Mugello** | World Sportscar Championship |
 | **Pescara Circuit** | Formula 1, World Sportscar Championship |
 | **Piccolo Circuito delle Madonie (Targa Florio)** | World Sportscar Championship |
 
+## Luxembourg
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Circuit Goodyear (Colmar-Berg)** | TCR BeNeLux |
+
 ## Macau
 
 | Track Name | Categories |
 | :--- | :--- |
-| **Guia Circuit** | TCR World Tour, WTCR, TCR International Series, TCR Australia, World Touring Car Championship |
+| **Guia Circuit** | TCR World Tour, WTCR, TCR International Series, TCR Australia, World Touring Car Championship, Porsche Carrera Cup Asia, TCR Asia Series, TCR China Touring Car Championship |
 
 ## Malaysia
 
 | Track Name | Categories |
 | :--- | :--- |
-| **Johor Circuit** | MotoGP, Open Wheel, GT, Touring Car, FIM Endurance World Championship |
+| **Johor Circuit** | MotoGP, Open Wheel, GT, Touring Car, FIM Endurance World Championship, Porsche Carrera Cup Asia |
 | **Putrajaya Street Circuit** | Formula E |
 | **Shah Alam Circuit** | MotoGP, World Sportscar Championship |
 
@@ -221,6 +242,19 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | :--- | :--- |
 | **Hampton Downs Motorsport Park** | GT World Challenge Australia |
 | **Highlands Motorsport Park** | GT World Challenge Australia |
+
+## Norway
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Rudskogen Motorsenter** | Porsche Carrera Cup Scandinavia, TCR Denmark, TCR Scandinavia |
+| **Vålerbanen** | Porsche Carrera Cup Scandinavia |
+
+## Poland
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Tor Poznań** | TCR Eastern Europe Trophy |
 
 ## Portugal
 
@@ -248,6 +282,12 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | :--- | :--- |
 | **Moscow Street Circuit** | Formula E |
 
+## Saudi Arabia
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Reem International Circuit** | Porsche Carrera Cup Middle East |
+
 ## Serbia
 
 | Track Name | Categories |
@@ -272,7 +312,8 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 
 | Track Name | Categories |
 | :--- | :--- |
-| **Inje Speedium** | TCR World Tour, Asian Le Mans Series |
+| **Inje Speedium** | TCR World Tour, Asian Le Mans Series, Porsche Carrera Cup Asia, TCR Asia Series |
+| **Taebaek Racing Park** | Porsche Carrera Cup Asia |
 
 ## Spain
 
@@ -280,19 +321,28 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | :--- | :--- |
 | **Circuit de Pedralbes** | Formula 1 |
 | **Circuito de Albacete** | Euroformula Open Championship, FIM Endurance World Championship |
-| **Circuito de Navarra** | 24H Series, GT Winter Series |
+| **Circuito de Navarra** | 24H Series, GT Winter Series, Porsche Carrera Cup France, TCR Spain |
 | **Montjuïc Circuit** | Formula 1, MotoGP, FIM Endurance World Championship |
 
 ## Sweden
 
 | Track Name | Categories |
 | :--- | :--- |
+| **Åre Östersund Airport** | Porsche Carrera Cup Scandinavia |
+| **Drivecenter Arena (Skellefteå Drive Center)** | Porsche Carrera Cup Scandinavia, TCR Scandinavia |
+| **Falkenbergs Motorbana** | Porsche Carrera Cup Scandinavia, TCR Denmark, TCR Scandinavia |
+| **Göteborg City Race** | Porsche Carrera Cup Scandinavia |
 | **Hedemora Circuit** | MotoGP |
-| **Karlskoga Motorstadion (Gelleråsen)** | MotoGP, FIA European Formula 3 Championship (1975–1984), European Touring Car Championship |
+| **Karlskoga Motorstadion (Gelleråsen)** | MotoGP, FIA European Formula 3 Championship (1975–1984), European Touring Car Championship, Porsche Carrera Cup Scandinavia, TCR Scandinavia |
 | **Kinnekulle Ring** | FIA European Formula 3 Championship (1975–1984) |
-| **Mantorp Park** | FIA European Formula 3 Championship (1975–1984), European Touring Car Championship |
+| **Ljungbyheds Motorbana** | TCR Scandinavia |
+| **Mantorp Park** | FIA European Formula 3 Championship (1975–1984), European Touring Car Championship, Porsche Carrera Cup Scandinavia, TCR Scandinavia |
 | **Råbelövsbanan (Kristianstad)** | MotoGP, World Sportscar Championship |
-| **Ring Knutstorp** | FIA European Formula 3 Championship (1975–1984) |
+| **Ring Knutstorp** | FIA European Formula 3 Championship (1975–1984), Porsche Carrera Cup Scandinavia, TCR Scandinavia |
+| **Skövde Airport** | Porsche Carrera Cup Scandinavia |
+| **Solvalla (Stockholm)** | Porsche Carrera Cup Scandinavia, TCR Scandinavia |
+| **Sturup Raceway** | Porsche Carrera Cup Scandinavia |
+| **Tierp Arena** | Porsche Carrera Cup Scandinavia |
 
 ## Switzerland
 
@@ -304,11 +354,18 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | **Eigental Hillclimb** | European Touring Car Championship |
 | **Saint-Ursanne – Les Rangiers Hillclimb** | European Touring Car Championship |
 
+## Thailand
+
+| Track Name | Categories |
+| :--- | :--- |
+| **Bangsaen Street Circuit** | Porsche Carrera Cup Asia, TCR Asia Series |
+| **Bira Circuit** | Porsche Carrera Cup Asia |
+
 ## United Arab Emirates
 
 | Track Name | Categories |
 | :--- | :--- |
-| **Dubai Autodrome** | A1 Grand Prix, TCR International Series, Asian Le Mans Series, 24H Series, FIA GT Championship, European Touring Car Championship |
+| **Dubai Autodrome** | A1 Grand Prix, TCR International Series, Asian Le Mans Series, 24H Series, FIA GT Championship, European Touring Car Championship, Porsche Carrera Cup Middle East, TCR Middle East |
 
 ## United Kingdom
 

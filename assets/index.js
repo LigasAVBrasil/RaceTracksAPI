@@ -435,13 +435,12 @@
 
 		function open() {
 			closeAllSelects(controller);
-			const currentVal = hiddenInput.value || "All";
 			listbox.hidden = false;
 			trigger.setAttribute("aria-expanded", "true");
 
 			const options = getOptionElements();
 			const selectedIdx = options.findIndex(
-				(opt) => opt.dataset.value === currentVal,
+				(opt) => opt.getAttribute("aria-selected") === "true",
 			);
 			setActiveOption(selectedIdx >= 0 ? selectedIdx : 0);
 		}
@@ -458,14 +457,22 @@
 			}
 		}
 
-		function setValue(value, { triggerChange = true } = {}) {
+		function setValue(value, { triggerChange = true, selectedIdx = -1 } = {}) {
 			hiddenInput.value = value;
 			renderTriggerValue(value);
 
-			getOptionElements().forEach((opt) => {
+			const options = getOptionElements();
+			let targetIndex =
+				selectedIdx >= 0 &&
+				selectedIdx < options.length &&
+				options[selectedIdx].dataset.value === value
+					? selectedIdx
+					: options.findIndex((opt) => opt.dataset.value === value);
+
+			options.forEach((opt, idx) => {
 				opt.setAttribute(
 					"aria-selected",
-					opt.dataset.value === value ? "true" : "false",
+					idx === targetIndex ? "true" : "false",
 				);
 			});
 
@@ -483,6 +490,9 @@
 				preserveValue && validValues.has(previousValue)
 					? previousValue
 					: "All";
+			const selectedOptionIndex = items.findIndex(
+				(it) => it.value === nextValue,
+			);
 
 			const fragment = document.createDocumentFragment();
 			items.forEach((item, index) => {
@@ -504,7 +514,7 @@
 				);
 				li.setAttribute(
 					"aria-selected",
-					item.value === nextValue ? "true" : "false",
+					index === selectedOptionIndex ? "true" : "false",
 				);
 
 				if (item.title) {
@@ -524,7 +534,10 @@
 			});
 
 			listbox.replaceChildren(fragment);
-			setValue(nextValue, { triggerChange: false });
+			setValue(nextValue, {
+				triggerChange: false,
+				selectedIdx: selectedOptionIndex,
+			});
 		}
 
 		trigger.addEventListener("click", () => {
@@ -538,7 +551,11 @@
 		listbox.addEventListener("click", (event) => {
 			const option = event.target.closest('[role="option"]');
 			if (!option) return;
-			setValue(option.dataset.value, { triggerChange: true });
+			const options = getOptionElements();
+			setValue(option.dataset.value, {
+				triggerChange: true,
+				selectedIdx: options.indexOf(option),
+			});
 			close({ restoreFocus: true });
 		});
 
@@ -588,6 +605,7 @@
 				} else if (activeIndex >= 0 && options[activeIndex]) {
 					setValue(options[activeIndex].dataset.value, {
 						triggerChange: true,
+						selectedIdx: activeIndex,
 					});
 					close({ restoreFocus: true });
 				}

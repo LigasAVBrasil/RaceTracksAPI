@@ -14,6 +14,11 @@
 	let selectedId = null;
 	let typeFilter = "ALL";
 	let searchQuery = "";
+	let tracksLoaded = false;
+
+	function isFilteringActive() {
+		return Boolean(searchQuery.trim()) || typeFilter !== "ALL";
+	}
 
 	function matchesFilter(cat) {
 		if (typeFilter !== "ALL" && cat.type !== typeFilter) return false;
@@ -30,10 +35,70 @@
 		return (childrenOf.get(id) || []).some((cid) => subtreeMatches(cid, nextSeen));
 	}
 
+	function expandMatchingPaths() {
+		if (!isFilteringActive()) return;
+		function walk(id, pathKey, seen) {
+			if (seen.has(id)) return false;
+			const nextSeen = new Set(seen);
+			nextSeen.add(id);
+			const direct = matchesFilter(byId.get(id));
+			let childMatched = false;
+			for (const cid of childrenOf.get(id) || []) {
+				if (walk(cid, `${pathKey}/${cid}`, nextSeen)) {
+					childMatched = true;
+				}
+			}
+			if (childMatched) {
+				expandedKeys.add(pathKey);
+			}
+			return direct || childMatched;
+		}
+		for (const r of roots) walk(r, String(r), new Set());
+	}
+
+	function findCanonicalPathTo(targetId) {
+		const queue = roots.map((r) => [r]);
+		const visited = new Set(roots);
+		while (queue.length > 0) {
+			const path = queue.shift();
+			const last = path[path.length - 1];
+			if (last === targetId) return path;
+			for (const cid of childrenOf.get(last) || []) {
+				if (!visited.has(cid)) {
+					visited.add(cid);
+					queue.push([...path, cid]);
+				}
+			}
+		}
+		return null;
+	}
+
+	function expandPathToCategory(targetId) {
+		const path = findCanonicalPathTo(targetId);
+		if (!path) return null;
+		let key = "";
+		for (let i = 0; i < path.length - 1; i++) {
+			key = i === 0 ? String(path[i]) : `${key}/${path[i]}`;
+			expandedKeys.add(key);
+		}
+		return path.join("/");
+	}
+
+	function focusTreeRowByPath(pathKey) {
+		const container = document.getElementById("tree-container");
+		const rows = container.querySelectorAll(".tree-row");
+		for (const row of rows) {
+			if (row.dataset.pathKey === pathKey) {
+				row.focus();
+				return;
+			}
+		}
+	}
+
 	function renderTree() {
 		const container = document.getElementById("tree-container");
 		container.textContent = "";
-		const isFiltering = Boolean(searchQuery.trim()) || typeFilter !== "ALL";
+		const isFiltering = isFilteringActive();
 
 		let matchCount = 0;
 		for (const cat of allCategories) {
@@ -54,17 +119,76 @@
 				(cid) => !isFiltering || subtreeMatches(cid, nextSeen)
 			);
 			const hasKids = kids.length > 0;
-			const isExpanded = isFiltering || expandedKeys.has(pathKey);
+			const isExpanded = expandedKeys.has(pathKey);
+			const isAncestorOnly = isFiltering && !matchesFilter(cat);
 
 			const wrap = document.createElement("div");
 			wrap.className = "tree-node";
 
 			const row = document.createElement("div");
-			row.className = selectedId === id ? "tree-row selected" : "tree-row";
-			row.addEventListener("click", () => selectCategory(id));
+			row.className = "tree-row";
+			if (selectedId === id) row.classList.add("selected");
+			if (isAncestorOnly) row.classList.add("is-ancestor-only");
+			row.setAttribute("role", "treeitem");
+			row.setAttribute("tabindex", "0");
+			row.setAttribute("aria-selected", selectedId === id ? "true" : "false");
+			if (hasKids) {
+				row.setAttribute("aria-expanded", isExpanded ? "true" : "false");
+			}
+			row.dataset.catId = String(id);
+			row.dataset.pathKey = pathKey;
+
+			row.addEventListener("click", () =>
+				selectCategory(id, { scrollTree: false, expandPath: false })
+			);
+			row.addEventListener("keydown", (e) => {
+				if (e.key === "Enter" || e.key === " ") {
+					e.preventDefault();
+					selectCategory(id, {
+						scrollTree: false,
+						expandPath: false,
+						restoreFocusKey: pathKey,
+					});
+					return;
+				}
+				if (e.key === "ArrowRight") {
+					e.preventDefault();
+					if (hasKids && !isExpanded) {
+						expandedKeys.add(pathKey);
+						renderTree();
+						focusTreeRowByPath(pathKey);
+					} else if (hasKids && isExpanded) {
+						focusTreeRowByPath(`${pathKey}/${kids[0]}`);
+					}
+					return;
+				}
+				if (e.key === "ArrowLeft") {
+					e.preventDefault();
+					if (hasKids && isExpanded) {
+						expandedKeys.delete(pathKey);
+						renderTree();
+						focusTreeRowByPath(pathKey);
+					} else if (pathKey.includes("/")) {
+						const parentKey = pathKey.slice(0, pathKey.lastIndexOf("/"));
+						focusTreeRowByPath(parentKey);
+					}
+					return;
+				}
+				if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+					e.preventDefault();
+					const visibleRows = Array.from(container.querySelectorAll(".tree-row"));
+					const idx = visibleRows.indexOf(row);
+					if (idx < 0) return;
+					const nextIdx = e.key === "ArrowDown" ? idx + 1 : idx - 1;
+					if (nextIdx >= 0 && nextIdx < visibleRows.length) {
+						visibleRows[nextIdx].focus();
+					}
+				}
+			});
 
 			const toggle = document.createElement("button");
 			toggle.type = "button";
+			toggle.tabIndex = -1;
 			toggle.className = hasKids ? "tree-toggle" : "tree-toggle empty";
 			toggle.textContent = isExpanded ? "▾" : "▸";
 			toggle.setAttribute("aria-label", isExpanded ? "Collapse" : "Expand");
@@ -231,8 +355,17 @@
 			const isSeries = box.cat.type === "SERIES";
 			const g = svgEl("g", {
 				class: `graph-node ${isSeries ? "node-series" : "node-class"}${isCenter ? " node-selected" : ""}`,
+				tabindex: "0",
+				role: "button",
+				"aria-label": `${box.cat.name} (#${box.cat.id}, ${box.cat.type})`,
 			});
 			g.addEventListener("click", () => selectCategory(box.cat.id));
+			g.addEventListener("keydown", (e) => {
+				if (e.key === "Enter" || e.key === " ") {
+					e.preventDefault();
+					selectCategory(box.cat.id);
+				}
+			});
 
 			const rx = (isSeries ? box.h / 2 : 6).toFixed(2);
 			g.appendChild(
@@ -394,11 +527,38 @@
 		return sec;
 	}
 
-	function selectCategory(id) {
+	function selectCategory(
+		id,
+		{ scrollTree = true, updateHash = true, expandPath = true, restoreFocusKey = null } = {}
+	) {
 		if (!byId.has(id)) return;
 		selectedId = id;
-		history.replaceState(null, "", `#id=${id}`);
+		if (updateHash) {
+			history.replaceState(null, "", `#id=${id}`);
+		}
+		const canonicalPathKey = expandPath ? expandPathToCategory(id) : null;
 		renderTree();
+
+		if (restoreFocusKey) {
+			focusTreeRowByPath(restoreFocusKey);
+		} else if (scrollTree) {
+			const container = document.getElementById("tree-container");
+			let targetRow = null;
+			if (canonicalPathKey) {
+				for (const row of container.querySelectorAll(".tree-row.selected")) {
+					if (row.dataset.pathKey === canonicalPathKey) {
+						targetRow = row;
+						break;
+					}
+				}
+			}
+			if (!targetRow) {
+				targetRow = container.querySelector(".tree-row.selected");
+			}
+			if (targetRow) {
+				targetRow.scrollIntoView({ block: "nearest" });
+			}
+		}
 
 		const cat = byId.get(id);
 		document.getElementById("inspector-id").textContent = `ID #${cat.id}`;
@@ -417,13 +577,13 @@
 
 		const parents = (parentsOf.get(id) || []).map((pid) => byId.get(pid));
 		const kids = (childrenOf.get(id) || []).map((cid) => byId.get(cid));
-		const trackCount = trackCountByCat.get(id);
 
 		const metaParts = [
 			`${parents.length} ${parents.length === 1 ? "parent" : "parents"}`,
 			`${kids.length} ${kids.length === 1 ? "subcategory" : "subcategories"}`,
 		];
-		if (typeof trackCount === "number") {
+		if (tracksLoaded) {
+			const trackCount = trackCountByCat.get(id) ?? 0;
 			metaParts.push(`${trackCount} ${trackCount === 1 ? "track" : "tracks"} in dataset`);
 		}
 		const meta = document.createElement("p");
@@ -465,17 +625,30 @@
 	async function init() {
 		document.getElementById("search-input").addEventListener("input", (e) => {
 			searchQuery = e.target.value;
+			expandMatchingPaths();
 			renderTree();
 		});
 
 		document.querySelectorAll("[data-type-filter]").forEach((btn) => {
 			btn.addEventListener("click", () => {
 				typeFilter = btn.dataset.typeFilter;
-				document
-					.querySelectorAll("[data-type-filter]")
-					.forEach((b) => b.classList.toggle("active", b === btn));
+				document.querySelectorAll("[data-type-filter]").forEach((b) => {
+					const isActive = b === btn;
+					b.classList.toggle("active", isActive);
+					b.setAttribute("aria-pressed", isActive ? "true" : "false");
+				});
+				expandMatchingPaths();
 				renderTree();
 			});
+		});
+
+		window.addEventListener("hashchange", () => {
+			const match = window.location.hash.match(/id=(\d+)/);
+			if (!match) return;
+			const nextId = Number(match[1]);
+			if (byId.has(nextId) && nextId !== selectedId) {
+				selectCategory(nextId, { updateHash: false });
+			}
 		});
 
 		document.getElementById("btn-expand-all").addEventListener("click", expandAll);
@@ -537,7 +710,14 @@
 							trackCountByCat.set(cid, (trackCountByCat.get(cid) || 0) + 1);
 						});
 					}
-					if (selectedId !== null) selectCategory(selectedId);
+					tracksLoaded = true;
+					if (selectedId !== null) {
+						selectCategory(selectedId, {
+							scrollTree: false,
+							updateHash: false,
+							expandPath: false,
+						});
+					}
 				})
 				.catch(() => {});
 

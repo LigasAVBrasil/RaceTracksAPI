@@ -13,6 +13,33 @@
 			type="image/svg+xml"
 			href="https://raw.githubusercontent.com/LigasAVBrasil/assets/refs/heads/main/logo.svg"
 		/>
+		<link
+			rel="canonical"
+			href="https://ligasavbrasil.github.io/RaceTracksAPI/taxonomy.html"
+		/>
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="RaceTracksAPI" />
+		<meta
+			property="og:title"
+			content="Category Taxonomy — RaceTracksAPI"
+		/>
+		<meta
+			property="og:description"
+			content="Interactive Category Taxonomy Explorer for RaceTracksAPI — browse all racing CLASS and SERIES relationships."
+		/>
+		<meta
+			property="og:url"
+			content="https://ligasavbrasil.github.io/RaceTracksAPI/taxonomy.html"
+		/>
+		<meta name="twitter:card" content="summary" />
+		<meta
+			name="twitter:title"
+			content="Category Taxonomy — RaceTracksAPI"
+		/>
+		<meta
+			name="twitter:description"
+			content="Interactive Category Taxonomy Explorer for RaceTracksAPI — browse all racing CLASS and SERIES relationships."
+		/>
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
@@ -109,9 +136,9 @@
 					aria-label="Search categories"
 				/>
 				<div class="btn-group" role="group" aria-label="Filter by type">
-					<button type="button" data-type-filter="ALL" class="active">All</button>
-					<button type="button" data-type-filter="CLASS">CLASS</button>
-					<button type="button" data-type-filter="SERIES">SERIES</button>
+					<button type="button" data-type-filter="ALL" class="active" aria-pressed="true">All</button>
+					<button type="button" data-type-filter="CLASS" aria-pressed="false">CLASS</button>
+					<button type="button" data-type-filter="SERIES" aria-pressed="false">SERIES</button>
 				</div>
 				<div class="btn-group" role="group" aria-label="Expand or collapse tree">
 					<button type="button" id="btn-expand-all">Expand all</button>
@@ -126,7 +153,15 @@
 						<span>Hierarchy Tree</span>
 						<span id="tree-match-count" class="panel-meta"></span>
 					</div>
-					<div class="tree-scroll" id="tree-container"></div>
+					<div class="tree-scroll" id="tree-container" role="tree" aria-label="Category hierarchy"></div>
+					<noscript>
+						<p class="muted-empty" style="padding: 1rem;">
+							JavaScript is required for the interactive taxonomy explorer. Access
+							the raw taxonomy at <a href="./categories.json">categories.json</a> or
+							view the static overview diagram at
+							<a href="./api_showcase.svg">api_showcase.svg</a>.
+						</p>
+					</noscript>
 				</section>
 
 				<section class="panel" aria-label="Selected category details">

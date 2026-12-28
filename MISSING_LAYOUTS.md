@@ -79,15 +79,21 @@ Verified historical configurations that leave timeline gaps between existing lay
 | `54` | **Autódromo Oscar y Juan Gálvez** | Circuit No. 2 | 1952–1967 | 3.912 km |
 | `54` | **Autódromo Oscar y Juan Gálvez** | Autódromo–Avenida General Paz Circuit (1000 km Buenos Aires) | 1954, 1956, 1958, 1960 | 9.476 km |
 | `54` | **Autódromo Oscar y Juan Gálvez** | Autódromo–Autopista Riccheri Extended Circuit (1000 km Buenos Aires) | 1955 | 17.136 km |
+| `54` | **Autódromo Oscar y Juan Gálvez** | Circuit No. 15 (Original) | 1968–1971 | 6.122 km |
 | `57` | **Ribeirão Preto Street Circuit** | Full Circuit | 2011–2012 | 2.395 km |
 | `57` | **Ribeirão Preto Street Circuit** | Full Circuit | 2013–2015 | 2.500 km |
 | `58` | **Circuito do Estoril** | Full Circuit | 2000–2006 | 4.182 km |
 | `64` | **Sportsland Sugo** | Original Circuit | 1975–1986 | 2.600 km |
 | `65` | **Mine Circuit** | Atsu Circuit | 1972–1975 | 1.300 km |
 | `65` | **Mine Circuit** | Nishi-Nihon Circuit | 1976–1990 | 2.830 km |
+| `69` | **St. Petersburg Street Circuit** | Bayfront / Pier Circuit | 1985 | 3.219 km |
+| `69` | **St. Petersburg Street Circuit** | Bayfront Street Circuit | 1986–1990 | 3.219 km |
 | `74` | **Phoenix Raceway** | Oval Circuit (Original) | 1964–2010 | 1.609 km |
+| `74` | **Phoenix Raceway** | Road Circuit (Infield Roval) | 1991–2009 | 2.430 km |
+| `75` | **Portland International Raceway** | Full Circuit (Pre-Festival Curves) | 1971–1983 | 3.082 km |
 | `75` | **Portland International Raceway** | Full Circuit | 1984–1991 | 3.093 km |
 | `75` | **Portland International Raceway** | Full Circuit | 1992–2007 | 3.129–3.166 km |
+| `76` | **Gateway Motorsports Park** | Road Circuit (Original) | 1985–1996 | 4.184 km |
 | `78` | **Sonoma Raceway** | Full Circuit (Classic Sears Point) | 1969–2000 | 4.056–4.060 km |
 | `79` | **Hockenheimring** | Original Circuit | 1938–1965 | 7.725 km |
 | `79` | **Hockenheimring** | Full Circuit | 1970–1981 | 6.789 km |
@@ -121,6 +127,7 @@ Verified historical configurations that leave timeline gaps between existing lay
 | `101` | **Circuit de Nevers Magny-Cours** | Full Circuit (Jean Behra) | 1971–1988 | 3.850 km |
 | `102` | **Circuit Paul Armagnac** | Original Circuit | 1960–1972 | 1.752 km |
 | `102` | **Circuit Paul Armagnac** | Extended Circuit | 1973–1988 | 3.120 km |
+| `102` | **Circuit Paul Armagnac** | Full Circuit (Pre-2007 Pit Complex) | 1989–2006 | 3.636 km |
 | `106` | **Anderstorp Raceway** | Full Circuit | 1968–1974 | 4.025 km |
 | `106` | **Anderstorp Raceway** | Full Circuit | 1975–1977 | 4.018 km |
 | `107` | **Shanghai Street Circuit** | Full Circuit (Pudong) | 2004 | 2.840 km |
@@ -142,6 +149,7 @@ Verified historical configurations that leave timeline gaps between existing lay
 | `146` | **Brooklyn Street Circuit** | ePrix Circuit | 2017 | 1.953 km |
 | `155` | **Circuit International Automobile Moulay El Hassan** | Short Circuit (TCR World Tour) | 2024 | 1.701 km |
 | `158` | **Parque O'Higgins Circuit** | ePrix Circuit | 2020 | 2.287 km |
+| `159` | **Punta del Este Street Circuit** | Peninsula Street Circuit | 1988, 1991 | 2.407 km |
 | `159` | **Punta del Este Street Circuit** | ePrix Circuit | 2014 | 2.808 km |
 | `161` | **Circuito del Jarama** | Full Circuit | 1967–1979 | 3.404 km |
 | `161` | **Circuito del Jarama** | Full Circuit | 1980–1990 | 3.314 km |
@@ -171,6 +179,7 @@ Verified historical configurations that leave timeline gaps between existing lay
 | `228` | **Vancouver Pacific Place** | Full Circuit | 1994–1997 | 2.741 km |
 | `228` | **Vancouver Pacific Place** | Full Circuit | 1999–2004 | 2.866 km |
 | `248` | **Autódromo Termas de Río Hondo** | Full Circuit | 2008–2012 | 4.351 km |
+| `249` | **Autódromo Ciudad de Oberá** | Circuit No. 1 (Original Asphalt) | 1992–2006 | 2.607 km |
 | `250` | **Circuit Mont-Tremblant** | Original North Course | 1964–1965 | 2.414 km |
 | `253` | **Sendai Hi-Land Raceway** | Full Circuit | 1986–1995 | 3.956 km |
 | `254` | **Autódromo Ciudad de Concordia** | Original Circuit | 1969–1980 | 2.550 km |

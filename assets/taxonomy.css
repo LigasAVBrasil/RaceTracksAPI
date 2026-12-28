@@ -133,9 +133,29 @@ main {
 	background: var(--surface-bg-hover);
 }
 
+.tree-row:focus-visible {
+	outline: 2px solid var(--accent-green);
+	outline-offset: -2px;
+}
+
 .tree-row.selected {
 	background: var(--class-bg);
 	outline: 1px solid var(--class-border);
+}
+
+.tree-row.selected:focus-visible {
+	outline: 2px solid var(--accent-green);
+	outline-offset: -2px;
+}
+
+.tree-row.is-ancestor-only {
+	opacity: 0.58;
+}
+
+.tree-row.is-ancestor-only:hover,
+.tree-row.is-ancestor-only.selected,
+.tree-row.is-ancestor-only:focus-visible {
+	opacity: 1;
 }
 
 .tree-toggle {
@@ -275,6 +295,15 @@ main {
 
 .graph-node:hover rect {
 	filter: brightness(1.12);
+}
+
+.graph-node:focus-visible {
+	outline: none;
+}
+
+.graph-node:focus-visible rect {
+	stroke: var(--accent-green);
+	stroke-width: 2.8;
 }
 
 .graph-box .node-class rect { fill: var(--class-bg); stroke: var(--class-border); stroke-width: 1.5; }

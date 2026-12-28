@@ -5,10 +5,12 @@
 ## Endpoints & Documentation
 
 - [Interactive Explorer](https://ligasavbrasil.github.io/RaceTracksAPI/): Searchable web viewer for browsing circuits, historical layouts, categories, and SVG maps.
+- [Interactive Category Taxonomy Explorer](https://ligasavbrasil.github.io/RaceTracksAPI/taxonomy.html): Searchable hierarchy tree and local relationship graph for all racing `CLASS` and `SERIES` categories.
 - [Dataset JSON (`tracks.json`)](https://ligasavbrasil.github.io/RaceTracksAPI/tracks.json): Top-level JSON array of all circuit objects, layouts, and category trees.
+- [Taxonomy JSON (`categories.json`)](https://ligasavbrasil.github.io/RaceTracksAPI/categories.json): Flat JSON array of all category taxonomy nodes (`id`, `name`, `type`, `parent_ids`).
 - [SVG Map Pattern](https://ligasavbrasil.github.io/RaceTracksAPI/images/track_1.1.svg): Individual track layouts are served at `https://ligasavbrasil.github.io/RaceTracksAPI/images/track_{image_id}.svg`.
 - [Repository & README](https://github.com/LigasAVBrasil/RaceTracksAPI/blob/main/README.md): Main documentation, usage examples, and category hierarchy diagram.
-- [Taxonomy Diagram (`api_showcase.svg`)](https://ligasavbrasil.github.io/RaceTracksAPI/api_showcase.svg): Raw SVG diagram mapping `CLASS` and `SERIES` category nodes.
+- [Taxonomy Overview Diagram (`api_showcase.svg`)](https://ligasavbrasil.github.io/RaceTracksAPI/api_showcase.svg): Compact core SVG overview diagram mapping `CLASS` nodes and multi-class `SERIES` organizers (with leaf series summarized as `+N series`).
 - [Missing Tracks](https://ligasavbrasil.github.io/RaceTracksAPI/MISSING_TRACKS.md): Circuits from represented championships not yet in `tracks.json`.
 - [Missing Layouts](https://ligasavbrasil.github.io/RaceTracksAPI/MISSING_LAYOUTS.md): Missing historical or alternate layouts for circuits already in `tracks.json`.
 - [License Overview](https://ligasavbrasil.github.io/RaceTracksAPI/LICENSE): Dual license summary ([CC BY-NC 4.0](https://ligasavbrasil.github.io/RaceTracksAPI/LICENSE-DATA) for data, SVG maps, and docs; [MIT](https://ligasavbrasil.github.io/RaceTracksAPI/LICENSE-CODE) for code).

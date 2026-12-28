@@ -132,7 +132,7 @@
   <g id="header">
     <rect class="header-bg" x="0" y="0" width="2400" height="56"/>
     <text class="title" x="24" y="25">RaceTracksAPI — Category Taxonomy</text>
-    <text class="subtitle" x="24" y="43">Overview: 36 core nodes (33 CLASS) · 81 leaf SERIES summarized as +N series · Full interactive tree in taxonomy.html</text>
+    <text class="subtitle" x="24" y="43">Overview: 36 core nodes (33 CLASS · 3 SERIES) · 81 leaf SERIES summarized as +N series · Full interactive tree in taxonomy.html</text>
     <g transform="translate(2180, 14)">
       <g class="node-class">
         <rect x="0" y="2" width="18" height="18" rx="4" ry="4"/>
@@ -487,7 +487,7 @@
       <rect x="1195.75" y="87.50" width="89.00" height="44.00" rx="6.00" ry="6.00"/>
       <text x="1240.25" y="102.50" text-anchor="middle" dominant-baseline="central">
         <tspan x="1240.25" dy="0">GT (2)</tspan>
-        <tspan class="node-sub" x="1240.25" dy="14.0">+4 series</tspan>
+        <tspan class="node-sub" x="1240.25" dy="14.0">+3 series</tspan>
       </text>
     </g>
     <g class="node-class" data-id="3" data-type="CLASS">

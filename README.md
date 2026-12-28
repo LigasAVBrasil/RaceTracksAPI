@@ -236,8 +236,8 @@ export interface Track {
 
 This repository is dual-licensed (see [LICENSE](./LICENSE)):
 
-- **Data, SVG Maps & Documentation** (`tracks.json`, `images/*.svg`, `api_showcase.svg`, `*.md`, `llms.txt`): [CC BY-NC 4.0](./LICENSE-DATA) (Creative Commons Attribution-NonCommercial 4.0 International — free to share and adapt for non-commercial use with attribution).
-- **Source Code** (`index.html` and documentation code examples): [MIT License](./LICENSE-CODE).
+- **Data, SVG Maps & Documentation** (`tracks.json`, `categories.json`, `images/*.svg`, `api_showcase.svg`, `*.md`, `llms.txt`): [CC BY-NC 4.0](./LICENSE-DATA) (Creative Commons Attribution-NonCommercial 4.0 International — free to share and adapt for non-commercial use with attribution).
+- **Source Code** (`index.html`, `taxonomy.html`, `assets/*`, and documentation code examples): [MIT License](./LICENSE-CODE).
 
 These licenses apply only to original work in this repository and do not grant any rights to third-party trademarks, circuit names, or game IP.
 

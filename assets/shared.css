@@ -1,4 +1,3 @@
-/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V4 */
 :root {
 	color-scheme: dark;
 	--font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -268,7 +267,6 @@ html[data-theme="light"] .theme-toggle .icon-moon {
 	margin-top: 1.5rem;
 }
 
-.github-link,
 .header-btn {
 	display: inline-flex;
 	align-items: center;
@@ -280,29 +278,13 @@ html[data-theme="light"] .theme-toggle .icon-moon {
 	font-size: 0.95rem;
 	border-radius: 8px;
 	white-space: nowrap;
+	background-color: var(--surface-bg);
+	border: 1px solid var(--border-color);
+	color: var(--text-main);
 	transition:
 		background-color 0.15s ease,
 		border-color 0.15s ease,
 		transform 0.1s ease;
-}
-
-.github-link,
-.header-btn.primary {
-	background-color: var(--cta-bg);
-	border: 1px solid var(--cta-bg);
-	color: var(--cta-text);
-}
-
-.github-link:hover,
-.header-btn.primary:hover {
-	background-color: var(--cta-hover-bg);
-	border-color: var(--cta-hover-bg);
-}
-
-.header-btn {
-	background-color: var(--surface-bg);
-	border: 1px solid var(--border-color);
-	color: var(--text-main);
 }
 
 .header-btn:hover {
@@ -310,14 +292,23 @@ html[data-theme="light"] .theme-toggle .icon-moon {
 	border-color: var(--border-hover);
 }
 
-.github-link:active,
+.header-btn.primary {
+	background-color: var(--cta-bg);
+	border: 1px solid var(--cta-bg);
+	color: var(--cta-text);
+}
+
+.header-btn.primary:hover {
+	background-color: var(--cta-hover-bg);
+	border-color: var(--cta-hover-bg);
+}
+
 .header-btn:active {
 	transform: translateY(1px);
 }
 
 .top-left-logo:focus-visible,
 .theme-toggle:focus-visible,
-.github-link:focus-visible,
 .header-btn:focus-visible,
 .site-footer a:focus-visible {
 	outline: 2px solid var(--accent-green);

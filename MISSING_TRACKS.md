@@ -414,6 +414,7 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 | **Reno Street Course** | GT World Challenge America, Trans-Am Series |
 | **RFK Stadium Street Circuit (Washington, D.C.)** | GT World Challenge America, American Le Mans Series, Trans-Am Series |
 | **San Diego Street Circuit (Naval Training Center)** | GT World Challenge America, Trans-Am Series |
+| **St. Petersburg Street Circuit (Tropicana Field)** | GT World Challenge America, Trans-Am Series |
 | **Stardust International Raceway** | Trans-Am Series |
 | **Summit Point Motorsports Park** | Trans-Am Series |
 | **The Thermal Club** | IndyCar Series |

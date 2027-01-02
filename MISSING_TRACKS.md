@@ -60,8 +60,8 @@ Tracks are grouped alphabetically by country and listed once with all applicable
 
 | Track Name | Categories |
 | :--- | :--- |
-| **Autódromo Internacional de Chapecó (Márcio Vaccaro)** | Stock Car Pro Series, NASCAR Brasil Series |
-| **Autódromo Internacional de Mato Grosso (Parque Novo Mato Grosso)** | Stock Car Pro Series, NASCAR Brasil Series, TCR South America, TCR Brazil |
+| **Autódromo Internacional de Chapecó (Márcio Vaccaro)** | Stock Car Pro Series, NASCAR Brasil Series, Copa Truck |
+| **Autódromo Internacional de Mato Grosso (Parque Novo Mato Grosso)** | Stock Car Pro Series, NASCAR Brasil Series, TCR South America, TCR Brazil, Copa Truck |
 | **Circuito de Rua de Salvador (Circuito Ayrton Senna no CAB)** | Stock Car Pro Series |
 | **Circuito do Galeão (Circuito Cacá Bueno)** | Stock Car Pro Series |
 | **Circuito Panamericano Pirelli** | NASCAR Brasil Series |

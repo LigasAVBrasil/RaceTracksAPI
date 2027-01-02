@@ -965,5 +965,13 @@
       41
     ],
     "type": "SERIES"
+  },
+  {
+    "id": 118,
+    "name": "Copa Truck",
+    "parent_ids": [
+      7
+    ],
+    "type": "SERIES"
   }
 ]
